@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # Check that every object of the given .bel archives is re-encoded to the
 # same bytes (see roundtrip.ml).
