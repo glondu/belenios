@@ -18,8 +18,7 @@ VBEL="$(cat VERSION)"
 
 if [ -n "$BELENIOS_BUILD" ]; then
     echo "$BELENIOS_BUILD"
-elif command -v git >/dev/null && git rev-parse --show-toplevel >/dev/null 2>&1; then
-    VGIT="$(git describe)"
+elif command -v git >/dev/null && VGIT="$(git describe 2>/dev/null)"; then
     if [ "$VBEL" != "${VBEL%~dev}" ]; then
         VGIT="${VBEL%dev}${VGIT#*-}"
     fi
