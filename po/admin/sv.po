@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: 2026-12-02 13:57+0000\n"
+"PO-Revision-Date: 2026-12-02 14:02+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/admin/"
@@ -453,19 +453,19 @@ msgstr ""
 
 #: src/web/clients/trustee/generate.ml:210
 msgid "Data submission succeeded!"
-msgstr ""
+msgstr "Data har skickats in!"
 
 #: src/web/clients/credop/credop.ml:61
 msgid "Date and time"
-msgstr ""
+msgstr "Datum och tid"
 
 #: src/web/clients/admin/elections.ml:186
 msgid "Dates"
-msgstr ""
+msgstr "Datum"
 
 #: src/web/clients/admin/elections.ml:1338
 msgid "Dates can no longer be defined for this election."
-msgstr ""
+msgstr "Det går inte längre att ange datum för det här valet."
 
 #. src/web/server/common/mails_admin.ml:97
 #. src/web/server/common/mails_admin.ml:63
@@ -476,85 +476,89 @@ msgstr "Hej %s,"
 
 #: src/web/common/mails_admin.ml:31
 msgid "Dear credential authority,"
-msgstr ""
+msgstr "Hej, du som utfärdar röstningsuppgifter,"
 
 #: src/web/common/mails_admin.ml:117
 msgid "Dear trustee,"
-msgstr ""
+msgstr "Hej valförvaltare,"
 
 #: src/web/clients/trustee/trustee.ml:158
 msgid "Decrypt"
-msgstr ""
+msgstr "Dekryptera"
 
 #: src/web/clients/admin/elections.ml:232
 msgid "Decryption trustees"
-msgstr ""
+msgstr "Valförvaltare för dekryptering"
 
 #: src/web/clients/admin/account.ml:170
 msgid "Default contact for new elections: "
-msgstr ""
+msgstr "Standardkontakt för nya val: "
 
 #: src/web/clients/admin/account.ml:178
 msgid "Default languages for new elections:"
-msgstr ""
+msgstr "Standardspråk för nya val:"
 
 #: src/web/clients/admin/elections.ml:2003
 msgid "Default mode:"
-msgstr ""
+msgstr "Standardläge:"
 
 #: src/web/clients/admin/elections.ml:1322
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
+"Om du anger det här datumet går det inte att slutföra rösträkningen före "
+"dess. Om inget datum anges publiceras resultatet så snart som möjligt."
 
 #: src/web/clients/admin/elections.ml:869
 msgid "Delete all"
-msgstr ""
+msgstr "Ta bort alla"
 
 #: src/web/clients/admin/elections.ml:429
 msgid "Delete the election"
-msgstr ""
+msgstr "Ta bort valet"
 
 #: src/web/clients/admin/elections.ml:692 src/web/clients/admin/elections.ml:675
 msgid "Description:"
-msgstr ""
+msgstr "Beskrivning:"
 
 #: src/web/clients/admin/elections.ml:1443
 msgid "Direction: "
-msgstr ""
+msgstr "Riktning: "
 
 #: src/web/clients/admin/elections.ml:669
 msgid "Do not allow revoting"
-msgstr ""
+msgstr "Tillåt inte omröstning igen"
 
 #. src/web/clients/admin/trustees_tab.ml:527
 #: src/web/clients/admin/trustees_tab.ml:624
 msgid "Done?"
-msgstr ""
+msgstr "Klart?"
 
 #. src/web/clients/credauth/generate.ml:117
 #: src/web/clients/credauth/generate.ml:125
 msgid "Download "
-msgstr ""
+msgstr "Hämta "
 
 #: src/web/clients/admin/elections.ml:1174
 msgid "Download full lists in JSON format"
-msgstr ""
+msgstr "Hämta fullständiga listor i JSON-format"
 
 #: src/web/clients/admin/elections.ml:2139
 msgid "Download sealing log"
-msgstr ""
+msgstr "Hämta förseglingsloggen"
 
 #: src/web/clients/trustee/generate.ml:175
 msgid "Download your "
-msgstr ""
+msgstr "Hämta din "
 
 #: src/web/common/mails_admin.ml:133
 msgid "Download your private key. Make sure you SAVE IT properly otherwise it will not be possible to tally and the election will be canceled."
 msgstr ""
+"Hämta din privata nyckel. Se till att du SPARAR DEN ordentligt, annars går "
+"det inte att räkna samman rösterna och valet måste ställas in."
 
 #: src/web/clients/admin/elections.ml:1958
 msgid "Dummy auth (should not be used in production): "
-msgstr ""
+msgstr "Testautentisering (ska inte användas i produktionsmiljö): "
 
 #. src/web/server/common/pages_admin.ml:214
 #: src/web/server/common/pages_admin.ml:244
@@ -563,27 +567,27 @@ msgstr "E-postadress:"
 
 #: src/web/clients/admin/account.ml:151
 msgid "E-mail: "
-msgstr ""
+msgstr "E-post: "
 
 #: src/web/clients/admin/account.ml:218
 msgid "Edit profile"
-msgstr ""
+msgstr "Redigera profil"
 
 #: src/web/server/common/mails_admin.ml:158
 msgid "Election identifier:"
-msgstr ""
+msgstr "Valets identifierare:"
 
 #: src/web/clients/admin/elections.ml:2086
 msgid "Election is currently closed"
-msgstr ""
+msgstr "Valet är för närvarande stängt"
 
 #: src/web/clients/admin/elections.ml:2085
 msgid "Election is currently open"
-msgstr ""
+msgstr "Valet är för närvarande öppet"
 
 #: src/web/clients/admin/elections.ml:284
 msgid "Election main page"
-msgstr ""
+msgstr "Valets huvudsida"
 
 #. src/web/server/common/pages_admin.ml:45
 #. src/web/common/pages_common.ml:143
@@ -594,31 +598,31 @@ msgstr "Valserver"
 
 #: src/web/server/common/mails_admin.ml:156
 msgid "Election server:"
-msgstr ""
+msgstr "Valserver:"
 
 #: src/web/clients/admin/elections.ml:2209
 msgid "Election status"
-msgstr ""
+msgstr "Valstatus"
 
 #: src/web/clients/trustee/trustee.ml:184
 msgid "Elections associated to this electoral board"
-msgstr ""
+msgstr "Val som hör till den här anslagstavlan"
 
 #: src/web/clients/basic/admin_basic.ml:207
 msgid "Elections being prepared"
-msgstr ""
+msgstr "Val under förberedelse"
 
 #: src/web/clients/admin/admin.ml:180
 msgid "Elections being setup:"
-msgstr ""
+msgstr "Val som konfigureras:"
 
 #: src/web/clients/basic/admin_basic.ml:209
 msgid "Elections you can administer"
-msgstr ""
+msgstr "Val du kan administrera"
 
 #: src/web/clients/admin/elections.ml:1236
 msgid "Erase"
-msgstr ""
+msgstr "Rensa"
 
 #. src/web/clients/credauth/credauth.ml:36
 #. src/web/server/common/site_admin.ml:166
@@ -628,35 +632,35 @@ msgstr "Fel"
 
 #: src/web/clients/trustee/trustee.ml:202
 msgid "Error in URL!"
-msgstr ""
+msgstr "Felaktig URL!"
 
 #: src/web/clients/admin/account.ml:85
 msgid "Error in languages: %S is not available"
-msgstr ""
+msgstr "Fel i språkinställningarna: %S är inte tillgängligt"
 
 #: src/web/clients/trustee/shuffle.ml:82 src/web/clients/trustee/decrypt.ml:67
 msgid "Error while loading election parameters!"
-msgstr ""
+msgstr "Det gick inte att läsa in valets parametrar!"
 
 #: src/web/clients/trustee/common.ml:130
 msgid "Error while processing the private key. Did you load the right file?"
-msgstr ""
+msgstr "Det gick inte att bearbeta den privata nyckeln. Läste du in rätt fil?"
 
 #: src/web/clients/credop/credop.ml:118
 msgid "Error while retrieving election!"
-msgstr ""
+msgstr "Det gick inte att hämta valet!"
 
 #: src/web/clients/admin/elections.ml:1896
 msgid "Error while retrieving server configuration: %s"
-msgstr ""
+msgstr "Det gick inte att hämta serverkonfigurationen: %s"
 
 #: src/web/clients/trustee/shuffle.ml:65
 msgid "Estimated remaining time: %d second(s)"
-msgstr ""
+msgstr "Beräknad återstående tid: %d s"
 
 #: src/web/clients/trustee/shuffle.ml:116
 msgid "Estimating computation time…"
-msgstr ""
+msgstr "Beräknar tidsåtgång…"
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
@@ -665,47 +669,47 @@ msgstr "MISSLYCKADES!"
 #. src/web/clients/admin/trustees_tab.ml:519
 #: src/web/clients/admin/trustees_tab.ml:615
 msgid "Failed to connect; please reload"
-msgstr ""
+msgstr "Det gick inte att ansluta; läs in sidan igen"
 
 #: src/web/clients/admin/trustees_tab.ml:745
 msgid "Failed with error %d!"
-msgstr ""
+msgstr "Misslyckades med felkod %d!"
 
 #: src/web/clients/credop/credop.ml:260
 msgid "Failure"
-msgstr ""
+msgstr "Misslyckades"
 
 #: src/web/clients/admin/elections.ml:921
 msgid "Filter voters by username prefix"
-msgstr ""
+msgstr "Filtrera väljare efter början av användarnamnet"
 
 #: src/web/clients/credauth/generate.ml:104
 msgid "Fingerprint of public credentials:"
-msgstr ""
+msgstr "Fingeravtryck för de offentliga röstningsuppgifterna:"
 
 #: src/web/clients/trustee/generate.ml:166
 msgid "Fingerprint of the public key:"
-msgstr ""
+msgstr "Fingeravtryck för den publika nyckeln:"
 
 #: src/web/clients/credauth/generate.ml:204
 msgid "Fingerprint of voters:"
-msgstr ""
+msgstr "Fingeravtryck för väljarna:"
 
 #: src/web/clients/credauth/generate.ml:209
 msgid "Generate"
-msgstr ""
+msgstr "Generera"
 
 #: src/web/clients/trustee/generate.ml:117
 msgid "Generate a key"
-msgstr ""
+msgstr "Generera en nyckel"
 
 #: src/web/clients/admin/elections.ml:1581
 msgid "Generate and send the credentials"
-msgstr ""
+msgstr "Generera och skicka röstningsuppgifterna"
 
 #: src/web/clients/trustee/decrypt.ml:99
 msgid "Generate your contribution to decryption"
-msgstr ""
+msgstr "Skapa ditt bidrag till dekrypteringen"
 
 #: src/web/common/pages_common.ml:69
 msgid "Get the source code"
@@ -717,89 +721,89 @@ msgstr "Tillbaka till valet"
 
 #: src/web/clients/admin/elections.ml:1282
 msgid "Grace period: "
-msgstr ""
+msgstr "Väntetid: "
 
 #: src/web/clients/admin/questions.ml:353
 msgid "Grade propositions"
-msgstr ""
+msgstr "Betygsätt förslag"
 
 #: src/web/common/mails_admin.ml:44
 msgid "Here are the instructions:"
-msgstr ""
+msgstr "Här följer instruktionerna:"
 
 #: src/web/clients/admin/admin.ml:326 src/web/server/common/pages_admin.ml:91
 msgid "Home"
-msgstr ""
+msgstr "Hem"
 
 #: src/web/clients/admin/account.ml:141
 msgid "ID: "
-msgstr ""
+msgstr "ID: "
 
 #: src/web/server/common/pages_admin.ml:141
 msgid "If you do not have any account, you may "
-msgstr ""
+msgstr "Om du inte har ett konto kan du "
 
 #: src/web/server/common/pages_admin.ml:497
 msgid "Impersonate a user"
-msgstr ""
+msgstr "Agera som användare"
 
 #: src/web/clients/admin/elections.ml:1116
 msgid "Import voters "
-msgstr ""
+msgstr "Importera väljare "
 
 #: src/web/clients/admin/elections.ml:1254
 msgid "In %d minutes"
-msgstr ""
+msgstr "Om %d minuter"
 
 #: src/web/clients/trustee/generate.ml:245
 msgid "Inconsistent state!"
-msgstr ""
+msgstr "Inkonsekvent tillstånd!"
 
 #: src/web/server/common/site_admin.ml:197
 msgid "Incorrect code"
-msgstr ""
+msgstr "Felaktig kod"
 
 #: src/web/clients/admin/elections.ml:1717
 msgid "Initiate protocol"
-msgstr ""
+msgstr "Initiera protokollet"
 
 #: src/web/clients/admin/questions.ml:806
 msgid "Insert a list"
-msgstr ""
+msgstr "Infoga en lista"
 
 #: src/web/clients/admin/questions.ml:1036
 msgid "Insert a question"
-msgstr ""
+msgstr "Infoga en fråga"
 
 #: src/web/clients/admin/questions.ml:877
 msgid "Insert an answer"
-msgstr ""
+msgstr "Infoga ett svar"
 
 #. src/web/clients/trustee/decrypt.ml:126
 #. src/web/clients/trustee/generate.ml:170
 #: src/web/clients/credauth/generate.ml:112
 msgid "Instructions:"
-msgstr ""
+msgstr "Instruktioner:"
 
 #: src/web/clients/trustee/trustee.ml:49
 msgid "Invalid board identifier!"
-msgstr ""
+msgstr "Ogiltig identifierare för anslagstavlan!"
 
 #: src/web/clients/trustee/decrypt.ml:115
 msgid "It is now time to compute your partial decryption factors."
-msgstr ""
+msgstr "Nu är det dags att beräkna dina partiella dekrypteringsfaktorer."
 
 #: src/web/clients/admin/elections.ml:1417
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: src/web/clients/admin/account.ml:162
 msgid "Language for administrator interface:"
-msgstr ""
+msgstr "Språk för administratörsgränssnittet:"
 
 #: src/web/clients/admin/elections.ml:1424
 msgid "Language of metadata"
-msgstr ""
+msgstr "Metadata-språk"
 
 #: src/web/common/pages_common.ml:94
 msgid "Language:"
@@ -807,44 +811,44 @@ msgstr "Språk:"
 
 #: src/web/clients/admin/elections.ml:1438
 msgid "Language: "
-msgstr ""
+msgstr "Språk: "
 
 #: src/web/clients/admin/elections.ml:197
 msgid "Languages"
-msgstr ""
+msgstr "Språk"
 
 #: src/web/clients/admin/elections.ml:1447
 msgid "Languages of spontaneous e-mails"
-msgstr ""
+msgstr "Språk för automatiska e-postmeddelanden"
 
 #: src/web/clients/admin/elections.ml:1423
 msgid "Languages:"
-msgstr ""
+msgstr "Språk:"
 
 #: src/web/clients/admin/elections.ml:1389
 msgid "Left to right"
-msgstr ""
+msgstr "Vänster till höger"
 
 #. src/web/clients/admin/trustees_tab.ml:417
 #: src/web/clients/admin/trustees_tab.ml:526
 msgid "Link to send"
-msgstr ""
+msgstr "Länk att skicka"
 
 #: src/web/common/mails_admin.ml:167
 msgid "Link to trustee interface"
-msgstr ""
+msgstr "Länk till valförvaltargränssnittet"
 
 #: src/web/clients/admin/questions.ml:702
 msgid "List name:"
-msgstr ""
+msgstr "Listnamn:"
 
 #: src/web/clients/admin/elections.ml:1463
 msgid "List of available languages, with their code:"
-msgstr ""
+msgstr "Lista över tillgängliga språk med språkkod:"
 
 #: src/web/clients/admin/questions.ml:354
 msgid "Lists"
-msgstr ""
+msgstr "Listor"
 
 #: src/web/clients/admin/admin.ml:373
 msgid "Loading..."
@@ -852,20 +856,20 @@ msgstr "Läser in…"
 
 #: src/web/server/common/pages_admin.ml:158
 msgid "Log in with"
-msgstr ""
+msgstr "Logga in med"
 
 #: src/web/server/common/pages_admin.ml:127
 msgid "Log in:"
-msgstr ""
+msgstr "Logga in:"
 
 #. src/web/server/common/pages_admin.ml:110
 #: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
 msgid "Log out"
-msgstr ""
+msgstr "Logga ut"
 
 #: src/web/clients/admin/elections.ml:798
 msgid "Login"
-msgstr ""
+msgstr "Inloggning"
 
 #: src/web/clients/admin/elections.ml:677
 msgid "Logo:"
