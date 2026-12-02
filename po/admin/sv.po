@@ -8,14 +8,17 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-02 13:51+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/admin/"
+"sv/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: sv\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: src/web/clients/admin/trustees_tab.ml:222
 msgid " (server is not counted)"
@@ -23,7 +26,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:246
 msgid " A confirmation e-mail has been sent to you."
-msgstr ""
+msgstr " Ett bekräftelsemeddelande har skickats till dig."
 
 #: src/web/server/common/pages_admin.ml:338
 msgid " and a password: "
@@ -47,11 +50,11 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:244
 msgid " anytime during the election."
-msgstr ""
+msgstr " när som helst under valet."
 
 #: src/web/common/pages_common.ml:233
 msgid " as user "
-msgstr ""
+msgstr " som användare "
 
 #. src/web/server/common/pages_admin.ml:324
 #: src/web/server/common/pages_admin.ml:375
@@ -60,16 +63,16 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:235
 msgid " has been accepted."
-msgstr ""
+msgstr " har godkänts."
 
 #. src/web/server/common/pages_admin.ml:224
 #: src/web/server/common/pages_admin.ml:257
 msgid " in the following box: "
-msgstr ""
+msgstr " i följande ruta: "
 
 #: src/web/common/pages_common.ml:253
 msgid " is rejected, because "
-msgstr ""
+msgstr " avvisas, eftersom "
 
 #: src/web/clients/admin/elections.ml:1665
 msgid " or send them manually this link:"
@@ -126,7 +129,7 @@ msgstr ""
 
 #: src/web/server/common/pages_admin.ml:282
 msgid "A verification code has been sent to %s."
-msgstr ""
+msgstr "En verifieringskod har skickats till %s."
 
 #: src/web/server/common/pages_admin.ml:63
 msgid "Accept"
@@ -243,7 +246,7 @@ msgstr ""
 #. src/web/server/common/mails_admin.ml:49
 #: src/web/server/common/mails_admin.ml:168
 msgid "Best regards,"
-msgstr ""
+msgstr "Med vänlig hälsning,"
 
 #: src/web/clients/admin/elections.ml:1631
 msgid "By a third-party of your choice"
@@ -259,7 +262,7 @@ msgstr ""
 
 #: src/web/clients/common/secondary_ui.ml:73
 msgid "By using this site, you accept our "
-msgstr ""
+msgstr "Genom att använda den här webbplatsen godkänner du våra "
 
 #: src/web/clients/admin/elections.ml:1934
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
@@ -292,7 +295,7 @@ msgstr ""
 #. src/web/clients/common/secondary_ui.ml:83
 #: src/web/clients/admin/elections.ml:2085
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: src/web/clients/admin/elections.ml:1292
 msgid "Close: "
@@ -308,7 +311,7 @@ msgstr ""
 
 #: src/web/server/common/pages_admin.ml:420
 msgid "Compute fingerprint"
-msgstr ""
+msgstr "Beräkna fingeravtryck"
 
 #: src/web/clients/trustee/shuffle.ml:106
 msgid "Compute shuffle"
@@ -454,7 +457,7 @@ msgstr ""
 #. src/web/server/common/mails_admin.ml:29
 #: src/web/server/common/mails_admin.ml:147
 msgid "Dear %s,"
-msgstr ""
+msgstr "Hej %s,"
 
 #: src/web/common/mails_admin.ml:31
 msgid "Dear credential authority,"
@@ -541,7 +544,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:214
 #: src/web/server/common/pages_admin.ml:244
 msgid "E-mail address:"
-msgstr ""
+msgstr "E-postadress:"
 
 #: src/web/clients/admin/account.ml:151
 msgid "E-mail: "
@@ -572,7 +575,7 @@ msgstr ""
 #. src/web/common/pages_common.ml:134
 #: src/web/server/common/pages_admin.ml:190
 msgid "Election server"
-msgstr ""
+msgstr "Valserver"
 
 #: src/web/server/common/mails_admin.ml:156
 msgid "Election server:"
@@ -606,7 +609,7 @@ msgstr ""
 #. src/web/server/common/site_admin.ml:166
 #: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 msgid "Error"
-msgstr ""
+msgstr "Fel"
 
 #: src/web/clients/trustee/trustee.ml:202
 msgid "Error in URL!"
@@ -642,7 +645,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
-msgstr ""
+msgstr "MISSLYCKADES!"
 
 #. src/web/clients/admin/trustees_tab.ml:519
 #: src/web/clients/admin/trustees_tab.ml:615
@@ -691,11 +694,11 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:69
 msgid "Get the source code"
-msgstr ""
+msgstr "Hämta källkoden"
 
 #: src/web/common/pages_common.ml:274
 msgid "Go back to election"
-msgstr ""
+msgstr "Tillbaka till valet"
 
 #: src/web/clients/admin/elections.ml:1282
 msgid "Grace period: "
@@ -785,7 +788,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:94
 msgid "Language:"
-msgstr ""
+msgstr "Språk:"
 
 #: src/web/clients/admin/elections.ml:1438
 msgid "Language: "
@@ -830,7 +833,7 @@ msgstr ""
 
 #: src/web/clients/admin/admin.ml:373
 msgid "Loading..."
-msgstr ""
+msgstr "Läser in…"
 
 #: src/web/server/common/pages_admin.ml:158
 msgid "Log in with"
@@ -1029,7 +1032,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:222
 #: src/web/server/common/pages_admin.ml:255
 msgid "Please enter "
-msgstr ""
+msgstr "Ange "
 
 #: src/web/server/common/pages_admin.ml:462
 msgid "Please enter the code here:"
@@ -1041,7 +1044,7 @@ msgstr ""
 
 #: src/web/server/common/pages_admin.ml:286
 msgid "Please enter the verification code received by e-mail:"
-msgstr ""
+msgstr "Ange verifieringskoden du fick via e-post:"
 
 #: src/web/clients/admin/elections.ml:1889
 msgid "Please fill-in the voter list first."
@@ -1069,7 +1072,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
-msgstr ""
+msgstr "Drivs av "
 
 #: src/web/clients/admin/elections.ml:282
 msgid "Preview"
@@ -1092,7 +1095,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:437
 #: src/web/server/common/pages_admin.ml:505
 msgid "Proceed"
-msgstr ""
+msgstr "Fortsätt"
 
 #: src/web/clients/admin/trustees_tab.ml:229
 msgid "Proceed to key generation"
@@ -1163,7 +1166,7 @@ msgstr ""
 #. src/web/clients/admin/trustees_tab.ml:441
 #: src/web/clients/trustee/trustee.ml:197
 msgid "Refresh status"
-msgstr ""
+msgstr "Uppdatera status"
 
 #: src/web/common/mails_admin.ml:153
 msgid "Regarding your private key, it is crucial you save it (otherwise the election will be canceled) and store it in a secure location (if your private key is known together with the private keys of the other trustees, then vote privacy is no longer guaranteed)."
@@ -1191,7 +1194,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:54
 msgid "Restricted mode"
-msgstr ""
+msgstr "Begränsat läge"
 
 #: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
 msgid "Results page"
@@ -1323,7 +1326,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:71
 msgid "Specification"
-msgstr ""
+msgstr "Specifikation"
 
 #. src/web/clients/admin/elections.ml:403
 #: src/web/clients/admin/trustees_tab.ml:418
@@ -1341,7 +1344,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:227
 #: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 msgid "Submit"
-msgstr ""
+msgstr "Skicka in"
 
 #: src/web/clients/credauth/generate.ml:60
 msgid "Submit public credentials"
@@ -1385,11 +1388,11 @@ msgstr ""
 
 #: src/web/server/common/pages_admin.ml:45 src/web/common/pages_common.ml:73
 msgid "Terms of service"
-msgstr ""
+msgstr "Användarvillkor"
 
 #: src/web/common/pages_common.ml:249
 msgid "Thank you for voting!"
-msgstr ""
+msgstr "Tack för att du röstade!"
 
 #: src/web/common/mails_admin.ml:160 src/web/common/mails_admin.ml:103
 msgid "Thank you for your help,"
@@ -1570,7 +1573,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:209
 msgid "This vote replaces any previous vote."
-msgstr ""
+msgstr "Den här rösten ersätter en eventuell tidigare röst."
 
 #: src/web/clients/admin/trustees_tab.ml:192
 msgid "Threshold mode"
@@ -1752,13 +1755,15 @@ msgstr ""
 
 #: src/web/clients/admin/elections.ml:1055
 msgid "Warning:"
-msgstr ""
+msgstr "Varning:"
 
 #. src/web/server/common/mails_admin.ml:78
 #. src/web/server/common/mails_admin.ml:44
 #: src/web/server/common/mails_admin.ml:112
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
+"Varning: Koden gäller i 15 minuter. Tidigare koder som skickats till den här "
+"adressen är inte längre giltiga."
 
 #: src/web/clients/admin/elections.ml:2071
 msgid "Warning: this is irreversible!"
@@ -1776,7 +1781,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:108
 msgid "Wish to help with translations?"
-msgstr ""
+msgstr "Vill du hjälpa till med översättningar?"
 
 #: src/web/server/common/pages_admin.ml:171
 msgid "You can also log in with"
@@ -1784,7 +1789,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:242
 msgid "You can check its presence in the "
-msgstr ""
+msgstr "Du kan kontrollera om den finns i "
 
 #: src/web/server/common/pages_admin.ml:472
 msgid "You cannot change your e-mail address right now."
@@ -1860,7 +1865,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
-msgstr ""
+msgstr "Din röst i "
 
 #. src/web/server/common/pages_admin.ml:442
 #: src/web/server/common/pages_admin.ml:475
@@ -1897,7 +1902,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
-msgstr ""
+msgstr "Din smarta röstsedelsspårare är "
 
 #: src/web/server/common/pages_admin.ml:386
 msgid "Your username is: "
@@ -1905,7 +1910,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
-msgstr ""
+msgstr "Din vikt är %s."
 
 #: src/web/clients/admin/trustees_tab.ml:365
 msgid "action required"
@@ -1925,7 +1930,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:230
 msgid "ballot box"
-msgstr ""
+msgstr "röstningsurna"
 
 #: src/web/server/common/pages_admin.ml:142
 msgid "contact us"
@@ -1995,7 +2000,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:51
 #: src/web/clients/common/secondary_ui.ml:74
 msgid "terms of service"
-msgstr ""
+msgstr "användarvillkor"
 
 #: src/web/server/common/pages_admin.ml:366
 msgid "the new password is too weak (%s)"
