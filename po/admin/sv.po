@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: 2026-12-02 14:02+0000\n"
+"PO-Revision-Date: 2026-12-02 14:06+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/admin/"
@@ -873,180 +873,194 @@ msgstr "Inloggning"
 
 #: src/web/clients/admin/elections.ml:677
 msgid "Logo:"
-msgstr ""
+msgstr "Logotyp:"
 
 #: src/web/clients/admin/preview.ml:78
 msgid "Main election page will open in a new tab."
-msgstr ""
+msgstr "Valets huvudsida öppnas i en ny flik."
 
 #: src/web/clients/admin/elections.ml:514
 msgid "Management"
-msgstr ""
+msgstr "Hantering"
 
 #: src/web/clients/admin/elections.ml:1878
 msgid "Management of credentials:"
-msgstr ""
+msgstr "Hantering av röstningsuppgifter:"
 
 #: src/web/clients/admin/questions.ml:410
 msgid "Maximal number of choices to select"
-msgstr ""
+msgstr "Maximalt antal svarsalternativ att välja"
 
 #: src/web/clients/admin/questions.ml:403
 msgid "Minimal number of choices to select"
-msgstr ""
+msgstr "Minimalt antal svarsalternativ att välja"
 
 #: src/web/clients/admin/elections.ml:679
 msgid "Miscellaneous:"
-msgstr ""
+msgstr "Övrigt:"
 
 #: src/web/clients/credop/credop.ml:100
 msgid "Missing secret key. You must come to this page by following the full link that has been sent to you by e-mail."
 msgstr ""
+"Den hemliga nyckeln saknas. Öppna sidan via hela länken som skickades till "
+"dig i e-postmeddelandet."
 
 #: src/web/clients/credop/credop.ml:268
 msgid "Missing voters"
-msgstr ""
+msgstr "Saknade väljare"
 
 #: src/web/clients/admin/admin.ml:250
 msgid "My archived elections"
-msgstr ""
+msgstr "Mina arkiverade val"
 
 #: src/web/clients/admin/admin.ml:248
 msgid "My draft elections"
-msgstr ""
+msgstr "Mina utkast till val"
 
 #: src/web/clients/admin/admin.ml:249
 msgid "My running elections"
-msgstr ""
+msgstr "Mina pågående val"
 
 #: src/web/clients/admin/elections.ml:1772
 msgid "Name of the credential authority"
-msgstr ""
+msgstr "Utfärdarens namn för röstningsuppgifter"
 
 #: src/web/clients/admin/account.ml:155
 msgid "Name: "
-msgstr ""
+msgstr "Namn: "
 
 #: src/web/clients/admin/account.ml:113
 msgid "Navigator's default"
-msgstr ""
+msgstr "Webbläsarens standardinställning"
 
 #: src/web/clients/admin/questions.ml:861 src/web/clients/admin/questions.ml:850
 msgid "New answer"
-msgstr ""
+msgstr "Nytt svar"
 
 #. src/web/clients/admin/questions.ml:688
 #: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:764
 msgid "New candidate"
-msgstr ""
+msgstr "Ny kandidat"
 
 #: src/web/clients/admin/questions.ml:578 src/web/clients/admin/questions.ml:561
 msgid "New grade"
-msgstr ""
+msgstr "Nytt betyg"
 
 #: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:688
 msgid "New list"
-msgstr ""
+msgstr "Ny lista"
 
 #: src/web/clients/credop/credop.ml:147
 msgid "No certificate for this election!"
-msgstr ""
+msgstr "Det finns inget certifikat för det här valet!"
 
 #: src/web/clients/admin/trustees_tab.ml:400
 msgid "No external trustee were set. Do you confirm that you trust the server for privacy?"
 msgstr ""
+"Inga externa valförvaltare har angetts. Bekräftar du att du litar på servern "
+"när det gäller valhemligheten?"
 
 #: src/web/clients/admin/elections.ml:620
 msgid "No logo set."
-msgstr ""
+msgstr "Ingen logotyp har angetts."
 
 #: src/web/clients/admin/trustees_tab.ml:801
 msgid "Nothing to show here. Try going to the Status tab."
-msgstr ""
+msgstr "Inget att visa här. Gå till fliken Status."
 
 #: src/web/clients/admin/elections.ml:1851
 msgid "Number of credentials left: %d."
-msgstr ""
+msgstr "Antal återstående röstningsuppgifter: %d."
 
 #: src/web/clients/admin/questions.ml:447
 msgid "Number of seats:"
-msgstr ""
+msgstr "Antal mandat:"
 
 #: src/web/clients/admin/elections.ml:972
 msgid "Number of voters:"
-msgstr ""
+msgstr "Antal väljare:"
 
 #: src/web/common/mails_admin.ml:131
 msgid "On first connection, you will generate a private key."
-msgstr ""
+msgstr "Första gången du ansluter skapar du en privat nyckel."
 
 #: src/web/common/mails_admin.ml:146
 msgid "On subsequent connections, you will be able to check your private key, and perform various actions related to elections where you play a role."
 msgstr ""
+"När du ansluter senare kan du kontrollera din privata nyckel och utföra "
+"olika åtgärder för val där du har en roll."
 
 #: src/web/common/mails_admin.ml:98
 msgid "Once the election is finished and validated, you are expected to destroy the file creds.txt for stronger privacy guarantees."
 msgstr ""
+"När valet är avslutat och verifierat bör du radera filen creds.txt för att "
+"stärka skyddet av valhemligheten."
 
 #: src/web/clients/trustee/generate.ml:186
 msgid "Once the election is open, you must check that it is present in the set of public keys published by the server."
 msgstr ""
+"När valet har öppnat måste du kontrollera att den finns bland de publika "
+"nycklar som servern har publicerat."
 
 #: src/web/clients/credauth/generate.ml:145 src/web/common/mails_admin.ml:68
 msgid "Once the election is open, you must check that they match with what is published by the server."
 msgstr ""
+"När valet har öppnat måste du kontrollera att de stämmer överens med det som "
+"servern har publicerat."
 
 #: src/web/clients/admin/elections.ml:2086
 msgid "Open"
-msgstr ""
+msgstr "Öppna"
 
 #: src/web/clients/admin/elections.ml:309
 msgid "Open / Close"
-msgstr ""
+msgstr "Öppna/stäng"
 
 #: src/web/common/mails_admin.ml:128
 msgid "Open the link and follow the instructions."
-msgstr ""
+msgstr "Öppna länken och följ instruktionerna."
 
 #: src/web/clients/admin/elections.ml:1289
 msgid "Open: "
-msgstr ""
+msgstr "Öppnar: "
 
 #: src/web/server/common/mails_admin.ml:165
 msgid "Operator interface:"
-msgstr ""
+msgstr "Operatörsgränssnitt:"
 
 #: src/web/clients/admin/elections.ml:2005
 msgid "Other authentication modes:"
-msgstr ""
+msgstr "Andra autentiseringsmetoder:"
 
 #: src/web/clients/trustee/decrypt.ml:110
 msgid "Partial decryption"
-msgstr ""
+msgstr "Partiell dekryptering"
 
 #: src/web/clients/trustee/decrypt.ml:90
 msgid "Partial decryption submission failed unexpectedly!"
-msgstr ""
+msgstr "Det gick oväntat inte att skicka in den partiella dekrypteringen!"
 
 #: src/web/clients/admin/elections.ml:1973
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
+"Lösenord skickas med e-post vid röstning (ett kort lösenord som byts ut för "
+"varje röst)"
 
 #: src/web/clients/credop/credop.ml:242
 msgid "Please check certificate first!"
-msgstr ""
+msgstr "Kontrollera certifikatet först!"
 
 #: src/web/server/common/pages_admin.ml:394
 msgid "Please choose a password: "
-msgstr ""
+msgstr "Välj ett lösenord: "
 
 #: src/web/server/common/pages_admin.ml:336
 msgid "Please choose a username: "
-msgstr ""
+msgstr "Välj ett användarnamn: "
 
 #: src/web/clients/admin/elections.ml:1826
 msgid "Please download "
-msgstr ""
+msgstr "Hämta "
 
 #. src/web/server/common/pages_admin.ml:222
 #: src/web/server/common/pages_admin.ml:255
@@ -1055,11 +1069,12 @@ msgstr "Ange "
 
 #: src/web/server/common/pages_admin.ml:462
 msgid "Please enter the code here:"
-msgstr ""
+msgstr "Ange koden här:"
 
 #: src/web/clients/admin/elections.ml:1082
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
+"Ange identiteterna för väljarna som ska läggas till, en per rad (högst %s)."
 
 #: src/web/server/common/pages_admin.ml:286
 msgid "Please enter the verification code received by e-mail:"
@@ -1067,27 +1082,27 @@ msgstr "Ange verifieringskoden du fick via e-post:"
 
 #: src/web/clients/admin/elections.ml:1889
 msgid "Please fill-in the voter list first."
-msgstr ""
+msgstr "Fyll i väljarlistan först."
 
 #: src/web/clients/trustee/common.ml:95
 msgid "Please load your private key from a file:"
-msgstr ""
+msgstr "Läs in din privata nyckel från en fil:"
 
 #: src/web/server/common/pages_admin.ml:433
 msgid "Please provide one:"
-msgstr ""
+msgstr "Ange en:"
 
 #: src/web/clients/trustee/shuffle.ml:122
 msgid "Please wait…"
-msgstr ""
+msgstr "Vänta…"
 
 #: src/web/clients/trustee/shuffle.ml:121
 msgid "Please wait… "
-msgstr ""
+msgstr "Vänta… "
 
 #: src/web/clients/admin/elections.ml:481
 msgid "Poll"
-msgstr ""
+msgstr "Val"
 
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
@@ -1095,19 +1110,19 @@ msgstr "Drivs av "
 
 #: src/web/clients/admin/elections.ml:282
 msgid "Preview"
-msgstr ""
+msgstr "Förhandsgranska"
 
 #: src/web/clients/admin/questions.ml:1029
 msgid "Preview voter's interface"
-msgstr ""
+msgstr "Förhandsgranska väljargränssnittet"
 
 #: src/web/clients/admin/preview.ml:49
 msgid "Preview will open in a new tab"
-msgstr ""
+msgstr "Förhandsgranskningen öppnas i en ny flik"
 
 #: src/web/clients/trustee/shuffle.ml:110
 msgid "Private key is missing!"
-msgstr ""
+msgstr "Den privata nyckeln saknas!"
 
 #. src/web/server/common/pages_admin.ml:492
 #. src/web/server/common/pages_admin.ml:466
@@ -1118,67 +1133,69 @@ msgstr "Fortsätt"
 
 #: src/web/clients/admin/trustees_tab.ml:229
 msgid "Proceed to key generation"
-msgstr ""
+msgstr "Fortsätt till nyckelgenerering"
 
 #: src/web/clients/admin/trustees_tab.ml:238
 msgid "Proceed to next step? This will freeze the list of trustees."
-msgstr ""
+msgstr "Fortsätta till nästa steg? Då låses listan över valförvaltare."
 
 #: src/web/clients/admin/questions.ml:901
 msgid "Proposed answers:"
-msgstr ""
+msgstr "Föreslagna svar:"
 
 #: src/web/clients/admin/questions.ml:603
 msgid "Proposed grades:"
-msgstr ""
+msgstr "Föreslagna betyg:"
 
 #: src/web/clients/credauth/generate.ml:95
 msgid "Public credentials:"
-msgstr ""
+msgstr "Offentliga röstningsuppgifter:"
 
 #: src/web/clients/trustee/generate.ml:145
 msgid "Public key registration failed! Please refresh and/or restart from the beginning."
 msgstr ""
+"Det gick inte att registrera den publika nyckeln! Läs in sidan igen och "
+"börja om från början."
 
 #: src/web/clients/trustee/generate.ml:135
 msgid "Public key registration succeeded!"
-msgstr ""
+msgstr "Den publika nyckeln har registrerats!"
 
 #: src/web/clients/admin/elections.ml:1516
 msgid "Public name of the administrator:"
-msgstr ""
+msgstr "Valadministratörens offentliga namn:"
 
 #: src/web/clients/admin/elections.ml:1509
 msgid "Public name of the administrator: "
-msgstr ""
+msgstr "Valadministratörens offentliga namn: "
 
 #: src/web/clients/admin/elections.ml:1311
 msgid "Publish: "
-msgstr ""
+msgstr "Publicera: "
 
 #: src/web/clients/admin/questions.ml:890
 msgid "Question "
-msgstr ""
+msgstr "Fråga "
 
 #: src/web/clients/admin/questions.ml:276
 msgid "Question #%d has too many choices, voting will fail!"
-msgstr ""
+msgstr "Fråga nr %d har för många svarsalternativ. Det går inte att rösta!"
 
 #: src/web/clients/admin/elections.ml:159
 msgid "Questions"
-msgstr ""
+msgstr "Frågor"
 
 #: src/web/clients/admin/questions.ml:1042
 msgid "Questions:"
-msgstr ""
+msgstr "Frågor:"
 
 #: src/web/clients/admin/questions.ml:1063
 msgid "Questions (non editable):"
-msgstr ""
+msgstr "Frågor (kan inte redigeras):"
 
 #: src/web/clients/admin/elections.ml:2070
 msgid "Ready to create:"
-msgstr ""
+msgstr "Klar att skapa:"
 
 #. src/web/clients/admin/trustees_tab.ml:702
 #. src/web/clients/admin/trustees_tab.ml:547
@@ -1190,26 +1207,29 @@ msgstr "Uppdatera status"
 #: src/web/common/mails_admin.ml:153
 msgid "Regarding your private key, it is crucial you save it (otherwise the election will be canceled) and store it in a secure location (if your private key is known together with the private keys of the other trustees, then vote privacy is no longer guaranteed)."
 msgstr ""
+"Spara din privata nyckel och förvara den på en säker plats – annars måste "
+"valet ställas in. Om någon får tag på din privata nyckel och de andra "
+"valförvaltarnas privata nycklar kan valhemligheten inte längre garanteras."
 
 #: src/web/clients/admin/trustees_tab.ml:554
 msgid "Release tally"
-msgstr ""
+msgstr "Publicera resultatet"
 
 #: src/web/clients/credop/credop.ml:72
 msgid "Remaining resend credits:"
-msgstr ""
+msgstr "Krediter kvar för att skicka om:"
 
 #: src/web/clients/credop/credop.ml:270
 msgid "Resend"
-msgstr ""
+msgstr "Skicka igen"
 
 #: src/web/clients/credop/credop.ml:276
 msgid "Resend private credentials"
-msgstr ""
+msgstr "Skicka privata röstningsuppgifter igen"
 
 #: src/web/clients/admin/trustees_tab.ml:256
 msgid "Reset and start from scratch"
-msgstr ""
+msgstr "Återställ och börja om från början"
 
 #: src/web/common/pages_common.ml:54
 msgid "Restricted mode"
@@ -1217,67 +1237,74 @@ msgstr "Begränsat läge"
 
 #: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
 msgid "Results page"
-msgstr ""
+msgstr "Resultatsida"
 
 #: src/web/clients/admin/elections.ml:1390
 msgid "Right to left"
-msgstr ""
+msgstr "Höger till vänster"
 
 #: src/web/clients/admin/admin.ml:208
 msgid "Running or finished elections:"
-msgstr ""
+msgstr "Pågående eller avslutade val:"
 
 #: src/web/clients/admin/questions.ml:513
 msgid "STV method"
-msgstr ""
+msgstr "STV-metoden"
 
 #: src/web/clients/trustee/generate.ml:183
 msgid "Save the fingerprint above."
-msgstr ""
+msgstr "Spara fingeravtrycket ovan."
 
 #: src/web/common/mails_admin.ml:139
 msgid "Save the fingerprint of your verification key. Once the election is open, you must check that it is present in the set of verification keys published by the server."
 msgstr ""
+"Spara verifieringsnyckelns fingeravtryck. När valet har öppnat måste du "
+"kontrollera att nyckeln finns bland de verifieringsnycklar som servern har "
+"publicerat."
 
 #: src/web/clients/credauth/generate.ml:142
 msgid "Save the two fingerprints above."
-msgstr ""
+msgstr "Spara de två fingeravtrycken ovan."
 
 #: src/web/clients/admin/elections.ml:2123
 msgid "Seal"
-msgstr ""
+msgstr "Försegla"
 
 #: src/web/clients/admin/elections.ml:2149
 msgid "Sealing"
-msgstr ""
+msgstr "Försegling"
 
 #: src/web/clients/admin/elections.ml:2155
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
+"Försegling låser vissa inställningar för valet, till exempel automatiska "
+"datum."
 
 #: src/web/clients/admin/elections.ml:2160
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
+"Försegling och öppning loggas. Loggens fingeravtryck publiceras på valets "
+"huvudsida så att alla, till exempel oberoende granskare, kan se det."
 
 #: src/web/server/common/mails_admin.ml:159
 msgid "Secret key:"
-msgstr ""
+msgstr "Hemlig nyckel:"
 
 #: src/web/clients/admin/elections.ml:501
 msgid "Security"
-msgstr ""
+msgstr "Säkerhet"
 
 #: src/web/clients/admin/questions.ml:351
 msgid "Select propositions"
-msgstr ""
+msgstr "Välj förslag"
 
 #: src/web/clients/admin/trustees_tab.ml:664
 msgid "Select this trustee"
-msgstr ""
+msgstr "Välj den här valförvaltaren"
 
 #: src/web/clients/admin/elections.ml:86
 msgid "Selecting CAS authentication requires setting a valid CAS server"
-msgstr ""
+msgstr "Om du väljer CAS-autentisering måste du ange en giltig CAS-server"
 
 #: src/web/clients/admin/elections.ml:1664
 msgid "Send an e-mail to the credential authority"
