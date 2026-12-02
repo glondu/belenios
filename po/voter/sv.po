@@ -8,863 +8,898 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-02 13:51+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/voter/"
+"sv/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: sv\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: src/web/server/common/pages_common.ml:349
 msgid " (if you forgot it, for example)."
-msgstr ""
+msgstr " (om du har glömt det, till exempel)."
 
 #: src/web/common/pages_common.ml:246
 msgid " A confirmation e-mail has been sent to you."
-msgstr ""
+msgstr " Ett bekräftelsemeddelande har skickats till dig."
 
 #: src/web/common/pages_common.ml:244
 msgid " anytime during the election."
-msgstr ""
+msgstr " när som helst under valet."
 
 #: src/web/common/pages_common.ml:233
 msgid " as user "
-msgstr ""
+msgstr " som användare "
 
 #: src/web/clients/election/ballots.ml:59
 msgid " ballot(s) have been accepted so far."
-msgstr ""
+msgstr " röstsedel har hittills godkänts."
 
 #: src/web/clients/election/ballots.ml:69
 msgid " ballot(s) have been accepted, and "
-msgstr ""
+msgstr " röstsedel har godkänts, och "
 
 #: src/web/clients/election/ballots.ml:63
 msgid " ballot(s) have been accepted."
-msgstr ""
+msgstr " röstsedel har godkänts."
 
 #: src/web/clients/election/home.ml:422
 msgid " for more information."
-msgstr ""
+msgstr " för mer information."
 
 #: src/web/common/pages_common.ml:235
 msgid " has been accepted."
-msgstr ""
+msgstr " har godkänts."
 
 #: src/web/clients/election/ballots.ml:71
 msgid " have been tallied."
-msgstr ""
+msgstr " har räknats."
 
 #: src/web/server/common/pages_common.ml:551
 msgid " in the following box: "
-msgstr ""
+msgstr " i följande ruta: "
 
 #: src/web/common/pages_common.ml:253
 msgid " is rejected, because "
-msgstr ""
+msgstr " avvisas, eftersom "
 
 #: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
 msgid "%d blank ballot(s)"
-msgstr ""
+msgstr "Antal tomma röstsedlar: %d"
 
 #: src/web/clients/election/home.ml:448 src/web/clients/election/home.ml:358
 msgid "%d invalid ballot(s)"
-msgstr ""
+msgstr "Antal ogiltiga röstsedlar: %d"
 
 #: src/web/clients/election/home.ml:206
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
+"%d av följande %d valförvaltare [publika nycklar] krävs för att dekryptera "
+"valresultatet:"
 
 #: src/web/clients/election/home.ml:376 src/web/clients/election/home.ml:345
 msgid "%d valid (non-blank) ballot(s)"
-msgstr ""
+msgstr "Antal giltiga, icke tomma röstsedlar: %d"
 
 #: src/web/clients/election/home.ml:377 src/web/clients/election/home.ml:346
 msgid "%d valid ballot(s)"
-msgstr ""
+msgstr "Antal giltiga röstsedlar: %d"
 
 #: src/web/clients/election/advanced.ml:136
 msgid "(available in the "
-msgstr ""
+msgstr "(tillgänglig i "
 
 #: src/web/clients/election/advanced.ml:138
 msgid "), or any compatible booth."
-msgstr ""
+msgstr "), eller i en annan kompatibel röstningsklient."
 
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
-msgstr ""
+msgstr ", eller "
 
 #: src/web/clients/election/home.ml:410
 msgid "A Condorcet winner is a candidate that is preferred over all the other candidates."
 msgstr ""
+"En Condorcet-vinnare är en kandidat som föredras framför alla andra "
+"kandidater."
 
 #: src/web/clients/election/home.ml:455
 msgid "A ballot is invalid if two candidates have been given the same preference order or if a rank is missing."
 msgstr ""
+"En röstsedel är ogiltig om två kandidater har fått samma rangordning eller "
+"om en rang saknas."
 
 #: src/web/clients/election/advanced.ml:141
 msgid "A specification of encrypted ballots is also available in the sources."
-msgstr ""
+msgstr "En specifikation av krypterade röstsedlar finns också i källkoden."
 
 #: src/web/server/common/pages_common.ml:500
 msgid "A verification code has been sent to %s."
-msgstr ""
+msgstr "En verifieringskod har skickats till %s."
 
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
-msgstr ""
+msgstr "Om valet"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
-msgstr ""
+msgstr "Godkända röstsedlar"
 
 #: src/web/clients/election/home.ml:364
 msgid "According to Majority Judgment, the ranking is:"
-msgstr ""
+msgstr "Enligt Majority Judgment är rangordningen:"
 
 #: src/web/server/common/pages_common.ml:96
 msgid "Administer elections"
-msgstr ""
+msgstr "Administrera val"
 
 #. src/web/server/common/pages_common.ml:102
 #: src/web/clients/election/common.ml:62
 msgid "Administer this election"
-msgstr ""
+msgstr "Administrera det här valet"
 
 #: src/web/clients/election/home.ml:103
 msgid "Administrator"
-msgstr ""
+msgstr "Valadministratör"
 
 #: src/web/clients/election/advanced.ml:52 src/web/clients/election/common.ml:58
 msgid "Advanced mode"
-msgstr ""
+msgstr "Avancerat läge"
 
 #: src/web/clients/election/home.ml:178
 msgid "All of the following trustees (verification keys) are needed to decrypt the result:"
 msgstr ""
+"Alla följande valförvaltare (verifieringsnycklar) behövs för att dekryptera "
+"resultatet:"
 
 #: src/web/clients/election/advanced.ml:108
 msgid "Alternatively, you can also upload a file containing your ballot:"
-msgstr ""
+msgstr "Alternativt kan du ladda upp en fil som innehåller din röstsedel:"
 
 #: src/web/server/common/mails_voter.ml:283
 msgid "Alternatively, you can follow the link:"
-msgstr ""
+msgstr "Alternativt kan du följa länken:"
 
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
-msgstr ""
+msgstr "Granskningsdata är inte tillgängliga."
 
 #: src/web/clients/election/common.ml:53
 msgid "Audit data: "
-msgstr ""
+msgstr "Granskningsdata: "
 
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 #: src/web/server/common/pages_common.ml:511
 msgid "Authenticate"
-msgstr ""
+msgstr "Autentisera"
 
 #: src/web/server/common/pages_common.ml:252
 msgid "Authenticate with %s"
-msgstr ""
+msgstr "Autentisera med %s"
 
 #: src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
-msgstr ""
+msgstr "Autentisering"
 
 #. src/web/server/common/pages_common.ml:427
 #: src/web/server/common/pages_common.ml:569
 msgid "Authentication failed"
-msgstr ""
+msgstr "Autentiseringen misslyckades"
 
 #: src/web/server/common/pages_common.ml:433
 msgid "Authentication failed, probably because of a bad username or password, or you are not allowed to perform this operation."
 msgstr ""
+"Autentiseringen misslyckades, troligen på grund av felaktigt användarnamn "
+"eller lösenord, eller för att du saknar behörighet att utföra åtgärden."
 
 #: src/web/server/common/pages_common.ml:585
 msgid "Authentication impossible"
-msgstr ""
+msgstr "Det går inte att autentisera"
 
 #: src/web/server/common/pages_common.ml:580
 msgid "Authentication is impossible."
-msgstr ""
+msgstr "Det går inte att autentisera."
 
 #: src/web/clients/election/advanced.ml:150
 msgid "Back to election home"
-msgstr ""
+msgstr "Tillbaka till valet"
 
 #: src/web/server/common/pages_common.ml:527
 msgid "Bad e-mail address!"
-msgstr ""
+msgstr "Ogiltig e-postadress!"
 
 #: src/web/server/common/pages_common.ml:526
 msgid "Bad security code!"
-msgstr ""
+msgstr "Ogiltig säkerhetskod!"
 
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
-msgstr ""
+msgstr "Med vänlig hälsning,"
 
 #: src/web/clients/election/home.ml:517
 msgid "Blank vote"
-msgstr ""
+msgstr "Blankröst"
 
 #: src/web/clients/election/advanced.ml:145
 msgid "Booths available on this server:"
-msgstr ""
+msgstr "Röstningsklienter tillgängliga på den här servern:"
 
 #: src/web/clients/common/secondary_ui.ml:73
 msgid "By using this site, you accept our "
-msgstr ""
+msgstr "Genom att använda den här webbplatsen godkänner du våra "
 
 #: src/web/server/common/pages_common.ml:595
 msgid "Click here"
-msgstr ""
+msgstr "Klicka här"
 
 #: src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:92
 msgid "Compare"
-msgstr ""
+msgstr "Jämför"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:74
 msgid "Compute fingerprint"
-msgstr ""
+msgstr "Beräkna fingeravtryck"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:35
 msgid "Computed fingerprint:"
-msgstr ""
+msgstr "Beräknat fingeravtryck:"
 
 #: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
-msgstr ""
+msgstr "Bekräfta"
 
 #: src/web/clients/jslib/belenios_jslib.ml:143
 msgid "Could not get server configuration!"
-msgstr ""
+msgstr "Det gick inte att hämta serverkonfigurationen!"
 
 #: src/web/clients/election/home.ml:224
 msgid "Credentials authority"
-msgstr ""
+msgstr "Utfärdare av röstningsuppgifter"
 
 #: src/web/clients/election/home.ml:229
 msgid "Credentials fingerprint"
-msgstr ""
+msgstr "Röstningsuppgifternas fingeravtryck"
 
 #. src/web/server/common/mails_voter.ml:204
 #: src/web/server/common/mails_voter.ml:264
 msgid "Dear %s,"
-msgstr ""
+msgstr "Hej %s,"
 
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 #: src/web/server/common/pages_common.ml:540
 msgid "E-mail address:"
-msgstr ""
+msgstr "E-postadress:"
 
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
-msgstr ""
+msgstr "Valets fingeravtryck"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
-msgstr ""
+msgstr "Valets startsida"
 
 #: src/web/clients/election/home.ml:89
 msgid "Election identifier"
-msgstr ""
+msgstr "Valets identifierare"
 
 #: src/web/clients/jslib/belenios_jslib.ml:270
 msgid "Election public URL"
-msgstr ""
+msgstr "Valets offentliga URL"
 
 #: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
 msgid "Election server"
-msgstr ""
+msgstr "Valserver"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
-msgstr ""
+msgstr "Krypterad röstsedel i JSON-format"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
-msgstr ""
+msgstr "Fel"
 
 #: src/web/clients/election/ballots.ml:97
 msgid "Error while loading ballots!"
-msgstr ""
+msgstr "Det gick inte att läsa in röstsedlarna!"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:83
 msgid "Expected fingerprint:"
-msgstr ""
+msgstr "Förväntat fingeravtryck:"
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
-msgstr ""
+msgstr "MISSLYCKADES!"
 
 #: src/web/clients/election/advanced.ml:112
 msgid "File:"
-msgstr ""
+msgstr "Fil:"
 
 #: src/web/clients/election/home.ml:288
 msgid "Final fingerprint"
-msgstr ""
+msgstr "Slutligt fingeravtryck"
 
 #: src/web/clients/election/home.ml:276
 msgid "Fingerprint of the encrypted tally"
-msgstr ""
+msgstr "Fingeravtryck för den krypterade sammanräkningen"
 
 #: src/web/clients/election/home.ml:248
 msgid "Fingerprint of the encrypted tally after shuffles:"
-msgstr ""
+msgstr "Fingeravtryck för den krypterade sammanräkningen efter blandning:"
 
 #: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
-msgstr ""
+msgstr "Åtkomst nekad"
 
 #: src/web/common/pages_common.ml:69
 msgid "Get the source code"
-msgstr ""
+msgstr "Hämta källkoden"
 
 #. src/web/common/pages_common.ml:274
 #: src/web/clients/election/ballots.ml:50 src/web/server/common/pages_voter.ml:74
 msgid "Go back to election"
-msgstr ""
+msgstr "Tillbaka till valet"
 
 #: src/web/server/common/mails_voter.ml:130
 msgid "If the above link does not work:"
-msgstr ""
+msgstr "Om länken ovan inte fungerar:"
 
 #: src/web/server/common/pages_voter.ml:55
 msgid "If you want to vote, you must "
-msgstr ""
+msgstr "Om du vill rösta måste du "
 
 #: src/web/clients/election/home.ml:483
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
+"I vår implementation använder vi kandidatlistans ordning i valet för att "
+"avgöra vilken kandidat som väljs eller åker ut när flera kandidater har lika "
+"många röster."
 
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
+"Den innehåller alla inskickade röstsedlar i klartext, i slumpmässig ordning."
 
 #: src/web/clients/election/home.ml:572
 msgid "It is up to you to apply your favorite counting method."
-msgstr ""
+msgstr "Du avgör själv vilken sammanräkningsmetod du vill använda."
 
 #: src/web/clients/election/home.ml:723
 msgid "It will open at %s (time left: %s)."
-msgstr ""
+msgstr "Det öppnar kl. %s (tid kvar: %s)."
 
 #: src/web/clients/election/home.ml:588
 msgid "JSON result"
-msgstr ""
+msgstr "JSON-resultat"
 
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
-msgstr ""
+msgstr "Språk:"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
-msgstr ""
+msgstr "Läser in…"
 
 #. src/web/server/common/pages_common.ml:412
 #. src/web/server/common/pages_common.ml:320
 #. src/web/server/common/pages_common.ml:280
 #: src/web/server/common/pages_common.ml:510
 msgid "Log in"
-msgstr ""
+msgstr "Logga in"
 
 #: src/web/server/common/pages_common.ml:251
 msgid "Log in with %s"
-msgstr ""
+msgstr "Logga in med %s"
 
 #: src/web/clients/election/home.ml:494
 msgid "Look at the raw events for more details."
-msgstr ""
+msgstr "Titta på råhändelserna för mer information."
 
 #: src/web/clients/election/home.ml:478
 msgid "Many variants of STV exist, depending for example on how to break ties."
 msgstr ""
+"Det finns många varianter av STV, till exempel när det gäller hur lika "
+"resultat avgörs."
 
 #: src/web/server/common/pages_common.ml:582
 msgid "Maybe cookies are blocked."
-msgstr ""
+msgstr "Kanske är cookies blockerade."
 
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
-msgstr ""
+msgstr "Hittades inte"
 
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
-msgstr ""
+msgstr "Antal godkända röstsedlar: "
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
-msgstr ""
+msgstr "Antal väljare"
 
 #: src/web/server/common/mails_voter.ml:147
 msgid "Number of votes:"
-msgstr ""
+msgstr "Antal röster:"
 
 #: src/web/server/common/mails_voter.ml:154
 msgid "Only the last vote counts."
-msgstr ""
+msgstr "Endast den senaste rösten räknas."
 
 #: src/web/server/common/pages_common.ml:392
 msgid "Password:"
-msgstr ""
+msgstr "Lösenord:"
 
 #: src/web/server/common/pages_common.ml:549
 msgid "Please enter "
-msgstr ""
+msgstr "Ange "
 
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
-msgstr ""
+msgstr "Ange verifieringskoden du fick via e-post:"
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
-msgstr ""
+msgstr "Logga in:"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:61
 msgid "Please paste the data for which you want to compute the fingerprint in the text area below:"
 msgstr ""
+"Klistra in de data vars fingeravtryck du vill beräkna i textrutan nedan:"
 
 #: src/web/clients/election/advanced.ml:69
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
-msgstr ""
+msgstr "Klistra in din krypterade röstsedel i JSON-format i följande ruta:"
 
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
-msgstr ""
+msgstr "Rösta här med din personliga länk:"
 
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
-msgstr ""
+msgstr "Drivs av "
 
 #. src/web/server/common/pages_common.ml:233
 #. src/web/server/common/pages_common.ml:225
 #: src/web/clients/election/advanced.ml:222
 msgid "Proceed"
-msgstr ""
+msgstr "Fortsätt"
 
 #: src/web/clients/election/advanced.ml:182
 msgid "Processing ballot"
-msgstr ""
+msgstr "Behandlar röstsedeln"
 
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
-msgstr ""
+msgstr "Valets offentliga sida:"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
-msgstr ""
+msgstr "Råhändelser"
 
 #: src/web/server/common/pages_common.ml:598
 msgid "Redirection"
-msgstr ""
+msgstr "Omdirigering"
 
 #: src/web/clients/election/home.ml:701
 msgid "Refresh status"
-msgstr ""
+msgstr "Uppdatera status"
 
 #: src/web/common/pages_common.ml:54
 msgid "Restricted mode"
-msgstr ""
+msgstr "Begränsat läge"
 
 #: src/web/server/common/mails_voter.ml:239
 msgid "Results will be published on the election page"
-msgstr ""
+msgstr "Resultaten publiceras på valets sida"
 
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
-msgstr ""
+msgstr "Fingeravtryck för förseglingsloggen"
 
 #: src/web/clients/election/home.ml:813
 msgid "See accepted ballots"
-msgstr ""
+msgstr "Visa godkända röstsedlar"
 
 #: src/web/clients/jslib/belenios_jslib.ml:336
 msgid "Session expired"
-msgstr ""
+msgstr "Sessionen har löpt ut"
 
 #: src/web/server/common/pages_common.ml:181
 msgid "Set"
-msgstr ""
+msgstr "Ställ in"
 
 #: src/web/clients/election/home.ml:415
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
+"Det finns flera metoder för att avgöra vilken kandidat som ska väljas när "
+"ingen vinner enligt Condorcet."
 
 #. src/web/clients/jslib/belenios_jslib.ml:261
 #: src/web/clients/jslib/belenios_jslib.ml:275
 msgid "Smart ballot tracker"
-msgstr ""
+msgstr "Smart röstsedelsspårare"
 
 #: src/web/common/pages_common.ml:71
 msgid "Specification"
-msgstr ""
+msgstr "Specifikation"
 
 #: src/web/clients/election/home.ml:786
 msgid "Start"
-msgstr ""
+msgstr "Starta"
 
 #. src/web/clients/election/advanced.ml:62
 #. src/web/server/common/pages_common.ml:554
 #. src/web/server/common/pages_common.ml:470
 #: src/web/clients/election/advanced.ml:101
 msgid "Submit"
-msgstr ""
+msgstr "Skicka in"
 
 #: src/web/clients/election/advanced.ml:157
 msgid "Submit by copy/paste"
-msgstr ""
+msgstr "Skicka in genom att klistra in"
 
 #: src/web/clients/election/advanced.ml:159
 msgid "Submit by file"
-msgstr ""
+msgstr "Skicka in som fil"
 
 #: src/web/clients/election/home.ml:490
 msgid "Such candidates are marked as \"TieWin\" when they are elected and as \"TieLose\" if they have lost."
 msgstr ""
+"Sådana kandidater markeras med \"TieWin\" när de väljs och med \"TieLose\" "
+"om de förlorar."
 
 #: src/web/common/pages_common.ml:73
 msgid "Terms of service"
-msgstr ""
+msgstr "Användarvillkor"
 
 #: src/web/common/pages_common.ml:249
 msgid "Thank you for voting!"
-msgstr ""
+msgstr "Tack för att du röstade!"
 
 #: src/web/clients/election/home.ml:427
 msgid "The Schulze winners are:"
-msgstr ""
+msgstr "Schulze-vinnarna är:"
 
 #: src/web/clients/election/home.ml:499
 msgid "The Single Transferable Vote winners are:"
-msgstr ""
+msgstr "Vinnarna med enkel överförbar röst är:"
 
 #: src/web/clients/election/home.ml:710
 msgid "The election is being prepared. Please come back later."
-msgstr ""
+msgstr "Valet förbereds. Kom tillbaka senare."
 
 #: src/web/clients/election/home.ml:757 src/web/clients/election/home.ml:751
 msgid "The election is closed and being tallied."
-msgstr ""
+msgstr "Valet är stängt och rösterna räknas."
 
 #: src/web/clients/election/home.ml:742
 msgid "The election will close at %s (time left: %s)."
-msgstr ""
+msgstr "Valet stänger kl. %s (tid kvar: %s)."
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:47
 msgid "The fingerprints differ!"
-msgstr ""
+msgstr "Fingeravtrycken skiljer sig åt!"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:46
 msgid "The fingerprints match!"
-msgstr ""
+msgstr "Fingeravtrycken stämmer överens!"
 
 #: src/web/clients/election/home.ml:583
 msgid "The raw results can be viewed in the "
-msgstr ""
+msgstr "Råresultaten kan visas under "
 
 #: src/web/clients/election/home.ml:475
 msgid "There has been at least one tie."
-msgstr ""
+msgstr "Minst ett oavgjort resultat har förekommit."
 
 #: src/web/server/common/pages_common.ml:459
 msgid "This code is composed of 6 digits. It can take up to 15 minutes to be delivered, please be patient."
 msgstr ""
+"Koden består av 6 siffror. Det kan ta upp till 15 minuter innan den kommer "
+"fram, så ha tålamod."
 
 #: src/web/server/common/site_common.ml:38
 msgid "This election does not exist. This may happen for elections that have not yet been open or have been deleted."
 msgstr ""
+"Det här valet finns inte. Det kan bero på att valet ännu inte har öppnats "
+"eller har tagits bort."
 
 #: src/web/clients/election/home.ml:761
 msgid "This election has been tallied."
-msgstr ""
+msgstr "Det här valet har räknats."
 
 #: src/web/clients/election/home.ml:762
 msgid "This election is archived."
-msgstr ""
+msgstr "Det här valet är arkiverat."
 
 #: src/web/clients/election/home.ml:731
 msgid "This election is currently closed."
-msgstr ""
+msgstr "Det här valet är för närvarande stängt."
 
 #: src/web/server/common/mails_voter.ml:229 src/web/common/pages_common.ml:209
 msgid "This vote replaces any previous vote."
-msgstr ""
+msgstr "Den här rösten ersätter en eventuell tidigare röst."
 
 #: src/web/clients/election/home.ml:400 src/web/clients/election/home.ml:338
 msgid "Tie:"
-msgstr ""
+msgstr "Oavgjort:"
 
 #: src/web/server/common/mails_voter.ml:125
 msgid "To cast a vote, you will also need a password, sent in a separate email."
 msgstr ""
+"För att kunna rösta behöver du också ett lösenord som skickas i ett separat "
+"e-postmeddelande."
 
 #: src/web/server/common/mails_voter.ml:90
 msgid "To get more information, please contact:"
-msgstr ""
+msgstr "Kontakta följande adress för mer information:"
 
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
-msgstr ""
+msgstr "Sammanlagd vikt för godkända röstsedlar:"
 
 #: src/web/clients/election/home.ml:262
 msgid "Trustees shuffled the ballots in the following order:"
-msgstr ""
+msgstr "Valförvaltarna blandade röstsedlarna i följande ordning:"
 
 #: src/web/clients/election/home.ml:627
 msgid "Unsupported question type"
-msgstr ""
+msgstr "Frågetypen stöds inte"
 
 #: src/web/server/common/mails_voter.ml:271
 msgid "Use the following code:"
-msgstr ""
+msgstr "Använd följande kod:"
 
 #. src/web/server/common/pages_common.ml:287
 #. src/web/server/common/mails_voter.ml:137
 #: src/web/server/common/pages_common.ml:355
 msgid "Username:"
-msgstr ""
+msgstr "Användarnamn:"
 
 #: src/web/clients/election/home.ml:117
 msgid "Voter list fingerprint"
-msgstr ""
+msgstr "Röstlängdens fingeravtryck"
 
 #: src/web/clients/election/home.ml:140
 msgid "Voters' total weight"
-msgstr ""
+msgstr "Väljarnas sammanlagda vikt"
 
 #: src/web/server/common/pages_voter.ml:66
 msgid "Warning:"
-msgstr ""
+msgstr "Varning:"
 
 #: src/web/server/common/mails_voter.ml:292
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
+"Varning: Koden gäller i 15 minuter. Tidigare koder som skickats till den här "
+"adressen är inte längre giltiga."
 
 #: src/web/server/common/mails_voter.ml:104
 msgid "Warning: this e-mail contains personal and confidential material and should not be transmitted."
 msgstr ""
+"Varning: det här e-postmeddelandet innehåller personlig och konfidentiell "
+"information och får inte vidarebefordras."
 
 #: src/web/clients/election/home.ml:419
 msgid "We use here the Schulze method and we refer voters to "
-msgstr ""
+msgstr "Här använder vi Schulze-metoden och hänvisar väljare till "
 
 #: src/web/server/common/pages_common.ml:194 src/web/common/pages_common.ml:108
 msgid "Wish to help with translations?"
-msgstr ""
+msgstr "Vill du hjälpa till med översättningar?"
 
 #: src/web/clients/election/advanced.ml:213
 msgid "You are about to submit a ballot with smart ballot tracker %s."
-msgstr ""
+msgstr "Du håller på att skicka in en röstsedel med smart röstsedelsspårare %s."
 
 #: src/web/server/common/mails_voter.ml:153
 msgid "You are allowed to vote several times."
-msgstr ""
+msgstr "Du får rösta flera gånger."
 
 #: src/web/server/common/pages_common.ml:480
 msgid "You are authenticating as a voter."
-msgstr ""
+msgstr "Du loggar in som väljare."
 
 #: src/web/server/common/pages_common.ml:479
 msgid "You are authenticating as an administrator."
-msgstr ""
+msgstr "Du loggar in som valadministratör."
 
 #: src/web/server/common/mails_voter.ml:109
 msgid "You are listed as a voter for the election"
-msgstr ""
+msgstr "Du är upptagen som väljare i valet"
 
 #: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
-msgstr ""
+msgstr "Du har inte behörighet att komma åt den här sidan!"
 
 #: src/web/server/common/pages_common.ml:439
 msgid "You can "
-msgstr ""
+msgstr "Du kan "
 
 #: src/web/server/common/pages_common.ml:343
 msgid "You can also "
-msgstr ""
+msgstr "Du kan också "
 
 #: src/web/clients/election/home.ml:663
 msgid "You can also download the "
-msgstr ""
+msgstr "Du kan också hämta "
 
 #: src/web/common/pages_common.ml:242
 msgid "You can check its presence in the "
-msgstr ""
+msgstr "Du kan kontrollera om den finns i "
 
 #: src/web/server/common/mails_voter.ml:233
 msgid "You can check its presence in the ballot box, accessible at"
-msgstr ""
+msgstr "Du kan kontrollera om den finns i röstningsurnan på"
 
 #: src/web/clients/election/advanced.ml:133
 msgid "You can create an encrypted ballot by using the command-line tool "
-msgstr ""
+msgstr "Du kan skapa en krypterad röstsedel med kommandoradsverktyget "
 
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
-msgstr ""
+msgstr "Du kan inte autentisera just nu."
 
 #. src/web/server/common/pages_common.ml:564
 #: src/web/server/common/pages_common.ml:571
 msgid "You cannot log in now. Please try later."
-msgstr ""
+msgstr "Du kan inte logga in just nu. Försök igen senare."
 
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
-msgstr ""
+msgstr "Din röst i "
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
-msgstr ""
+msgstr "Dina röstningsuppgifter för valet %s"
 
 #: src/web/server/common/mails_voter.ml:141
 msgid "Your credential:"
-msgstr ""
+msgstr "Dina röstningsuppgifter:"
 
 #: src/web/server/common/mails_voter.ml:268
 msgid "Your e-mail address has been used to authenticate with our Belenios server."
 msgstr ""
+"Din e-postadress har använts för att autentisera dig med vår Belenios-server."
 
 #: src/web/server/common/mails_voter.ml:221
 msgid "Your smart ballot tracker is"
-msgstr ""
+msgstr "Din smarta röstsedelsspårare är"
 
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
-msgstr ""
+msgstr "Din smarta röstsedelsspårare är "
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"
-msgstr ""
+msgstr "Din röst i valet"
 
 #: src/web/server/common/mails_voter.ml:201
 msgid "Your vote for election %s"
-msgstr ""
+msgstr "Din röst i valet %s"
 
 #: src/web/server/common/pages_voter.ml:68
 msgid "Your vote was not recorded!"
-msgstr ""
+msgstr "Din röst registrerades inte!"
 
 #: src/web/server/common/mails_voter.ml:219 src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
-msgstr ""
+msgstr "Din vikt är %s."
 
 #: src/web/common/pages_common.ml:230
 msgid "ballot box"
-msgstr ""
+msgstr "röstningsurna"
 
 #: src/web/server/common/pages_common.ml:347
 msgid "change your password"
-msgstr ""
+msgstr "byta ditt lösenord"
 
 #: src/web/server/common/pages_common.ml:344
 msgid "create an account"
-msgstr ""
+msgstr "skapa ett konto"
 
 #: src/web/clients/election/advanced.ml:120
 msgid "direct link"
-msgstr ""
+msgstr "direktlänk"
 
 #: src/web/server/common/mails_voter.ml:214
 msgid "has been recorded."
-msgstr ""
+msgstr "har registrerats."
 
 #: src/web/clients/election/common.ml:54
 msgid "parameters"
-msgstr ""
+msgstr "parametrar"
 
 #: src/web/clients/election/common.ml:56
 msgid "public data"
-msgstr ""
+msgstr "offentliga data"
 
 #: src/web/clients/election/home.ml:651
 msgid "raw result"
-msgstr ""
+msgstr "råresultat"
 
 #: src/web/common/confirmation.ml:30
 msgid "some proofs failed verification"
-msgstr ""
+msgstr "vissa bevis gick inte att verifiera"
 
 #: src/web/clients/election/advanced.ml:137
 msgid "sources"
-msgstr ""
+msgstr "källkoden"
 
 #: src/web/server/common/pages_voter.ml:57
 msgid "start from the beginning"
-msgstr ""
+msgstr "börja om från början"
 
 #: src/web/clients/common/secondary_ui.ml:74
 msgid "terms of service"
-msgstr ""
+msgstr "användarvillkor"
 
 #: src/web/clients/election/home.ml:421
 msgid "the Wikipedia page"
-msgstr ""
+msgstr "Wikipedia-sidan"
 
 #: src/web/common/confirmation.ml:25
 msgid "the election is closed"
-msgstr ""
+msgstr "valet är stängt"
 
 #: src/web/common/confirmation.ml:39
 msgid "the server responded unexpectedly"
-msgstr ""
+msgstr "servern svarade oväntat"
 
 #: src/web/common/confirmation.ml:36
 msgid "this ballot has already been accepted"
-msgstr ""
+msgstr "röstsedeln har redan godkänts"
 
 #: src/web/common/confirmation.ml:37
 msgid "this ballot has expired"
-msgstr ""
+msgstr "giltighetstiden för röstsedeln har gått ut"
 
 #: src/web/server/common/pages_common.ml:440
 msgid "try to log in again"
-msgstr ""
+msgstr "försöka logga in igen"
 
 #: src/web/common/confirmation.ml:32
 msgid "you are not allowed to revote"
-msgstr ""
+msgstr "du har inte rätt att rösta igen"
 
 #: src/web/common/confirmation.ml:26
 msgid "you are not allowed to vote"
-msgstr ""
+msgstr "du har inte rätt att rösta"
 
 #: src/web/common/confirmation.ml:34
 msgid "you are not allowed to vote with this credential"
-msgstr ""
+msgstr "du har inte rätt att rösta med de här röstningsuppgifterna"
 
 #: src/web/common/confirmation.ml:28
 msgid "your ballot has a syntax error (%s)"
-msgstr ""
+msgstr "din röstsedel har ett syntaxfel (%s)"
 
 #: src/web/common/confirmation.ml:29
 msgid "your ballot is not in canonical form"
-msgstr ""
+msgstr "din röstsedel är inte i kanonisk form"
 
 #: src/web/common/confirmation.ml:35
 msgid "your credential has a bad weight"
-msgstr ""
+msgstr "dina röstningsuppgifter har fel vikt"
 
 #: src/web/common/confirmation.ml:33
 msgid "your credential has already been used"
-msgstr ""
+msgstr "dina röstningsuppgifter har redan använts"
 
 #: src/web/common/confirmation.ml:31
 msgid "your credential is invalid"
-msgstr ""
+msgstr "dina röstningsuppgifter är ogiltiga"
 
 #: src/web/common/confirmation.ml:38
 msgid "your username is wrong"
-msgstr ""
+msgstr "ditt användarnamn är felaktigt"
