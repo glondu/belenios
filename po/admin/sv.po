@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: 2026-12-02 14:15+0000\n"
+"PO-Revision-Date: 2026-12-02 14:20+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/admin/"
@@ -1734,83 +1734,83 @@ msgstr "Okänt tillstånd!"
 
 #: src/web/clients/admin/admin.ml:460
 msgid "Unknown uuid"
-msgstr ""
+msgstr "Okänt UUID"
 
 #: src/web/clients/admin/elections.ml:2122
 msgid "Unseal"
-msgstr ""
+msgstr "Öppna förseglingen"
 
 #: src/web/clients/admin/elections.ml:907
 msgid "Upload voter file"
-msgstr ""
+msgstr "Ladda upp väljarfil"
 
 #: src/web/clients/admin/elections.ml:1685
 msgid "Use an external server"
-msgstr ""
+msgstr "Använd en extern server"
 
 #: src/web/clients/admin/trustees_tab.ml:735
 msgid "Use board from another election"
-msgstr ""
+msgstr "Använd anslagstavlan från ett annat val"
 
 #: src/web/clients/admin/trustees_tab.ml:265
 msgid "Validate board"
-msgstr ""
+msgstr "Verifiera anslagstavlan"
 
 #: src/web/clients/credop/credop.ml:63
 msgid "Variation kind"
-msgstr ""
+msgstr "Typ av förändring"
 
 #: src/web/clients/admin/elections.ml:1180
 msgid "View voter list"
-msgstr ""
+msgstr "Visa väljarlistan"
 
 #: src/web/clients/admin/elections.ml:1143 src/web/clients/admin/elections.ml:175
 msgid "Voter list"
-msgstr ""
+msgstr "Väljarlista"
 
 #: src/web/clients/admin/elections.ml:1049
 msgid "Voter list (not editable):"
-msgstr ""
+msgstr "Väljarlista (kan inte redigeras):"
 
 #. src/web/clients/admin/elections.ml:1050
 #: src/web/clients/credauth/generate.ml:197
 msgid "Voter list:"
-msgstr ""
+msgstr "Väljarlista:"
 
 #: src/web/clients/admin/elections.ml:1173
 msgid "Voter list (not editable):"
-msgstr ""
+msgstr "Väljarlista (kan inte redigeras):"
 
 #: src/web/clients/admin/elections.ml:274
 msgid "Voter's authentication"
-msgstr ""
+msgstr "Väljarautentisering"
 
 #. src/web/clients/admin/elections.ml:1901
 #: src/web/clients/admin/elections.ml:2009
 msgid "Voter's authentication:"
-msgstr ""
+msgstr "Väljarautentisering:"
 
 #: src/web/clients/admin/elections.ml:1138
 msgid "Voting records"
-msgstr ""
+msgstr "Röstningsposter"
 
 #: src/web/clients/trustee/generate.ml:272
 msgid "Waiting for the election administrator to set the threshold..."
-msgstr ""
+msgstr "Väntar på att valadministratören ska ange tröskelvärdet …"
 
 #. src/web/clients/trustee/generate.ml:229
 #. src/web/clients/trustee/generate.ml:211
 #: src/web/clients/trustee/generate.ml:293
 msgid "Waiting for the other trustees..."
-msgstr ""
+msgstr "Väntar på de andra valförvaltarna …"
 
 #: src/web/clients/admin/elections.ml:870
 msgid "Warning, this action is irreversible"
-msgstr ""
+msgstr "Varning! Åtgärden går inte att ångra"
 
 #: src/web/clients/admin/trustees_tab.ml:173
 msgid "Warning, this will delete the current list of trustees"
-msgstr ""
+msgstr "Varning! Det här tar bort den aktuella listan över valförvaltare"
 
 #: src/web/clients/admin/elections.ml:1055
 msgid "Warning:"
@@ -1826,17 +1826,17 @@ msgstr ""
 
 #: src/web/clients/admin/elections.ml:2071
 msgid "Warning: this is irreversible!"
-msgstr ""
+msgstr "Varning: det här går inte att ångra!"
 
 #. src/web/clients/admin/elections.ml:1668
 #. src/web/clients/admin/elections.ml:1602
 #: src/web/clients/admin/elections.ml:1733
 msgid "Warning: this will freeze the voter list!"
-msgstr ""
+msgstr "Varning: det här låser väljarlistan!"
 
 #: src/web/clients/admin/elections.ml:800
 msgid "Weight"
-msgstr ""
+msgstr "Vikt"
 
 #: src/web/common/pages_common.ml:108
 msgid "Wish to help with translations?"
@@ -1844,7 +1844,7 @@ msgstr "Vill du hjälpa till med översättningar?"
 
 #: src/web/server/common/pages_admin.ml:171
 msgid "You can also log in with"
-msgstr ""
+msgstr "Du kan också logga in med"
 
 #: src/web/common/pages_common.ml:242
 msgid "You can check its presence in the "
@@ -1852,75 +1852,94 @@ msgstr "Du kan kontrollera om den finns i "
 
 #: src/web/server/common/pages_admin.ml:472
 msgid "You cannot change your e-mail address right now."
-msgstr ""
+msgstr "Du kan inte ändra din e-postadress just nu."
 
 #: src/web/server/common/site_admin.ml:265
 msgid "You cannot change your password now. Please try later."
-msgstr ""
+msgstr "Du kan inte ändra lösenordet just nu. Försök igen senare."
 
 #: src/web/server/common/site_admin.ml:221
 msgid "You cannot create an account now. Please try later."
-msgstr ""
+msgstr "Du kan inte skapa ett konto just nu. Försök igen senare."
 
 #: src/web/server/common/pages_admin.ml:296
 msgid "You cannot sign up right now."
-msgstr ""
+msgstr "Du kan inte registrera dig just nu."
 
 #: src/web/clients/trustee/decrypt.ml:88
 msgid "You have already submitted a valid partial decryption!"
-msgstr ""
+msgstr "Du har redan skickat in en giltig partiell dekryptering!"
 
 #: src/web/server/common/mails_admin.ml:151
 msgid "You have been designated as the operator in the credential authority protocol for the following Belenios election:"
 msgstr ""
+"Du har utsetts till operatör i protokollet för utfärdande av "
+"röstningsuppgifter för följande Belenios-val:"
 
 #: src/web/common/mails_admin.ml:94
 msgid "You may need to resend credentials to voters who have lost them."
 msgstr ""
+"Du kan behöva skicka nya röstningsuppgifter till väljare som har tappat bort "
+"sina."
 
 #: src/web/common/mails_admin.ml:81
 msgid "You may use a script of your own or the one provided in the Belenios distribution, see instructions here:"
 msgstr ""
+"Du kan använda ett eget skript eller det som ingår i Belenios-"
+"distributionen. Se instruktionerna här:"
 
 #: src/web/clients/trustee/shuffle.ml:151
 msgid "You must record this fingerprint and check that it appears on the election result page."
 msgstr ""
+"Spara det här fingeravtrycket och kontrollera att det visas på "
+"valresultatsidan."
 
 #: src/web/clients/admin/trustees_tab.ml:719
 msgid "You must select each trustee in turn, and send them a link so that they perform their shuffle. You can also skip a trustee, but keep in mind that this reduces security."
 msgstr ""
+"Du måste välja varje valförvaltare i tur och ordning och skicka en länk så "
+"att personen kan blanda röstsedlarna. Du kan också hoppa över en "
+"valförvaltare, men tänk på att det försämrar säkerheten."
 
 #: src/web/clients/admin/trustees_tab.ml:451
 msgid "You must send each trustee their link (from the table below) so that they initialize their key for this election."
 msgstr ""
+"Du måste skicka länken i tabellen nedan till varje valförvaltare, så att "
+"personen kan skapa en nyckel för valet."
 
 #: src/web/clients/admin/trustees_tab.ml:566
 msgid "You must send each trustee their link (from the table below) so that they perform their share of the decryption."
 msgstr ""
+"Du måste skicka länken i tabellen nedan till varje valförvaltare, så att "
+"personen kan utföra sin del av dekrypteringen."
 
 #: src/web/common/mails_admin.ml:35
 msgid "You will find below the link to generate the voters' credentials, one for each voter."
-msgstr ""
+msgstr "Nedan finns länken där du skapar en röstningsuppgift per väljare."
 
 #: src/web/common/mails_admin.ml:121
 msgid "You will find below the link to your dedicated trustee interface."
-msgstr ""
+msgstr "Nedan finns länken till ditt särskilda gränssnitt för valförvaltare."
 
 #: src/web/common/mails_admin.ml:76
 msgid "You will then need to send (typically by email) each private credential to the associated voter as written in the file creds.txt."
 msgstr ""
+"Skicka sedan varje privat röstningsuppgift till motsvarande väljare, "
+"vanligtvis via e-post, enligt uppgifterna i filen creds.txt."
 
 #: src/web/clients/trustee/generate.ml:179
 msgid "You will use it to decrypt the final result."
-msgstr ""
+msgstr "Du använder den för att dekryptera slutresultatet."
 
 #: src/web/clients/credauth/generate.ml:121 src/web/common/mails_admin.ml:55
 msgid "You will use it to send credentials to voters."
-msgstr ""
+msgstr "Du använder den för att skicka röstningsuppgifter till väljarna."
 
 #: src/web/clients/admin/elections.ml:1064
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
+"Du kan inte ändra e-postadresserna när röstningsuppgifterna har skapats. "
+"Väljare med ogiltiga e-postadresser kan inte rösta."
 
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
@@ -1929,35 +1948,38 @@ msgstr "Din röst i "
 #. src/web/server/common/pages_admin.ml:442
 #: src/web/server/common/pages_admin.ml:475
 msgid "Your e-mail address"
-msgstr ""
+msgstr "Din e-postadress"
 
 #: src/web/server/common/mails_admin.ml:33
 msgid "Your e-mail address has been used to create an account on our Belenios server."
 msgstr ""
+"Din e-postadress har använts för att skapa ett konto på vår Belenios-server."
 
 #: src/web/server/common/pages_admin.ml:333
 msgid "Your e-mail address is: "
-msgstr ""
+msgstr "Din e-postadress är: "
 
 #: src/web/clients/trustee/generate.ml:238
 msgid "Your job in the key establishment protocol is done! Your private key will be needed to decrypt the election result."
 msgstr ""
+"Du är klar med din del av nyckelgenereringen! Din privata nyckel behövs för "
+"att dekryptera valresultatet."
 
 #: src/web/clients/trustee/decrypt.ml:86
 msgid "Your partial decryption has been received and checked!"
-msgstr ""
+msgstr "Din partiella dekryptering har tagits emot och kontrollerats!"
 
 #. src/web/clients/trustee/generate.ml:292
 #. src/web/clients/trustee/generate.ml:259
 #: src/web/clients/trustee/generate.ml:304
 msgid "Your private key is valid!"
-msgstr ""
+msgstr "Din privata nyckel är giltig!"
 
 #. src/web/clients/trustee/generate.ml:288
 #. src/web/clients/trustee/generate.ml:256
 #: src/web/clients/trustee/generate.ml:301
 msgid "Your public key has already been registered!"
-msgstr ""
+msgstr "Din publika nyckel har redan registrerats!"
 
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
@@ -1965,7 +1987,7 @@ msgstr "Din smarta röstsedelsspårare är "
 
 #: src/web/server/common/pages_admin.ml:386
 msgid "Your username is: "
-msgstr ""
+msgstr "Ditt användarnamn är: "
 
 #: src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
@@ -1973,19 +1995,19 @@ msgstr "Din vikt är %s."
 
 #: src/web/clients/admin/trustees_tab.ml:365
 msgid "action required"
-msgstr ""
+msgstr "åtgärd krävs"
 
 #: src/web/server/common/pages_admin.ml:514
 msgid "as a voter for election %s."
-msgstr ""
+msgstr "som väljare i valet %s."
 
 #: src/web/server/common/pages_admin.ml:510
 msgid "as an administrator."
-msgstr ""
+msgstr "som administratör."
 
 #: src/web/clients/admin/elections.ml:762
 msgid "bad voter: %s"
-msgstr ""
+msgstr "felaktig väljare: %s"
 
 #: src/web/common/pages_common.ml:230
 msgid "ballot box"
@@ -1993,68 +2015,68 @@ msgstr "röstningsurna"
 
 #: src/web/server/common/pages_admin.ml:142
 msgid "contact us"
-msgstr ""
+msgstr "kontakta oss"
 
 #: src/web/clients/admin/trustees_tab.ml:366
 msgid "done"
-msgstr ""
+msgstr "klar"
 
 #: src/web/clients/admin/elections.ml:760
 msgid "duplicate voter: %s"
-msgstr ""
+msgstr "dubblett av väljare: %s"
 
 #: src/web/clients/admin/elections.ml:844
 msgid "empty list"
-msgstr ""
+msgstr "tom lista"
 
 #. src/web/server/common/pages_admin.ml:323
 #: src/web/server/common/pages_admin.ml:374
 msgid "failed"
-msgstr ""
+msgstr "misslyckades"
 
 #: src/web/clients/admin/elections.ml:1122
 msgid "from a file: "
-msgstr ""
+msgstr "från en fil: "
 
 #: src/web/clients/admin/elections.ml:885
 msgid "from another election"
-msgstr ""
+msgstr "från ett annat val"
 
 #: src/web/clients/admin/elections.ml:738
 msgid "invalid identity: %s"
-msgstr ""
+msgstr "ogiltig identitet: %s"
 
 #: src/web/server/common/pages_admin.ml:369
 msgid "of an unknown reason"
-msgstr ""
+msgstr "av okänd anledning"
 
 #: src/web/clients/admin/trustees_tab.ml:221
 msgid "out of "
-msgstr ""
+msgstr "av "
 
 #: src/web/clients/credauth/generate.ml:90
 msgid "private credentials"
-msgstr ""
+msgstr "privata röstningsuppgifter"
 
 #: src/web/clients/trustee/generate.ml:160
 msgid "private_key"
-msgstr ""
+msgstr "privat nyckel"
 
 #: src/web/clients/admin/trustees_tab.ml:678
 msgid "server (has already shuffled)"
-msgstr ""
+msgstr "server (har redan blandat)"
 
 #: src/web/clients/admin/trustees_tab.ml:693
 msgid "skipped"
-msgstr ""
+msgstr "hoppades över"
 
 #: src/web/clients/admin/trustees_tab.ml:371
 msgid "step %d/7"
-msgstr ""
+msgstr "steg %d/7"
 
 #: src/web/clients/admin/trustees_tab.ml:370
 msgid "step 0?"
-msgstr ""
+msgstr "steg 0?"
 
 #. src/web/server/common/pages_admin.ml:51
 #: src/web/clients/common/secondary_ui.ml:74
@@ -2063,89 +2085,89 @@ msgstr "användarvillkor"
 
 #: src/web/server/common/pages_admin.ml:366
 msgid "the new password is too weak (%s)"
-msgstr ""
+msgstr "det nya lösenordet är för svagt (%s)"
 
 #: src/web/server/common/pages_admin.ml:368
 msgid "the new password starts or ends with a space"
-msgstr ""
+msgstr "det nya lösenordet börjar eller slutar med ett blanksteg"
 
 #: src/web/server/common/pages_admin.ml:314
 msgid "the password is too weak (%s)"
-msgstr ""
+msgstr "lösenordet är för svagt (%s)"
 
 #: src/web/server/common/pages_admin.ml:317
 msgid "the password starts or ends with a space"
-msgstr ""
+msgstr "lösenordet börjar eller slutar med ett blanksteg"
 
 #: src/web/clients/admin/elections.ml:1821
 msgid "the private parts of the credentials"
-msgstr ""
+msgstr "röstningsuppgifternas privata delar"
 
 #. src/web/server/common/pages_admin.ml:315
 #: src/web/server/common/pages_admin.ml:364
 msgid "the two passwords are not the same"
-msgstr ""
+msgstr "lösenorden är inte likadana"
 
 #: src/web/server/common/pages_admin.ml:309
 msgid "the username is already taken"
-msgstr ""
+msgstr "användarnamnet används redan"
 
 #: src/web/server/common/pages_admin.ml:312
 msgid "the username is invalid"
-msgstr ""
+msgstr "användarnamnet är ogiltigt"
 
 #: src/web/server/common/pages_admin.ml:311
 msgid "there is already an account with this e-mail address"
-msgstr ""
+msgstr "det finns redan ett konto med den här e-postadressen"
 
 #: src/web/server/common/pages_admin.ml:318
 msgid "there is an error in the database"
-msgstr ""
+msgstr "det har uppstått ett fel i databasen"
 
 #: src/web/server/common/pages_admin.ml:521
 msgid "to access:"
-msgstr ""
+msgstr "för att komma åt:"
 
 #: src/web/clients/admin/elections.ml:765
 msgid "total weight too big: %s/%s"
-msgstr ""
+msgstr "den sammanlagda vikten är för stor: %s/%s"
 
 #: src/web/clients/admin/elections.ml:861
 msgid "typical use"
-msgstr ""
+msgstr "typisk användning"
 
 #: src/web/clients/admin/elections.ml:801
 msgid "voted?"
-msgstr ""
+msgstr "röstat?"
 
 #: src/web/clients/credauth/generate.ml:132
 msgid "voter list"
-msgstr ""
+msgstr "väljarlista"
 
 #: src/web/clients/admin/elections.ml:863
 msgid "when a login is needed, e.g. CAS"
-msgstr ""
+msgstr "när inloggning krävs, t.ex. CAS"
 
 #: src/web/clients/admin/elections.ml:865
 msgid "when some voters have several votes"
-msgstr ""
+msgstr "när vissa väljare har flera röster"
 
 #: src/web/clients/admin/trustees_tab.ml:694
 msgid "yes"
-msgstr ""
+msgstr "ja"
 
 #: src/web/clients/admin/elections.ml:1058
 msgid "you have to make sure that the e-mail addresses are valid."
-msgstr ""
+msgstr "du måste kontrollera att e-postadresserna är giltiga."
 
 #: src/web/server/common/pages_admin.ml:526
 msgid "your account id:"
-msgstr ""
+msgstr "ditt konto-id:"
 
 #: src/web/server/common/pages_admin.ml:533
 msgid "your e-mail address:"
-msgstr ""
+msgstr "din e-postadress:"
 
 #: src/web/server/common/pages_admin.ml:530
 msgid "your name:"
-msgstr ""
+msgstr "ditt namn:"
