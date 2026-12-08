@@ -49,6 +49,7 @@ let available =
     ("ru", "Русский");
     ("sk", "Slovenčina");
     ("sl", "Slovenščina");
+    ("sv", "Svenska");
     ("ta", "தமிழ்");
     ("uk", "Українська");
   ]

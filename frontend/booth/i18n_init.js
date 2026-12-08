@@ -44,6 +44,7 @@ function i18n_init(
           "pt",
           "ro",
           "sl",
+          "sv",
           "ta",
           "uk",
         ],
