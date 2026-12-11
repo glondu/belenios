@@ -83,6 +83,7 @@ scenarios:
       scenario demo one 1 threshold none email
       scenario demo one 5 none david email
       scenario demo schulze 1 none none email
+      scenario demo stv 1 none none email
 
 opam-bootstrap:
   stage: test

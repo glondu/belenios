@@ -74,6 +74,15 @@ let questions_of_string = function
             answers = [ "Answer S-1"; "Answer S-2"; "Answer S-3" ];
           };
       ]
+  | "stv" ->
+      [
+        Admin.Stv
+          {
+            question = "STV question?";
+            blank = true;
+            answers = [ "Answer V-1"; "Answer V-2"; "Answer V-3" ];
+          };
+      ]
   | _ -> invalid_arg "questions_of_string"
 
 let trustees : Admin.trustee list =

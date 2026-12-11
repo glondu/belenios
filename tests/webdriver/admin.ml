@@ -35,6 +35,7 @@ type question =
       answers : string list;
     }
   | Schulze of { question : string; blank : bool; answers : string list }
+  | Stv of { question : string; blank : bool; answers : string list }
 
 type trustee = { name : string; email : string }
 type trustee_mode = Basic | Threshold of int
@@ -219,6 +220,12 @@ module Make (Config : CONFIG) = struct
         let* () = set_question_and_answers session i ~kind:2 question answers in
         (* "Condorcet-Schulze method" *)
         let* () = session#click_on ~selector:(Printf.sprintf "#sort%d_1" i) in
+        set_blank session i blank
+    | Stv { question; blank; answers } ->
+        (* "Sort propositions" *)
+        let* () = set_question_and_answers session i ~kind:2 question answers in
+        (* "Single Transferable Vote", with the default number of seats (1) *)
+        let* () = session#click_on ~selector:(Printf.sprintf "#sort%d_2" i) in
         set_blank session i blank
 
   let rec repeat session ~selector ~accept =
@@ -610,7 +617,7 @@ module Make (Config : CONFIG) = struct
       List.fold_left
         (fun ((ranks, tied) as accu) -> function
           | Schulze { answers; _ } -> (ranks + 2, tied + List.length answers - 1)
-          | Select _ -> accu)
+          | Select _ | Stv _ -> accu)
         (0, 0) config.questions
     in
     let check selector expected =
@@ -626,6 +633,32 @@ module Make (Config : CONFIG) = struct
     in
     let* () = check ".schulze_explanation ~ ol > li" ranks in
     check ".schulze_explanation ~ ol > li li" tied
+
+  (* In STV questions (which must have at least 3 answers), all voters
+     rank the third answer first (see Vote.answer_question), and there
+     is one seat, so the third answer must be the only winner. *)
+  let check_stv_results (session : Webdriver.helpers) =
+    let expected =
+      List.filter_map
+        (function
+          | Stv { answers; _ } -> Some (`String (List.nth answers 2))
+          | Select _ | Schulze _ -> None)
+        config.questions
+    in
+    let* x =
+      session#execute
+        ~script:
+          {|return Array.from(document.querySelectorAll(".stv_result ul > li")).map(x => x.textContent);|}
+        ~args:[]
+    in
+    let winners = match x with Some (`List xs) -> xs | _ -> [] in
+    if winners = expected then Lwt.return_unit
+    else
+      Lwt.fail
+      @@ Failure
+           (Printf.sprintf "unexpected STV winners: %s instead of %s"
+              (Yojson.Safe.to_string (`List winners))
+              (Yojson.Safe.to_string (`List expected)))
 
   let tally_election check { id; private_keys; _ } =
     Printf.printf "  Tallying election %s...\n%!" id;
@@ -653,7 +686,8 @@ module Make (Config : CONFIG) = struct
                 ~prefix:(Printf.sprintf "%s/election#" belenios)
             then
               let* _ = session#wait_for_elements ~selector:".result_question" in
-              check_schulze_results session
+              let* () = check_schulze_results session in
+              check_stv_results session
             else loop ws
       in
       loop windows

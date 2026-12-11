@@ -47,6 +47,31 @@ module Make (Config : CONFIG) = struct
         Lwt.fail
         @@ Failure (Printf.sprintf "could not find code for %s" username)
 
+  let candidate_selector i j =
+    Printf.sprintf "[data-rfd-draggable-id=\"question_%d__candidate_%d\"]" i j
+
+  (* Move candidate j of question i using its "Move to" dropdown *)
+  let move_candidate session i j value =
+    session#click_on
+      ~selector:
+        (Printf.sprintf "%s option[value=\"%s\"]" (candidate_selector i j) value)
+
+  (* Move candidate j of question i one position down by keyboard
+     drag-and-drop *)
+  let drag_candidate_down (session : Webdriver.helpers) i j =
+    let@ e =
+      session#with_single_element ~selector:(candidate_selector i j) ()
+    in
+    let* () = session#send_keys e " " in
+    let* () = Lwt_unix.sleep 0.5 in
+    let* () =
+      session#send_keys e "\xee\x80\x95"
+      (* ArrowDown *)
+    in
+    let* () = Lwt_unix.sleep 0.5 in
+    let* () = session#send_keys e " " in
+    Lwt_unix.sleep 1.
+
   let answer_question session i = function
     | Admin.Select { min; blank; answers; _ } ->
         let* () =
@@ -68,14 +93,7 @@ module Make (Config : CONFIG) = struct
         if List.length answers < 3 then
           Lwt.fail @@ Failure "Schulze questions need at least 3 answers"
         else
-          let move j column =
-            session#click_on
-              ~selector:
-                (Printf.sprintf
-                   "[data-rfd-draggable-id=\"question_%d__candidate_%d\"] \
-                    option[value=\"%s\"]"
-                   i j column)
-          in
+          let move = move_candidate session i in
           let* () = move 0 "column-0" in
           let* () = move 1 "column-0" in
           let* () = move 1 "not-ranked" in
@@ -92,6 +110,24 @@ module Make (Config : CONFIG) = struct
                 let* () = session#click x in
                 session#accept
           in
+          session#click_on ~selector:".vote-navigation__next-button"
+    | Admin.Stv { answers; _ } ->
+        (* Rank the third answer first (Admin.check_stv_results relies on
+           it), using all the ways to move ranked candidates. *)
+        if List.length answers < 3 then
+          Lwt.fail @@ Failure "STV questions need at least 3 answers"
+        else
+          let move = move_candidate session i in
+          (* ranked: 0 1 2 *)
+          let* () = move 0 "ranked" in
+          let* () = move 1 "ranked" in
+          let* () = move 2 "ranked" in
+          (* move above a candidate placed before: 2 0 1 *)
+          let* () = move 2 "ranked~0" in
+          (* move above a candidate placed after: 0 2 1 *)
+          let* () = move 2 "ranked~2" in
+          (* drag one position down: 2 0 1 *)
+          let* () = drag_candidate_down session i 0 in
           session#click_on ~selector:".vote-navigation__next-button"
 
   let vote ~voter ~credential ~auth =
