@@ -119,22 +119,8 @@ class PreferentialVotingApp extends React.Component {
         ...changedColumns,
       },
     };
-    this.setState(newState);
-
     // replicate the local state change in the more global state
-    const destinationColumnIndex = this.state.columnOrder.findIndex(
-      (element) => element == destinationColumnId,
-    );
-    if (candidateId in this.state.candidates && destinationColumnIndex > -1) {
-      const candidateIndex = this.state.candidates[candidateId].initialIndex;
-      this.props.dispatchUpdateUserVoteForQuestion({
-        type: "saveVoteForCandidateInQuestion",
-        candidate_index: candidateIndex,
-        user_vote_for_candidate: destinationColumnIndex,
-      });
-    } else {
-      alert("candidate index not found or destination column index not found");
-    }
+    this.setState(newState, this.saveUserVoteForAllCandidatesInQuestion);
   }
   deletePreferenceLevel(columnId) {
     const index = this.state.columnOrder.findIndex(
