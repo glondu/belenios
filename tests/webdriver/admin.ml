@@ -609,6 +609,89 @@ module Make (Config : CONFIG) = struct
     let* () = session#click_on ~selector:"#submit_data" in
     Lwt.return_unit
 
+  (* In the shuffling step, select the trustee with the given address
+     in the admin interface, so that they can shuffle. *)
+  let select_shuffler id address =
+    Printf.printf "  Selecting %s as shuffler...\n%!" address;
+    let@ session = with_admin ~id () in
+    let* () = session#click_on ~selector:"#tab_trustees" in
+    (* run [selector] in the row of the table whose first cell is
+       [address]; [action] is "click" (click on the first match if it is
+       enabled) or "find" *)
+    let script =
+      {|
+        const [address, selector, action] = arguments;
+        for (const row of document.querySelectorAll("tr")) {
+          if (row.cells.length > 1 && row.cells[0].textContent === address) {
+            const x = row.querySelector(selector);
+            if (!x || x.disabled) return false;
+            if (action === "click") x.click();
+            return true;
+          }
+        }
+        return false;
+      |}
+    in
+    let in_row ~what selector action =
+      Webdriver.poll ~what (fun () ->
+          let* x =
+            session#execute ~script
+              ~args:[ `String address; `String selector; `String action ]
+          in
+          Lwt.return (if x = Some (`Bool true) then Some () else None))
+    in
+    (* "Select this trustee" is the first button of the row *)
+    let* () = in_row ~what:("select button for " ^ address) "button" "click" in
+    (* it is replaced by "Send link" once the selection is recorded *)
+    let* () =
+      in_row ~what:("send link button for " ^ address) "button.send_link" "find"
+    in
+    logout session
+
+  let do_shuffle id (private_key, link) =
+    Printf.printf "  Computing shuffle...\n%!";
+    let@ session = Webdriver.with_session ~headless ~url:webdriver () in
+    let session = new Webdriver.helpers session in
+    let* () = session#navigate_to link in
+    let* () = set_private_key session private_key in
+    let* () = session#click_on ~selector:(Printf.sprintf "#shuffle_%s" id) in
+    let* () = session#click_on ~selector:"#do_shuffle" in
+    let* () = session#click_on ~selector:"#submit_shuffle" in
+    let* _ = session#wait_for_elements ~selector:"#success" in
+    Lwt.return_unit
+
+  (* Elections with non-homomorphic questions are shuffled by the
+     server, then by each external trustee in turn. The admin
+     interface finishes the shuffling step when it sees that all
+     trustees have shuffled. *)
+  let shuffle_election { id; private_keys; _ } =
+    let non_homomorphic =
+      List.exists
+        (function Schulze _ | Stv _ -> true | Select _ -> false)
+        config.questions
+    in
+    if non_homomorphic && private_keys <> [] then (
+      let* () =
+        List.combine config.trustees.trustees private_keys
+        |> Lwt_list.iter_s (fun ((t : trustee), x) ->
+            let* () = select_shuffler id t.email in
+            do_shuffle id x)
+      in
+      Printf.printf "  Finishing shuffling step...\n%!";
+      let@ session = with_admin ~id () in
+      let* () = session#click_on ~selector:"#tab_trustees" in
+      (* Once shuffles are finished, the tab shows the decryption step,
+         with a "Send link" button for each trustee (the shuffling step
+         shows at most one, for the selected trustee). *)
+      let n = List.length private_keys in
+      let* () =
+        Webdriver.poll ~what:"decryption step" (fun () ->
+            let* xs = session#get_elements ~selector:"button.send_link" in
+            Lwt.return (if List.length xs = n then Some () else None))
+      in
+      logout session)
+    else Lwt.return_unit
+
   (* In Schulze questions (which must have at least 3 answers), all
      voters rank the first answer first and leave the others not ranked
      (see Vote.answer_question), so the result must be the first answer,
@@ -661,7 +744,7 @@ module Make (Config : CONFIG) = struct
               (Yojson.Safe.to_string (`List winners))
               (Yojson.Safe.to_string (`List expected)))
 
-  let tally_election check { id; private_keys; _ } =
+  let tally_election check ({ id; private_keys; _ } as e) =
     Printf.printf "  Tallying election %s...\n%!" id;
     let* () =
       let@ session = with_admin ~id () in
@@ -671,6 +754,7 @@ module Make (Config : CONFIG) = struct
       let* () = session#accept in
       logout session
     in
+    let* () = shuffle_election e in
     let* () = Lwt_list.iter_s (do_partial_decryption id) private_keys in
     let@ session = with_admin ~id () in
     let* () = session#click_on ~selector:"#tab_page" in

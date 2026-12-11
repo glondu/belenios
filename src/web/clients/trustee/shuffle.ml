@@ -103,7 +103,7 @@ let shuffle uuid ~token =
   in
   let shuffle_div = Dom_html.createDiv document in
   let shuffle_btn =
-    let@ () = button @@ s_ "Compute shuffle" in
+    let@ () = button ~a:[ a_id "do_shuffle" ] @@ s_ "Compute shuffle" in
     let@ seed cont =
       match !seed with
       | None ->
@@ -156,7 +156,7 @@ let shuffle uuid ~token =
     in
     let submit_div = Dom_html.createDiv document in
     let submit_btn =
-      let@ () = button @@ s_ "Submit" in
+      let@ () = button ~a:[ a_id "submit_shuffle" ] @@ s_ "Submit" in
       Dom.removeChild container submit_div;
       let* x =
         Api.(

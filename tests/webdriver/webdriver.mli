@@ -24,6 +24,7 @@ type element
 type window
 
 val json_of_element : element -> Yojson.Safe.t
+val poll : what:string -> (unit -> 'a option Lwt.t) -> 'a Lwt.t
 
 class webdriver : session -> object
   method implicit_wait : unit Lwt.t
