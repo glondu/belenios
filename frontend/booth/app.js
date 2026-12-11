@@ -16,23 +16,30 @@ import { Election } from "./election_utils.js";
 const relativeServerRootFolder = "";
 
 function getHashParametersFromURL() {
-  const url_hash_parameters = window.location.hash.substr(1);
-  const hash_parameters = url_hash_parameters.split("&").reduce(function (
-    result,
-    item,
-  ) {
-    const parts = item.split("=");
-    result[parts[0]] = parts[1];
-    return result;
-  }, {});
-  let saved_hash = "";
-  for (let key in hash_parameters) {
-    if (key !== "credential") {
-      if (saved_hash) saved_hash += "&";
-      saved_hash += `${key}=${hash_parameters[key]}`;
+  const items = window.location.hash
+    .substring(1)
+    .split("&")
+    .filter((item) => item !== "");
+  const hash_parameters = {};
+  const saved_items = [];
+  for (const item of items) {
+    const i = item.indexOf("=");
+    const key = i < 0 ? item : item.substring(0, i);
+    let value = i < 0 ? undefined : item.substring(i + 1);
+    if (value !== undefined) {
+      try {
+        value = decodeURIComponent(value);
+      } catch (e) {
+        // keep the raw value if it is not properly percent-encoded
+      }
     }
+    hash_parameters[key] = value;
+    if (key !== "credential") saved_items.push(item);
   }
-  window.location.replace(`#${saved_hash}`);
+  // remove the credential from the URL (and the browser history)
+  if (saved_items.length !== items.length) {
+    window.location.replace(`#${saved_items.join("&")}`);
+  }
   return hash_parameters;
 }
 
