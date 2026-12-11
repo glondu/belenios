@@ -230,7 +230,11 @@ class PreferentialVotingApp extends React.Component {
             if (canDeleteColumn) {
               this.deletePreferenceLevel(column.id);
             } else {
-              alert(t("preferential_voting_warning_delete_only_empty_level"));
+              alert(
+                this.props.t(
+                  "preferential_voting_warning_delete_only_empty_level",
+                ),
+              );
             }
           },
           otherColumns: otherColumns,
