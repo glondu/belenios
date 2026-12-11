@@ -46,7 +46,7 @@ make build-debug-server
 make build-debug-tool
 
 mkdir -p /tmp/tests
-HOME=/tmp/tests dune exec -- tests/webdriver/main.exe run "BELENIOS_SENDMAIL=tests/sendmail_fake.sh exec demo/run-server.sh" run "LC_ALL=C.UTF-8 exec geckodriver --port=4444" scenario demo one 1 basic email
+HOME=/tmp/tests dune exec -- tests/webdriver/main.exe run "BELENIOS_SENDMAIL=tests/sendmail_fake.sh exec demo/run-server.sh" run "LC_ALL=C.UTF-8 exec geckodriver --port=4444" scenario demo one 1 basic none email
 ```
 
 Note: Depending on the version of `firefox` that you use, you may need
