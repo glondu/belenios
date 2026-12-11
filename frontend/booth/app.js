@@ -231,8 +231,10 @@ function TranslatableVoteApp({
       let inputElectionData = null;
       try {
         inputElectionData = JSON.parse(election_params);
+        belenios.setElection(election_params);
       } catch (e) {
         alert(`Election parameters seem to be invalid. Parsing error: ${e}`);
+        return;
       }
       processElectionData(inputElectionData);
     };
