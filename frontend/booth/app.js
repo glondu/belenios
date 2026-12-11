@@ -319,6 +319,9 @@ function TranslatableVoteApp({
               },
               failure: (error) => {
                 alert("Error: " + error);
+                // go back to the questions instead of waiting forever
+                setUncryptedBallotBeforeReview(null);
+                setCurrentStep(2);
               },
             };
             setTimeout(function () {
