@@ -244,7 +244,7 @@ const PreferentialVotingWithoutEqualityColumn = ({
         const destination = selectedValue.split("~");
         const destinationColumn = destination[0];
         const destinationColumnCandidateIndex =
-          destination.length > 1 ? destination[1] : null;
+          destination.length > 1 ? parseInt(destination[1], 10) : null;
         onSelectCandidateDestinationColumn(
           candidate.id,
           index,

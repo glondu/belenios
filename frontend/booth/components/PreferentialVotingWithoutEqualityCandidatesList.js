@@ -67,9 +67,7 @@ class PreferentialVotingWithoutEqualityApp extends React.Component {
     newSourceColumnCandidateIds.splice(sourceColumnCandidateIndex, 1);
     if (sourceColumnId === destinationColumnId) {
       newSourceColumnCandidateIds.splice(
-        sourceColumnCandidateIndex < destinationColumnCandidateIndex
-          ? destinationColumnCandidateIndex - 1
-          : destinationColumnCandidateIndex,
+        destinationColumnCandidateIndex,
         0,
         candidateId,
       );
@@ -184,6 +182,16 @@ class PreferentialVotingWithoutEqualityApp extends React.Component {
           ) {
             destinationColumnCandidateIndex =
               this.state.columns[destinationColumnId].candidatesIds.length;
+          }
+          // Here, destinationColumnCandidateIndex is the position of the
+          // candidate before which to insert, counted before removing the
+          // moved candidate; moveCandidate expects the final position (as
+          // given by drag-and-drop).
+          if (
+            destinationColumnId === column.id &&
+            sourceColumnCandidateIndex < destinationColumnCandidateIndex
+          ) {
+            destinationColumnCandidateIndex -= 1;
           }
           this.moveCandidate(
             candidateId,
