@@ -161,19 +161,26 @@ function TranslatableVoteApp({
 
   const loadElectionDataFromUuid = (uuid, draft) => {
     const url = `${relativeServerRootFolder}api/elections/${uuid}/election`;
-    fetch(url).then((response) => {
-      if (!response.ok) {
-        setElectionLoadingErrorMessage(
-          "Error: Could not load this election. Maybe no election exists with this identifier.",
-        ); // TODO: should we localize this?
-        setElectionLoadingStatus(2);
-      } else {
-        response.text().then((json) => {
-          belenios.setElection(json);
-          processElectionData(JSON.parse(json));
-        });
-      }
-    });
+    const onfailure = (message) => {
+      setElectionLoadingErrorMessage(message);
+      setElectionLoadingStatus(2);
+    };
+    fetch(url)
+      .then((response) => {
+        if (!response.ok) {
+          onfailure(
+            "Error: Could not load this election. Maybe no election exists with this identifier.",
+          ); // TODO: should we localize this?
+        } else {
+          return response.text().then((json) => {
+            belenios.setElection(json);
+            processElectionData(JSON.parse(json));
+          });
+        }
+      })
+      .catch((error) => {
+        onfailure(`Error: Could not load this election (${error}).`);
+      });
   };
 
   React.useMemo(() => {
