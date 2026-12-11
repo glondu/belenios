@@ -64,10 +64,8 @@ module Make (Config : CONFIG) = struct
     in
     let* () = session#send_keys e " " in
     let* () = Lwt_unix.sleep 0.5 in
-    let* () =
-      session#send_keys e "\xee\x80\x95"
-      (* ArrowDown *)
-    in
+    (* ArrowDown *)
+    let* () = session#send_keys e "\u{E015}" in
     let* () = Lwt_unix.sleep 0.5 in
     let* () = session#send_keys e " " in
     Lwt_unix.sleep 1.

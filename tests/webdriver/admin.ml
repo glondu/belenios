@@ -167,7 +167,8 @@ module Make (Config : CONFIG) = struct
 
   let fill_with_num (session : Webdriver.helpers) ~selector x =
     let@ e = session#with_single_element ~selector () in
-    let* () = session#send_keys e (Printf.sprintf "\xee\x80\x83%d" x) in
+    (* Backspace, then the number *)
+    let* () = session#send_keys e (Printf.sprintf "\u{E003}%d" x) in
     session#implicit_wait
 
   let set_question_and_answers session i ~kind question answers =

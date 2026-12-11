@@ -34,9 +34,9 @@ let encode_for_send_keys x =
   String.iter
     (function
       | '0' .. '9' as c ->
+          (* Numpad0 .. Numpad9 *)
           let c = int_of_char c - int_of_char '0' in
-          Buffer.add_string b "\xee\x80";
-          Buffer.add_char b (char_of_int (0x9a + c))
+          Buffer.add_utf_8_uchar b (Uchar.of_int (0xE01A + c))
       | c -> Buffer.add_char b c)
     x;
   Buffer.contents b
