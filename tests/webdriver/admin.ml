@@ -34,6 +34,7 @@ type question =
       blank : bool;
       answers : string list;
     }
+  | Schulze of { question : string; blank : bool; answers : string list }
 
 type trustee = { name : string; email : string }
 type trustee_mode = Basic | Threshold of int
@@ -168,52 +169,57 @@ module Make (Config : CONFIG) = struct
     let* () = session#send_keys e (Printf.sprintf "\xee\x80\x83%d" x) in
     session#implicit_wait
 
+  let set_question_and_answers session i ~kind question answers =
+    let* () = session#click_on ~selector:(Printf.sprintf "#type%d_%d" i kind) in
+    let* () =
+      force_fill_with session ~selector:(Printf.sprintf "#q%d" i) question
+    in
+    let* () =
+      Lwt_list.iter_s
+        (fun _ ->
+          let@ e =
+            session#with_single_element ~selector:(Printf.sprintf "#qq%d" i) ()
+          in
+          let* () = session#click e in
+          let* elements = session#get_sub_elements e ~selector:".add_answer" in
+          match elements with
+          | [] -> Lwt.fail @@ Failure "could not find .add_answer"
+          | e :: _ ->
+              let* () = session#click e in
+              session#implicit_wait)
+        answers
+    in
+    let* () =
+      Lwt_list.iteri_s
+        (fun j a ->
+          force_fill_with session ~selector:(Printf.sprintf "#ans%d_%d" i j) a)
+        answers
+    in
+    session#click_on ~selector:(Printf.sprintf "#qq%d" i)
+
+  let set_blank session i blank =
+    (* blank vote is allowed by default *)
+    if blank then Lwt.return_unit
+    else session#click_on ~selector:(Printf.sprintf "#blank%d" i)
+
   let set_question session q i =
     let* () = session#click_on ~selector:(Printf.sprintf "#qq%d" i) in
     match q with
     | Select { question; min; max; blank; answers } ->
-        let* () = session#click_on ~selector:(Printf.sprintf "#type%d_1" i) in
-        let* () =
-          force_fill_with session ~selector:(Printf.sprintf "#q%d" i) question
-        in
-        let* () =
-          Lwt_list.iter_s
-            (fun _ ->
-              let@ e =
-                session#with_single_element ~selector:(Printf.sprintf "#qq%d" i)
-                  ()
-              in
-              let* () = session#click e in
-              let* elements =
-                session#get_sub_elements e ~selector:".add_answer"
-              in
-              match elements with
-              | [] -> Lwt.fail @@ Failure "could not find .add_answer"
-              | e :: _ ->
-                  let* () = session#click e in
-                  session#implicit_wait)
-            answers
-        in
-        let* () =
-          Lwt_list.iteri_s
-            (fun j a ->
-              force_fill_with session
-                ~selector:(Printf.sprintf "#ans%d_%d" i j)
-                a)
-            answers
-        in
-        let* () = session#click_on ~selector:(Printf.sprintf "#qq%d" i) in
+        let* () = set_question_and_answers session i ~kind:1 question answers in
         let* () =
           fill_with_num session ~selector:(Printf.sprintf "#selm%d" i) min
         in
         let* () =
           fill_with_num session ~selector:(Printf.sprintf "#selM%d" i) max
         in
-        let* () =
-          if blank then Lwt.return_unit
-          else session#click_on ~selector:(Printf.sprintf "#blank%d" i)
-        in
-        Lwt.return_unit
+        set_blank session i blank
+    | Schulze { question; blank; answers } ->
+        (* "Sort propositions" *)
+        let* () = set_question_and_answers session i ~kind:2 question answers in
+        (* "Condorcet-Schulze method" *)
+        let* () = session#click_on ~selector:(Printf.sprintf "#sort%d_1" i) in
+        set_blank session i blank
 
   let rec repeat session ~selector ~accept =
     let* elements = session#get_elements ~selector in
@@ -595,6 +601,32 @@ module Make (Config : CONFIG) = struct
     let* () = session#click_on ~selector:"#submit_data" in
     Lwt.return_unit
 
+  (* In Schulze questions (which must have at least 3 answers), all
+     voters rank the first answer first and leave the others not ranked
+     (see Vote.answer_question), so the result must be the first answer,
+     then a tie between all the others. *)
+  let check_schulze_results (session : Webdriver.helpers) =
+    let ranks, tied =
+      List.fold_left
+        (fun ((ranks, tied) as accu) -> function
+          | Schulze { answers; _ } -> (ranks + 2, tied + List.length answers - 1)
+          | Select _ -> accu)
+        (0, 0) config.questions
+    in
+    let check selector expected =
+      let* xs = session#get_elements ~selector in
+      let n = List.length xs in
+      if n = expected then Lwt.return_unit
+      else
+        Lwt.fail
+        @@ Failure
+             (Printf.sprintf
+                "unexpected Schulze result: %d \"%s\" instead of %d" n selector
+                expected)
+    in
+    let* () = check ".schulze_explanation ~ ol > li" ranks in
+    check ".schulze_explanation ~ ol > li li" tied
+
   let tally_election check { id; private_keys; _ } =
     Printf.printf "  Tallying election %s...\n%!" id;
     let* () =
@@ -621,7 +653,7 @@ module Make (Config : CONFIG) = struct
                 ~prefix:(Printf.sprintf "%s/election#" belenios)
             then
               let* _ = session#wait_for_elements ~selector:".result_question" in
-              Lwt.return_unit
+              check_schulze_results session
             else loop ws
       in
       loop windows

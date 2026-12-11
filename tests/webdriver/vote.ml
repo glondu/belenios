@@ -59,6 +59,40 @@ module Make (Config : CONFIG) = struct
           else Lwt.fail @@ Failure "do not know how to answer question"
         in
         session#click_on ~selector:".vote-navigation__next-button"
+    | Admin.Schulze { answers; _ } ->
+        (* Rank the first answer first, and leave the others not ranked
+           (Admin.check_schulze_results relies on it). On the way, move
+           the second answer to the first preference level and back, and
+           try to delete the first (non-empty) preference level, which
+           must be refused with an alert. *)
+        if List.length answers < 3 then
+          Lwt.fail @@ Failure "Schulze questions need at least 3 answers"
+        else
+          let move j column =
+            session#click_on
+              ~selector:
+                (Printf.sprintf
+                   "[data-rfd-draggable-id=\"question_%d__candidate_%d\"] \
+                    option[value=\"%s\"]"
+                   i j column)
+          in
+          let* () = move 0 "column-0" in
+          let* () = move 1 "column-0" in
+          let* () = move 1 "not-ranked" in
+          let* () =
+            let* xs =
+              session#get_elements
+                ~selector:
+                  ".question-with-votable-answers:not(.question-with-votable-answers--hidden) \
+                   .preferential-voting__column-actions__action__delete-preference-level"
+            in
+            match xs with
+            | [] -> Lwt.fail @@ Failure "could not find delete button"
+            | x :: _ ->
+                let* () = session#click x in
+                session#accept
+          in
+          session#click_on ~selector:".vote-navigation__next-button"
 
   let vote ~voter ~credential ~auth =
     Printf.printf "  Voter %s votes...\n%!" voter;

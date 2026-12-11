@@ -31,6 +31,7 @@ type question =
       blank : bool;
       answers : string list;
     }
+  | Schulze of { question : string; blank : bool; answers : string list }
 
 type trustee = { name : string; email : string }
 type trustee_mode = Basic | Threshold of int
