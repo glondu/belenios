@@ -129,22 +129,22 @@ let belenios : belenios Js.t =
         set_lang_in_html lang;
         Belenios_js.I18n.init ~dir ~component:"voter" ~lang
       in
-      let* () =
+      let* ok =
         if !stateful then (
           let* x = Api.(get configuration `Nobody) in
           match x with
           | Ok (x, _) ->
               global_configuration := Some x;
-              Lwt.return_unit
+              Lwt.return_true
           | Error _ ->
               let open (val !Belenios_js.I18n.gettext) in
               Js.Optdef.iter p##.callbacks (fun cb ->
                   cb##onfailure
                     (Js.string @@ s_ "Could not get server configuration!"));
-              Lwt.return_unit)
-        else Lwt.return_unit
+              Lwt.return_false)
+        else Lwt.return_true
       in
-      Js.Optdef.iter p##.callbacks (fun cb -> cb##onsuccess);
+      if ok then Js.Optdef.iter p##.callbacks (fun cb -> cb##onsuccess);
       Lwt.return_unit
 
     method getLanguage = Js.string (get_language ())
