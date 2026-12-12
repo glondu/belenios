@@ -47,7 +47,8 @@ type gen_quest = {
 }
 
 (* TODO : internationalize this *)
-let default_grades = [| "Good"; "Average"; "Bad" |]
+(* Grades are modified in place, so questions must not share them. *)
+let default_grades () = [| "Good"; "Average"; "Bad" |]
 
 let new_gen_quest () : gen_quest =
   {
@@ -60,7 +61,7 @@ let new_gen_quest () : gen_quest =
     sel_max = 1;
     seats = 1;
     count_meth = `None;
-    grade_names = default_grades;
+    grade_names = default_grades ();
   }
 
 (*
@@ -101,15 +102,15 @@ let q_to_gen (Q question : Question.t) =
             q.max,
             1,
             `None,
-            default_grades )
+            default_grades () )
       | Non_homomorphic.Id ->
           let me = Non_homomorphic.get_counting_method question.extra in
           let bk, ki, gr, me, seats =
             match me with
-            | `Schulze o -> (o.blank, `Sort, default_grades, `Schulze, 1)
-            | `STV o -> (o.blank, `Sort, default_grades, `STV, o.seats)
+            | `Schulze o -> (o.blank, `Sort, default_grades (), `Schulze, 1)
+            | `STV o -> (o.blank, `Sort, default_grades (), `STV, o.seats)
             | `MajorityJudgment o -> (o.blank, `Grade, o.grades, `MJ, 1)
-            | `None -> (false, `Grade, default_grades, `None, 1)
+            | `None -> (false, `Grade, default_grades (), `None, 1)
           in
           (q.question, q.answers, [| q.answers |], bk, ki, 1, 1, seats, me, gr)
       | Lists.Id ->
@@ -122,7 +123,7 @@ let q_to_gen (Q question : Question.t) =
             1,
             1,
             `None,
-            default_grades )
+            default_grades () )
       | _ -> failwith "q_to_gen")
       Q.Id question.value
   in
