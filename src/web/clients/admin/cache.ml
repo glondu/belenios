@@ -105,17 +105,25 @@ let sync_one (Cache x) =
     | None -> assert false
     | Some (content, uuid) -> (
         let ifmatch = x.ifmatch in
-        let put x =
+        let put (x : _ Api.t) =
+          (* compute the hash now: content may be modified in place
+             during the request *)
+          let ifmatch' = sha256_b64 @@ x.to_string content in
           let* y = Api.put ~ifmatch x !user content in
-          Lwt.return (y, fun () -> sha256_b64 @@ x.to_string content)
+          Lwt.return (y, ifmatch')
         in
         let* y, ifmatch' =
           match x.endpoint with Plain x -> put x | WithUuid f -> put (f uuid)
         in
         match y.code with
         | 200 ->
-            x.dirty <- false;
-            x.ifmatch <- ifmatch' ();
+            x.ifmatch <- ifmatch';
+            let () =
+              (* stay dirty if there has been a change during the request *)
+              match x.content with
+              | Some (c, _) when c == content -> x.dirty <- false
+              | _ -> ()
+            in
             Lwt.return @@ Ok ()
         | code -> (
             let c = y.content in
@@ -242,7 +250,12 @@ let list_items =
     AA e_dates;
   ]
 
+(* Concurrent requests would use the same If-Match header, and all but the
+   first one would be rejected by the server. *)
+let sync_mutex = Lwt_mutex.create ()
+
 let sync () =
+  let@ () = Lwt_mutex.with_lock sync_mutex in
   let* list_items =
     Lwt_list.map_s
       (fun (AA x) ->
