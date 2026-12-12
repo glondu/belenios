@@ -106,6 +106,8 @@ function GenericPage({ title = null, subTitle = null, children }) {
   );
 }
 
+const alertError = (error) => alert("Error: " + error.message);
+
 function TranslatableVoteApp({
   uuid = null,
   votingCredential = null,
@@ -137,7 +139,7 @@ function TranslatableVoteApp({
     if (confirmation) {
       const container = document.getElementById("authentication-done");
       if (container) {
-        belenios.renderConfirmation(container, authState);
+        belenios.renderConfirmation(container, authState).catch(alertError);
       }
     }
   }, [confirmation]);
@@ -159,11 +161,9 @@ function TranslatableVoteApp({
       setElectionFingerprint(belenios.getFingerprint());
       setElectionLoadingStatus(1);
     };
-    belenios.init({
-      root: relativeServerRootFolder,
-      stateful: true,
-      callbacks: { onsuccess, onfailure },
-    });
+    belenios
+      .init({ root: relativeServerRootFolder, stateful: true })
+      .then(onsuccess, (error) => onfailure(error.message));
   };
 
   const loadElectionDataFromUuid = (uuid, draft) => {
@@ -197,32 +197,23 @@ function TranslatableVoteApp({
   }, [uuid]);
 
   const changeCredential = (credential) => {
-    const callbacks = {
-      success: (election) => {
-        electionModule.current = election;
+    setFirstLoad(false);
+    belenios.checkCredential(credential).then(
+      (voter) => {
+        electionModule.current = voter;
         setCredential(credential);
         setCurrentStep(2);
       },
-      failure: (error, detail) => {
-        let msg = null;
-        switch (error) {
-          case "INVALID_CREDENTIAL":
-            msg = t("alert_invalid_credential");
-            break;
-          case "GENERIC_FAILURE":
-            msg = "Error: " + detail;
-            break;
-          default:
-            msg = "Unexpected error: " + error + " (" + detail + ")";
-            break;
+      (error) => {
+        if (error.code === "INVALID_CREDENTIAL") {
+          alert(t("alert_invalid_credential"));
+        } else {
+          alertError(error);
         }
-        alert(msg);
         setCredential(null);
         setCurrentStep(1);
       },
-    };
-    setFirstLoad(false);
-    belenios.checkCredential(credential, callbacks);
+    );
   };
 
   if (!uuid && electionLoadingStatus == 0) {
@@ -320,24 +311,24 @@ function TranslatableVoteApp({
             setCryptedBallotBeforeReview(null);
             setSmartBallotTracker(null);
             setCurrentStep(3);
-            const callbacks = {
-              success: (ballot, tracker) => {
-                setCryptedBallotBeforeReview(ballot);
-                setSmartBallotTracker(tracker);
-              },
-              failure: (error) => {
-                alert("Error: " + error);
-                // go back to the questions instead of waiting forever
-                setUncryptedBallotBeforeReview(null);
-                setCurrentStep(2);
-              },
-            };
             setTimeout(function () {
-              belenios.encryptBallot(
-                electionModule.current,
-                voterSelectedAnswersAsUncryptedBallot,
-                callbacks,
-              );
+              belenios
+                .encryptBallot(
+                  electionModule.current,
+                  voterSelectedAnswersAsUncryptedBallot,
+                )
+                .then(
+                  ({ ballot, tracker }) => {
+                    setCryptedBallotBeforeReview(ballot);
+                    setSmartBallotTracker(tracker);
+                  },
+                  (error) => {
+                    alertError(error);
+                    // go back to the questions instead of waiting forever
+                    setUncryptedBallotBeforeReview(null);
+                    setCurrentStep(2);
+                  },
+                );
             }, 50);
           },
         }),
@@ -351,12 +342,19 @@ function TranslatableVoteApp({
       };
       const onClickNext = () => {
         setCurrentStep(4);
-        belenios.submitBallot({
-          finished: () => {
-            setCurrentStep(5);
-            setConfirmation(true);
+        belenios.submitBallot().then(
+          (redirected) => {
+            if (!redirected) {
+              setCurrentStep(5);
+              setConfirmation(true);
+            }
           },
-        });
+          (error) => {
+            alertError(error);
+            // go back to the review instead of waiting forever
+            setCurrentStep(3);
+          },
+        );
       };
       return e(
         VotePage,

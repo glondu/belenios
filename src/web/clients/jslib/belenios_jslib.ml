@@ -45,30 +45,15 @@ module type ELECTION_WITH_SK = sig
   val sk : E.G.Zq.t
 end
 
-class type initCallbacks = object
-  method onsuccess : unit Js.meth
-  method onfailure : Js.js_string Js.t -> unit Js.meth
-end
-
 class type initParams = object
   method root : Js.js_string Js.t Js.readonly_prop
   method stateful : bool Js.t Js.optdef Js.readonly_prop
   method lang : Js.js_string Js.t Js.optdef Js.readonly_prop
-  method callbacks : initCallbacks Js.t Js.optdef Js.readonly_prop
 end
 
-class type checkCredentialCallbacks = object
-  method success : (module ELECTION_WITH_SK) -> unit Js.meth
-  method failure : Js.js_string Js.t -> Js.js_string Js.t Js.opt -> unit Js.meth
-end
-
-class type encryptBallotCallbacks = object
-  method success : Js.js_string Js.t -> Js.js_string Js.t -> unit Js.meth
-  method failure : Js.js_string Js.t -> unit Js.meth
-end
-
-class type submitBallotCallbacks = object
-  method finished : unit Js.meth
+class type encryptedBallot = object
+  method ballot : Js.js_string Js.t Js.readonly_prop
+  method tracker : Js.js_string Js.t Js.readonly_prop
 end
 
 class type tracker = object
@@ -77,19 +62,18 @@ class type tracker = object
 end
 
 class type belenios = object
-  method init : initParams Js.t -> unit Js.meth
+  method init : initParams Js.t -> unit Promise.t Js.meth
   method getLanguage : Js.js_string Js.t Js.meth
   method setElection : Js.js_string Js.t -> unit Js.meth
   method getFingerprint : Js.js_string Js.t Js.meth
 
   method checkCredential :
-    Js.js_string Js.t -> checkCredentialCallbacks Js.t -> unit Js.meth
+    Js.js_string Js.t -> (module ELECTION_WITH_SK) Promise.t Js.meth
 
   method encryptBallot :
     (module ELECTION_WITH_SK) ->
     Js.js_string Js.t ->
-    encryptBallotCallbacks Js.t ->
-    unit Js.meth
+    encryptedBallot Js.t Promise.t Js.meth
 
   method markup :
     renderingFunctions Js.t -> Js.js_string Js.t -> Js.Unsafe.any Js.meth
@@ -97,13 +81,36 @@ class type belenios = object
   method formatTracker :
     (module ELECTION_WITH_SK) -> Js.js_string Js.t -> tracker Js.t Js.meth
 
-  method submitBallot : submitBallotCallbacks Js.t -> unit Js.meth
+  method submitBallot : bool Js.t Promise.t Js.meth
 
   method renderConfirmation :
-    Dom_html.divElement Js.t -> Js.js_string Js.t -> unit Js.meth
+    Dom_html.divElement Js.t -> Js.js_string Js.t -> unit Promise.t Js.meth
 
   method setLogo : Js.js_string Js.t -> unit Js.meth
 end
+
+exception Invalid_credential
+
+(* Promises are rejected with instances of the Error class of JavaScript *)
+let error_of_exn e =
+  let code, message =
+    match e with
+    | Invalid_credential -> (Some "INVALID_CREDENTIAL", "invalid credential")
+    | Failure x -> (None, x)
+    | e -> (None, Printexc.to_string e)
+  in
+  let error = new%js Js.error_constr (Js.string message) in
+  Option.iter
+    (fun x -> Js.Unsafe.set error (Js.string "code") (Js.string x))
+    code;
+  Promise.error_of_any (Js.Unsafe.inject error)
+
+let promise_of_lwt f =
+  Promise.make @@ fun ~resolve ~reject ->
+  let@ () = Lwt.async in
+  Lwt.try_bind f
+    (fun x -> Lwt.return @@ resolve x)
+    (fun e -> Lwt.return @@ reject @@ error_of_exn e)
 
 let stateful = ref false
 let global_configuration = ref None
@@ -114,35 +121,28 @@ let global_result = ref None
 let belenios : belenios Js.t =
   object%js
     method init (p : initParams Js.t) =
+      let@ () = promise_of_lwt in
       let root = Js.to_string p##.root in
       relative_root := root;
       let dir = root ^ "static/" in
       let () =
         Js.Optdef.iter p##.stateful (fun x -> stateful := Js.to_bool x)
       in
-      let@ () = Lwt.async in
       let* () =
         let lang = get_language () |> Language.get in
         set_lang_in_html lang;
         Belenios_js.I18n.init ~dir ~component:"voter" ~lang
       in
-      let* ok =
-        if !stateful then (
-          let* x = Api.(get configuration `Nobody) in
-          match x with
-          | Ok (x, _) ->
-              global_configuration := Some x;
-              Lwt.return_true
-          | Error _ ->
-              let open (val !Belenios_js.I18n.gettext) in
-              Js.Optdef.iter p##.callbacks (fun cb ->
-                  cb##onfailure
-                    (Js.string @@ s_ "Could not get server configuration!"));
-              Lwt.return_false)
-        else Lwt.return_true
-      in
-      if ok then Js.Optdef.iter p##.callbacks (fun cb -> cb##onsuccess);
-      Lwt.return_unit
+      if !stateful then
+        let* x = Api.(get configuration `Nobody) in
+        match x with
+        | Ok (x, _) ->
+            global_configuration := Some x;
+            Lwt.return_unit
+        | Error _ ->
+            let open (val !Belenios_js.I18n.gettext) in
+            failwith @@ s_ "Could not get server configuration!"
+      else Lwt.return_unit
 
     method getLanguage = Js.string (get_language ())
     method setElection x = election := Some (!*Election.t_d (Js.to_string x))
@@ -154,70 +154,57 @@ let belenios : belenios Js.t =
           let module W = (val election) in
           Js.string @@ Hash.to_b64 W.fingerprint
 
-    method checkCredential cred (callbacks : checkCredentialCallbacks Js.t) =
-      Lwt.async (fun () ->
-          Lwt.catch
-            (fun () ->
-              let* () = Lwt_js.yield () in
-              let@ election cont =
-                match !election with
-                | None -> failwith "setElection has not been called"
-                | Some x -> cont x
-              in
-              let module W = (val election) in
-              let module Cred =
-                Credential.Make
-                  (W.G)
-                  (struct
-                    type 'a t = 'a Lwt.t
+    method checkCredential cred =
+      let@ () = promise_of_lwt in
+      let* () = Lwt_js.yield () in
+      let@ election cont =
+        match !election with
+        | None -> failwith "setElection has not been called"
+        | Some x -> cont x
+      in
+      let module W = (val election) in
+      let module Cred =
+        Credential.Make
+          (W.G)
+          (struct
+            type 'a t = 'a Lwt.t
 
-                    let return = Lwt.return
-                    let bind = Lwt.bind
-                    let pause = Lwt.pause
-                    let uuid = W.uuid
-                  end) in
-              let* x = Cred.derive (Js.to_string cred) in
-              let () =
-                match x with
-                | Ok sk ->
-                    let module X : ELECTION_WITH_SK = struct
-                      module E = W
+            let return = Lwt.return
+            let bind = Lwt.bind
+            let pause = Lwt.pause
+            let uuid = W.uuid
+          end) in
+      let* x = Cred.derive (Js.to_string cred) in
+      match x with
+      | Ok sk ->
+          let module X : ELECTION_WITH_SK = struct
+            module E = W
 
-                      let sk = sk
-                    end
-                    in
-                    callbacks##success (module X : ELECTION_WITH_SK)
-                | Error `Invalid ->
-                    callbacks##failure (Js.string "INVALID_CREDENTIAL") Js.null
-              in
-              Lwt.return_unit)
-            (fun e ->
-              callbacks##failure
-                (Js.string "GENERIC_FAILURE")
-                (Js.some (Printexc.to_string e |> Js.string));
-              Lwt.return_unit))
+            let sk = sk
+          end
+          in
+          Lwt.return (module X : ELECTION_WITH_SK)
+      | Error `Invalid -> raise Invalid_credential
 
-    method encryptBallot election plaintext
-        (callbacks : encryptBallotCallbacks Js.t) =
-      Lwt.async (fun () ->
-          Lwt.catch
-            (fun () ->
-              let* () = Lwt_js.yield () in
-              let open (val election : ELECTION_WITH_SK) in
-              let open E in
-              let plaintext =
-                Js._JSON##stringify plaintext |> Js.to_string |> !*plaintext_d
-              in
-              let* () = Lwt_js.yield () in
-              let b = E.create_ballot ~sk plaintext in
-              let ballot' = !+[%desc_of_group: _ ballot] b in
-              if !stateful then ballot := Some ballot';
-              let tracker = sha256_b64 ballot' in
-              callbacks##success (Js.string ballot') (Js.string tracker);
-              Lwt.return_unit)
-            (fun e ->
-              callbacks##failure (Printexc.to_string e |> Js.string);
-              Lwt.return_unit))
+    method encryptBallot election plaintext =
+      let@ () = promise_of_lwt in
+      let* () = Lwt_js.yield () in
+      let open (val election : ELECTION_WITH_SK) in
+      let open E in
+      let plaintext =
+        Js._JSON##stringify plaintext |> Js.to_string |> !*plaintext_d
+      in
+      let* () = Lwt_js.yield () in
+      let b = E.create_ballot ~sk plaintext in
+      let ballot' = !+[%desc_of_group: _ ballot] b in
+      if !stateful then ballot := Some ballot';
+      let result : encryptedBallot Js.t =
+        object%js
+          val ballot = Js.string ballot'
+          val tracker = Js.string (sha256_b64 ballot')
+        end
+      in
+      Lwt.return result
 
     method markup (p : renderingFunctions Js.t) x =
       let open Belenios_ui in
@@ -293,30 +280,30 @@ let belenios : belenios Js.t =
         val contents = contents
       end
 
-    method submitBallot (callbacks : submitBallotCallbacks Js.t) =
+    method submitBallot =
+      let@ () = promise_of_lwt in
       match (!election, !ballot) with
       | Some election, Some ballot -> (
           let open (val election) in
-          let@ () = Lwt.async in
           let ballot = Json.of_string ballot in
           let* x = Belenios_js.Cast.post_ballot uuid ~ballot in
-          let@ () = finally Lwt.return_unit in
           match x with
           | Ok state ->
               let target = make_login_target ~state in
-              Dom_html.window##.location##.href := Js.string target
+              Dom_html.window##.location##.href := Js.string target;
+              Lwt.return Js._true
           | Error e ->
               global_result := Some (`Error e);
-              callbacks##finished)
+              Lwt.return Js._false)
       | _ -> failwith "submitBallot not available in non-stateful mode"
 
     method renderConfirmation container authState =
+      let@ () = promise_of_lwt in
       let authState = Js.to_string authState in
       match (!global_configuration, !election) with
       | Some configuration, Some election ->
           let module W = (val election) in
           container##.innerHTML := Js.string "";
-          let@ () = Lwt.async in
           let prefix = compute_prefix () in
           let url = Printf.sprintf "%sapi/cast-result/%s" prefix authState in
           let* x = XmlHttpRequest.get url in
@@ -333,7 +320,7 @@ let belenios : belenios Js.t =
           List.iter
             (fun x -> Dom.appendChild container (Tyxml_js.To_dom.of_node x))
             content
-      | _ -> ()
+      | _ -> failwith "renderConfirmation not available in non-stateful mode"
 
     method setLogo uuid = set_logo (Uuid.of_string (Js.to_string uuid))
   end
