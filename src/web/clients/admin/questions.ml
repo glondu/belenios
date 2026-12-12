@@ -289,7 +289,7 @@ let local_save () =
     (* restore cache state *)
     let qs = draft.questions.questions in
     !all_gen_quest.(i) <- q_to_gen qs.(i);
-    !update_question ~save:false (i + 1)
+    !update_question ~save:false i
 
 let insert_new_q ind =
   let ind = ind + 1 in
