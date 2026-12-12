@@ -344,10 +344,6 @@ let get_voter s id =
   let&* x = x in
   Lwt.return_some x
 
-let get_credential_props s (type a b) (w : (a, b) spec) cred =
-  let* x = Storage.E.get_credential_props s w cred in
-  match x with Some x -> Lwt.return x | None -> assert false
-
 let add_ballot s (election : Election.t) last ballot =
   let module W = (val election) in
   let hash = Hash.hash_string ballot in
@@ -412,7 +408,8 @@ let get_credential_record s (type a b) (w : (a, b) spec) credential =
     | Some (Some { ballot; _ }) -> Lwt.return_some ballot
     | _ -> Lwt.return_none
   in
-  let* x = get_credential_props s w credential in
+  let* x = Storage.E.get_credential_props s w credential in
+  let&* x = x in
   let cr_username = x.id in
   let cr_weight = x.weight |> Option.value ~default:Weight.one in
   Lwt.return_some { cr_ballot; cr_weight; cr_username }
