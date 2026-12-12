@@ -33,6 +33,12 @@ type question =
     }
   | Schulze of { question : string; blank : bool; answers : string list }
   | Stv of { question : string; blank : bool; answers : string list }
+  | Majority_judgment of {
+      question : string;
+      blank : bool;
+      answers : string list;
+    }
+  | Lists of { question : string; lists : (string * string list) list }
 
 type trustee = { name : string; email : string }
 type trustee_mode = Basic | Threshold of int

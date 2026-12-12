@@ -36,6 +36,12 @@ type question =
     }
   | Schulze of { question : string; blank : bool; answers : string list }
   | Stv of { question : string; blank : bool; answers : string list }
+  | Majority_judgment of {
+      question : string;
+      blank : bool;
+      answers : string list;
+    }
+  | Lists of { question : string; lists : (string * string list) list }
 
 type trustee = { name : string; email : string }
 type trustee_mode = Basic | Threshold of int
@@ -199,6 +205,63 @@ module Make (Config : CONFIG) = struct
     in
     session#click_on ~selector:(Printf.sprintf "#qq%d" i)
 
+  let click_first (session : Webdriver.helpers) ~selector =
+    let* elements = session#wait_for_elements ~selector in
+    match elements with
+    | [] -> Printf.ksprintf failwith "could not find %s" selector
+    | e :: _ ->
+        let* () = session#click e in
+        session#implicit_wait
+
+  let set_question_and_lists session i question lists =
+    let* () = session#click_on ~selector:(Printf.sprintf "#type%d_4" i) in
+    let* () =
+      force_fill_with session ~selector:(Printf.sprintf "#q%d" i) question
+    in
+    (* the first child is the button that inserts a list at the beginning *)
+    let list_selector l =
+      Printf.sprintf "#qq%d .answers_lists > :nth-child(%d)" i (l + 2)
+    in
+    (* Leaving a text field redraws the question, and the click that
+       causes it is lost if it is on a button. So, leave the field
+       first, and fill the other ones once all buttons have been used. *)
+    let* () = session#click_on ~selector:(Printf.sprintf "#qq%d" i) in
+    let* () =
+      Lwt_list.iter_s
+        (fun _ ->
+          click_first session ~selector:(Printf.sprintf "#qq%d .add_list" i))
+        lists
+    in
+    (* remove the default list, which is now the last one *)
+    let* () =
+      click_first session
+        ~selector:(list_selector (List.length lists) ^ " .remove_list")
+    in
+    (* new lists have one candidate *)
+    let* () =
+      Lwt_list.iteri_s
+        (fun l (_, candidates) ->
+          Lwt_list.iter_s
+            (fun _ ->
+              click_first session ~selector:(list_selector l ^ " .add_candidate"))
+            (List.tl candidates))
+        lists
+    in
+    let* () =
+      Lwt_list.iteri_s
+        (fun l (name, candidates) ->
+          Lwt_list.iteri_s
+            (fun c x ->
+              force_fill_with session
+                ~selector:
+                  (Printf.sprintf "%s > :nth-child(%d) input" (list_selector l)
+                     (c + 1))
+                x)
+            (name :: candidates))
+        lists
+    in
+    session#click_on ~selector:(Printf.sprintf "#qq%d" i)
+
   let set_blank session i blank =
     (* blank vote is allowed by default *)
     if blank then Lwt.return_unit
@@ -228,6 +291,12 @@ module Make (Config : CONFIG) = struct
         (* "Single Transferable Vote", with the default number of seats (1) *)
         let* () = session#click_on ~selector:(Printf.sprintf "#sort%d_2" i) in
         set_blank session i blank
+    | Majority_judgment { question; blank; answers } ->
+        (* "Grade propositions", with the default grades (there are 3) *)
+        let* () = set_question_and_answers session i ~kind:3 question answers in
+        set_blank session i blank
+    | Lists { question; lists } ->
+        set_question_and_lists session i question lists
 
   let rec repeat session ~selector ~accept =
     let* elements = session#get_elements ~selector in
@@ -667,7 +736,9 @@ module Make (Config : CONFIG) = struct
   let shuffle_election { id; private_keys; _ } =
     let non_homomorphic =
       List.exists
-        (function Schulze _ | Stv _ -> true | Select _ -> false)
+        (function
+          | Schulze _ | Stv _ | Majority_judgment _ -> true
+          | Select _ | Lists _ -> false)
         config.questions
     in
     if non_homomorphic && private_keys <> [] then (
@@ -701,7 +772,7 @@ module Make (Config : CONFIG) = struct
       List.fold_left
         (fun ((ranks, tied) as accu) -> function
           | Schulze { answers; _ } -> (ranks + 2, tied + List.length answers - 1)
-          | Select _ | Stv _ -> accu)
+          | Select _ | Stv _ | Majority_judgment _ | Lists _ -> accu)
         (0, 0) config.questions
     in
     let check selector expected =
@@ -718,31 +789,51 @@ module Make (Config : CONFIG) = struct
     let* () = check ".schulze_explanation ~ ol > li" ranks in
     check ".schulze_explanation ~ ol > li li" tied
 
-  (* In STV questions (which must have at least 3 answers), all voters
-     rank the third answer first (see Vote.answer_question), and there
-     is one seat, so the third answer must be the only winner. *)
-  let check_stv_results (session : Webdriver.helpers) =
-    let expected =
-      List.filter_map
-        (function
-          | Stv { answers; _ } -> Some (`String (List.nth answers 2))
-          | Select _ | Schulze _ -> None)
-        config.questions
+  (* Check the results that are lists of texts: compare, in the result of
+     each question, the contents of the elements matching a selector
+     with what is expected from the answers given by all voters (see
+     Vote.answer_question). *)
+  let check_text_results (session : Webdriver.helpers) =
+    let check i selector expected =
+      let* x =
+        session#execute
+          ~script:
+            {|return Array.from(document.querySelectorAll(".result_question_item")[arguments[0]].querySelectorAll(arguments[1])).map(x => x.textContent);|}
+          ~args:[ `Int i; `String selector ]
+      in
+      let expected = `List (List.map (fun x -> `String x) expected) in
+      if x = Some expected then Lwt.return_unit
+      else
+        Printf.ksprintf failwith
+          "unexpected result for question %d: %s instead of %s" (i + 1)
+          (match x with None -> "nothing" | Some x -> Yojson.Safe.to_string x)
+          (Yojson.Safe.to_string expected)
     in
-    let* x =
-      session#execute
-        ~script:
-          {|return Array.from(document.querySelectorAll(".stv_result ul > li")).map(x => x.textContent);|}
-        ~args:[]
-    in
-    let winners = match x with Some (`List xs) -> xs | _ -> [] in
-    if winners = expected then Lwt.return_unit
-    else
-      Lwt.fail
-      @@ Failure
-           (Printf.sprintf "unexpected STV winners: %s instead of %s"
-              (Yojson.Safe.to_string (`List winners))
-              (Yojson.Safe.to_string (`List expected)))
+    Lwt_list.iteri_s
+      (fun i -> function
+        | Select _ | Schulze _ -> Lwt.return_unit
+        | Stv { answers; _ } ->
+            (* the third answer is ranked first, and there is one seat *)
+            check i ".stv_result ul > li" [ List.nth answers 2 ]
+        | Majority_judgment { answers; _ } ->
+            (* from best to worst grade: second, third and first answers *)
+            check i ".majority_judgment_ranking > li"
+              (List.map (List.nth answers) [ 1; 2; 0 ])
+        | Lists { lists; _ } ->
+            (* the second list is selected, without its last candidate *)
+            let nvoters = string_of_int (List.length config.voters) in
+            lists
+            |> List.mapi (fun l (name, candidates) ->
+                let last = List.length candidates - 1 in
+                let votes selected = if selected then nvoters else "0" in
+                name
+                :: votes (l = 1)
+                :: List.concat
+                     (List.mapi
+                        (fun c x -> [ x; votes (l = 1 && c <> last) ])
+                        candidates))
+            |> List.concat |> check i "td")
+      config.questions
 
   let tally_election check ({ id; private_keys; _ } as e) =
     Printf.printf "  Tallying election %s...\n%!" id;
@@ -772,7 +863,7 @@ module Make (Config : CONFIG) = struct
             then
               let* _ = session#wait_for_elements ~selector:".result_question" in
               let* () = check_schulze_results session in
-              check_stv_results session
+              check_text_results session
             else loop ws
       in
       loop windows

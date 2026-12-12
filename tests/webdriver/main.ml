@@ -83,6 +83,29 @@ let questions_of_string = function
             answers = [ "Answer V-1"; "Answer V-2"; "Answer V-3" ];
           };
       ]
+  | "mj" ->
+      [
+        Admin.Majority_judgment
+          {
+            question = "Majority judgment question?";
+            blank = true;
+            answers = [ "Answer M-1"; "Answer M-2"; "Answer M-3" ];
+          };
+      ]
+  | "lists" ->
+      [
+        Admin.Lists
+          {
+            question = "Lists question?";
+            lists =
+              [
+                ("List L-1", [ "Candidate L-1-1"; "Candidate L-1-2" ]);
+                ( "List L-2",
+                  [ "Candidate L-2-1"; "Candidate L-2-2"; "Candidate L-2-3" ] );
+                ("List L-3", [ "Candidate L-3-1" ]);
+              ];
+          };
+      ]
   | _ -> invalid_arg "questions_of_string"
 
 let trustees : Admin.trustee list =

@@ -70,7 +70,23 @@ module Make (Config : CONFIG) = struct
     let* () = session#send_keys e " " in
     Lwt_unix.sleep 1.
 
-  let answer_question session i = function
+  let visible_question =
+    ".question-with-votable-answers:not(.question-with-votable-answers--hidden)"
+
+  (* Click on "Next" when the current answer is invalid: the booth must
+     show an alert. If it wrongly accepts the answer, the question
+     disappears, and so does the alert. *)
+  let check_next_refused (session : Webdriver.helpers) =
+    let* () = session#click_on ~selector:".vote-navigation__next-button" in
+    let@ _ =
+      session#with_single_element
+        ~selector:
+          (visible_question ^ " .question-with-votable-answers__alerts p")
+        ()
+    in
+    Lwt.return_unit
+
+  let answer_question (session : Webdriver.helpers) i = function
     | Admin.Select { min; blank; answers; _ } ->
         let* () =
           if min = 0 then Lwt.return_unit
@@ -99,8 +115,10 @@ module Make (Config : CONFIG) = struct
             let* xs =
               session#get_elements
                 ~selector:
-                  ".question-with-votable-answers:not(.question-with-votable-answers--hidden) \
-                   .preferential-voting__column-actions__action__delete-preference-level"
+                  (visible_question
+                 ^ " \
+                    .preferential-voting__column-actions__action__delete-preference-level"
+                  )
             in
             match xs with
             | [] -> Lwt.fail @@ Failure "could not find delete button"
@@ -127,6 +145,70 @@ module Make (Config : CONFIG) = struct
           (* drag one position down: 2 0 1 *)
           let* () = drag_candidate_down session i 0 in
           session#click_on ~selector:".vote-navigation__next-button"
+    | Admin.Majority_judgment { answers; _ } ->
+        (* Give the worst, best and middle grades to the three answers
+           (Admin.check_text_results relies on it). The booth has two
+           layouts, depending on the width of the window: use both, and
+           check that grades are kept when switching. *)
+        if List.length answers <> 3 then
+          Lwt.fail @@ Failure "majority judgment questions need 3 answers"
+        else
+          let grade_big j g =
+            session#click_on
+              ~selector:
+                (Printf.sprintf "label[for=question_%d__candidate_%d_grade_%d]"
+                   i j g)
+          in
+          let grade_small j g =
+            session#click_on
+              ~selector:
+                (Printf.sprintf
+                   "%s .majority-judgment-vote-small-candidate:nth-child(%d) \
+                    option[value=\"%d\"]"
+                   visible_question (j + 1) g)
+          in
+          let* () = session#set_window_rect ~width:1000 ~height:800 () in
+          let* () = grade_big 0 2 in
+          (* change the grade of the second answer *)
+          let* () = grade_big 1 2 in
+          let* () = grade_big 1 0 in
+          (* the third answer has no grade *)
+          let* () = check_next_refused session in
+          let* () = session#set_window_rect ~width:600 ~height:800 () in
+          let* () = grade_small 2 1 in
+          session#click_on ~selector:".vote-navigation__next-button"
+    | Admin.Lists { lists; _ } -> (
+        (* Select the second list, without its last candidate
+           (Admin.check_text_results relies on it). On the way, try to
+           select nothing, and select the first list, which must be
+           unselected when the second one is selected. *)
+        match lists with
+        | _ :: (_, (_ :: _ :: _ as candidates)) :: _ ->
+            let select_list l =
+              session#click_on
+                ~selector:
+                  (Printf.sprintf
+                     "%s .candidate-list:nth-child(%d) \
+                      .candidate-list__list-name"
+                     visible_question (l + 1))
+            in
+            let* () = check_next_refused session in
+            let* () = select_list 0 in
+            let* () = select_list 1 in
+            (* all candidates are initially selected *)
+            let* () =
+              session#click_on
+                ~selector:
+                  (Printf.sprintf
+                     "label[for=question_%d__choice_1_candidate_%d]" i
+                     (List.length candidates - 1))
+            in
+            session#click_on ~selector:".vote-navigation__next-button"
+        | _ ->
+            Lwt.fail
+            @@ Failure
+                 "Lists questions need at least 2 lists, and 2 candidates in \
+                  the second one")
 
   let vote ~voter ~credential ~auth =
     Printf.printf "  Voter %s votes...\n%!" voter;
