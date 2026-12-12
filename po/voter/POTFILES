@@ -6,7 +6,9 @@ src/web/server/common/pages_common.ml
 src/web/server/common/pages_voter.ml
 src/web/server/common/site_common.ml
 src/web/server/common/site_voter.ml
+src/web/clients/common/cast.ml
 src/web/clients/common/secondary_ui.ml
+src/web/clients/common/voting.ml
 src/web/clients/tool/tool_js_fingerprint.ml
 src/web/clients/election/common.ml
 src/web/clients/election/home.ml

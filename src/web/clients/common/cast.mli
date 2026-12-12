@@ -30,3 +30,11 @@ val confirmation :
   Election.t ->
   cast_result ->
   [> `Div | `PCDATA ] Tyxml_js.Html.elt list
+
+val get_confirmation :
+  configuration ->
+  Election.t ->
+  state:string ->
+  [> `Div | `PCDATA ] Tyxml_js.Html.elt list Lwt.t
+(** Get from the server the result of casting a ballot, after the authentication
+    of the voter, and render it. *)

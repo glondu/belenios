@@ -62,3 +62,18 @@ let confirmation configuration election result =
   let open B.Html in
   U.confirmation_fragment !I18n.gettext ~snippet:(txt "") ~progress:(txt "")
     election result
+
+let get_confirmation configuration election ~state =
+  let url =
+    Printf.sprintf "%sapi/cast-result/%s" (Common.compute_prefix ()) state
+  in
+  let* x = Js_of_ocaml_lwt.XmlHttpRequest.get url in
+  Lwt.return
+  @@
+  match x.code with
+  | 200 ->
+      confirmation configuration election
+        (!*Belenios_web_api.cast_result_d x.content)
+  | _ ->
+      let open (val !I18n.gettext) in
+      [ Tyxml_js.Html.txt @@ s_ "Session expired" ]

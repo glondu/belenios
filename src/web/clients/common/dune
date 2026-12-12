@@ -11,4 +11,4 @@
   (re_export belenios_ui))
  (preprocessor_deps ../../../platform/config.mlh)
  (preprocess
-  (pps js_of_ocaml-ppx ppx_optcomp)))
+  (pps ppx_desc js_of_ocaml-ppx ppx_optcomp)))
