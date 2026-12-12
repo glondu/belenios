@@ -55,6 +55,7 @@ const TranslatableCandidate = ({
       "div",
       {
         className: "preferential-voting__candidate",
+        id: candidate.id,
         ...provided.draggableProps,
         ...provided.dragHandleProps,
         ref: provided.innerRef,

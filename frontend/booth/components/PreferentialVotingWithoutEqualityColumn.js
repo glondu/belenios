@@ -153,6 +153,7 @@ const TranslatableCandidateWithoutEquality = ({
       "div",
       {
         className: "preferential-voting-without-equality__candidate-container",
+        id: candidate.id,
         ...provided.draggableProps,
         ...provided.dragHandleProps,
         ref: provided.innerRef,

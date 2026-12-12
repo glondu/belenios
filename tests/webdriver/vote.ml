@@ -47,8 +47,7 @@ module Make (Config : CONFIG) = struct
         Lwt.fail
         @@ Failure (Printf.sprintf "could not find code for %s" username)
 
-  let candidate_selector i j =
-    Printf.sprintf "[data-rfd-draggable-id=\"question_%d__candidate_%d\"]" i j
+  let candidate_selector i j = Printf.sprintf "#question_%d__candidate_%d" i j
 
   (* Move candidate j of question i using its "Move to" dropdown *)
   let move_candidate session i j value =
