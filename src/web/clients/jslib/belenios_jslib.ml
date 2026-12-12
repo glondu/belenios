@@ -83,10 +83,7 @@ class type belenios = object
   method getFingerprint : Js.js_string Js.t Js.meth
 
   method checkCredential :
-    Js.Unsafe.any ->
-    Js.js_string Js.t ->
-    checkCredentialCallbacks Js.t ->
-    unit Js.meth
+    Js.js_string Js.t -> checkCredentialCallbacks Js.t -> unit Js.meth
 
   method encryptBallot :
     (module ELECTION_WITH_SK) ->
@@ -157,15 +154,17 @@ let belenios : belenios Js.t =
           let module W = (val election) in
           Js.string @@ Hash.to_b64 W.fingerprint
 
-    method checkCredential params cred
-        (callbacks : checkCredentialCallbacks Js.t) =
+    method checkCredential cred (callbacks : checkCredentialCallbacks Js.t) =
       Lwt.async (fun () ->
           Lwt.catch
             (fun () ->
               let* () = Lwt_js.yield () in
-              let raw = Js._JSON##stringify params |> Js.to_string in
-              let module W = (val !*Election.t_d raw) in
-              let* () = Lwt_js.yield () in
+              let@ election cont =
+                match !election with
+                | None -> failwith "setElection has not been called"
+                | Some x -> cont x
+              in
+              let module W = (val election) in
               let module Cred =
                 Credential.Make
                   (W.G)

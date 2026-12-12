@@ -223,7 +223,7 @@ function TranslatableVoteApp({
       },
     };
     setFirstLoad(false);
-    belenios.checkCredential(electionData, credential, callbacks);
+    belenios.checkCredential(credential, callbacks);
   };
 
   if (!uuid && electionLoadingStatus == 0) {
