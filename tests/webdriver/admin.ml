@@ -222,10 +222,8 @@ module Make (Config : CONFIG) = struct
     let list_selector l =
       Printf.sprintf "#qq%d .answers_lists > :nth-child(%d)" i (l + 2)
     in
-    (* Leaving a text field redraws the question, and the click that
-       causes it is lost if it is on a button. So, leave the field
-       first, and fill the other ones once all buttons have been used. *)
-    let* () = session#click_on ~selector:(Printf.sprintf "#qq%d" i) in
+    (* The first click also makes the text field above lose the focus:
+       it must not be lost. *)
     let* () =
       Lwt_list.iter_s
         (fun _ ->

@@ -303,7 +303,12 @@ let insert_new_q ind =
   all_gen_quest := new_q;
   local_save ()
 
-(* Create the HTML box that allows to edit a question *)
+(* Create the HTML box that allows to edit a question.
+
+   Handlers of text and number fields must not redraw the question (with
+   update_question), but only save it: these fields already show their
+   new value, and a redraw would lose the click (or the focus) that made
+   the user leave the field. *)
 let q_to_html_inner ind q =
   let open (val !Belenios_js.I18n.gettext) in
   let ro = not (!curr_doing = ind) in
@@ -319,7 +324,7 @@ let q_to_html_inner ind q =
           question = Js.to_string r##.value;
         };
       let@ () = Lwt.async in
-      !update_question !curr_doing
+      local_save ()
     in
     input ~a:attr ~onchange ~value:q.question `Text
   in
@@ -371,7 +376,7 @@ let q_to_html_inner ind q =
             !all_gen_quest.(!curr_doing) <-
               { (!all_gen_quest.(!curr_doing)) with sel_min = value };
             let@ () = Lwt.async in
-            !update_question !curr_doing
+            local_save ()
           in
           input ~a:attr1 ~onchange
             ~value:(string_of_int !all_gen_quest.(ind - 1).sel_min)
@@ -384,7 +389,7 @@ let q_to_html_inner ind q =
             !all_gen_quest.(!curr_doing) <-
               { (!all_gen_quest.(!curr_doing)) with sel_max = value };
             let@ () = Lwt.async in
-            !update_question !curr_doing
+            local_save ()
           in
           input ~a:attr2 ~onchange
             ~value:(string_of_int !all_gen_quest.(ind - 1).sel_max)
@@ -434,7 +439,7 @@ let q_to_html_inner ind q =
             !all_gen_quest.(!curr_doing) <-
               { (!all_gen_quest.(!curr_doing)) with seats = value };
             let@ () = Lwt.async in
-            !update_question !curr_doing
+            local_save ()
           in
           input ~a:attr ~onchange
             ~value:(string_of_int !all_gen_quest.(ind - 1).seats)
@@ -530,7 +535,7 @@ let q_to_html_inner ind q =
                       grade_names = new_ment;
                     };
                   let@ () = Lwt.async in
-                  !update_question !curr_doing
+                  local_save ()
                 in
                 input
                   ~a:
@@ -653,7 +658,7 @@ let q_to_html_inner ind q =
                           answers_lists = new_ans;
                         };
                       let@ () = Lwt.async in
-                      !update_question !curr_doing
+                      local_save ()
                     in
                     input ~onchange ~value:z `Text
                   in
@@ -720,7 +725,7 @@ let q_to_html_inner ind q =
                           answers_lists = new_ans;
                         };
                       let@ () = Lwt.async in
-                      !update_question !curr_doing
+                      local_save ()
                     in
                     input ~value:z ~onchange `Text
                   in
@@ -822,7 +827,7 @@ let q_to_html_inner ind q =
                   !all_gen_quest.(!curr_doing) <-
                     { (!all_gen_quest.(!curr_doing)) with answers = new_ans };
                   let@ () = Lwt.async in
-                  !update_question !curr_doing
+                  local_save ()
                 in
                 input
                   ~a:
