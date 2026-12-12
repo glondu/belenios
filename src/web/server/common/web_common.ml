@@ -114,11 +114,6 @@ type add_account_error =
   | BadSpaceInPassword
   | DatabaseError
 
-let format_password x =
-  if String.length x = 15 then
-    String.sub x 0 5 ^ "-" ^ String.sub x 5 5 ^ "-" ^ String.sub x 10 5
-  else x
-
 let string_of_user { domain; name } = domain ^ ":" ^ name
 
 let get_languages xs =

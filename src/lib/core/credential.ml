@@ -37,9 +37,6 @@ let check x n =
 
 let parse_raw x =
   match String.split_on_char '-' x with
-  | [ _; _; _ ] as xs when List.for_all (fun x -> String.length x = 5) xs ->
-      (* maybe a password, e.g. XXXXX-XXXXX-XXXXX *)
-      `MaybePassword
   | [ a; b; c; d ] when List.for_all2 check [ a; b; c; d ] [ 5; 6; 5; 6 ] ->
       (* full style credential, e.g. XXXXX-XXXXXX-XXXXX-XXXXXX *)
       `Valid_full
@@ -69,9 +66,7 @@ module type S = sig
   type public_key
 
   val generate : voters -> public_key batch m
-
-  val derive :
-    string -> (private_key, [ `Wrong | `Invalid | `MaybePassword ]) result m
+  val derive : string -> (private_key, [ `Invalid ]) result m
 end
 
 module Make (G : GROUP) (E : ELECTION with type public_key := G.t) = struct
@@ -94,7 +89,6 @@ module Make (G : GROUP) (E : ELECTION with type public_key := G.t) = struct
     match parse_raw x with
     | `Valid_full -> E.return (Ok (derive_full x))
     | `Invalid -> E.return (Error `Invalid)
-    | `MaybePassword -> E.return (Error `MaybePassword)
 
   let rec monadic_fold_left f accu xs =
     match xs () with

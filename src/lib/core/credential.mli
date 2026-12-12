@@ -45,9 +45,7 @@ module type S = sig
   type public_key
 
   val generate : voters -> public_key batch m
-
-  val derive :
-    string -> (private_key, [ `Wrong | `Invalid | `MaybePassword ]) result m
+  val derive : string -> (private_key, [ `Invalid ]) result m
 end
 
 module Make (G : GROUP) (E : ELECTION with type public_key := G.t) :

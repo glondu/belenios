@@ -189,10 +189,6 @@ let belenios : belenios Js.t =
                     callbacks##success (module X : ELECTION_WITH_SK)
                 | Error `Invalid ->
                     callbacks##failure (Js.string "INVALID_CREDENTIAL") Js.null
-                | Error `MaybePassword ->
-                    callbacks##failure (Js.string "MAYBE_PASSWORD") Js.null
-                | Error `Wrong ->
-                    callbacks##failure (Js.string "WRONG_CREDENTIAL") Js.null
               in
               Lwt.return_unit)
             (fun e ->

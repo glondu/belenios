@@ -79,7 +79,6 @@ type add_account_error =
   | BadSpaceInPassword
   | DatabaseError
 
-val format_password : string -> string
 val string_of_user : user -> string
 val get_languages : string list option -> string list
 val string_of_languages : string list option -> string

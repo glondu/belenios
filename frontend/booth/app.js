@@ -207,7 +207,6 @@ function TranslatableVoteApp({
         let msg = null;
         switch (error) {
           case "INVALID_CREDENTIAL":
-          case "MAYBE_PASSWORD":
             msg = t("alert_invalid_credential");
             break;
           case "GENERIC_FAILURE":
