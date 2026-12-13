@@ -30,9 +30,9 @@ val init_api_token :
   [> `Credentials of 'a * string | `Election of Uuid.t | `Error ] ->
   unit Lwt.t
 
-(** XHR helpers *)
+(** Requests to the API *)
 
-type xhr_result =
+type request_error =
   | BadResult
   | BadStatus of int * string
   | RequestStatus of Belenios_web_api.request_status
@@ -43,20 +43,20 @@ module Api : sig
   val get :
     (([< user ] as 'user), 'a, 'b) t ->
     'user ->
-    ('a * string, xhr_result) result Lwt.t
+    ('a * string, request_error) result Lwt.t
 
   val put :
     ifmatch:string ->
     (([< user ] as 'user), 'a, 'b) t ->
     'user ->
     'a ->
-    Js_of_ocaml_lwt.XmlHttpRequest.http_frame Lwt.t
+    Http.response Lwt.t
 
   val put_blob :
     (([< user ] as 'user), 'a, 'b) t ->
     'user ->
     Js_of_ocaml.Typed_array.arrayBuffer Js_of_ocaml.Js.t ->
-    Js_of_ocaml_lwt.XmlHttpRequest.http_frame Lwt.t
+    Http.response Lwt.t
 
   val post :
     ?lang:string ->
@@ -64,39 +64,37 @@ module Api : sig
     (([< user ] as 'user), 'a, 'b) t ->
     'user ->
     'b ->
-    Js_of_ocaml_lwt.XmlHttpRequest.http_frame Lwt.t
+    Http.response Lwt.t
 
   val delete :
     ?ifmatch:string ->
     (([< user ] as 'user), 'a, 'b) t ->
     'user ->
-    Js_of_ocaml_lwt.XmlHttpRequest.http_frame Lwt.t
+    Http.response Lwt.t
 end
 
 (** Error handling *)
 
-val string_of_error : xhr_result -> string
+val string_of_error : request_error -> string
 
 val wrap :
-  (string -> 'b) ->
-  Js_of_ocaml_lwt.XmlHttpRequest.http_frame Lwt.t ->
-  ('b, xhr_result) result Lwt.t
+  (string -> 'b) -> Http.response Lwt.t -> ('b, request_error) result Lwt.t
 
 val with_ok :
   string ->
-  ('a, xhr_result) result ->
+  ('a, request_error) result ->
   ('a -> ([> Html_types.txt ] as 'b) elt list Lwt.t) ->
   'b elt list Lwt.t
 
 val with_ok_opt :
   string ->
-  ('a * 'b, xhr_result) result ->
+  ('a * 'b, request_error) result ->
   ('a * 'b -> ([> Html_types.txt ] as 'c) elt list Lwt.t) ->
   ('c elt list * 'a option) Lwt.t
 
 val with_ok_not_found :
   string ->
-  ('a, xhr_result) result ->
+  ('a, request_error) result ->
   ('a option -> ([> Html_types.txt ] as 'b) elt list Lwt.t) ->
   'b elt list Lwt.t
 

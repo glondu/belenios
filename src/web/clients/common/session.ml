@@ -33,8 +33,7 @@ let init_api_token set_api_token ?ui hash =
       Lwt.return_unit
   | `Error -> Lwt.return_unit
   | _ ->
-      let open Js_of_ocaml_lwt.XmlHttpRequest in
-      let* x = with_busy (fun () -> get !!"api-token") in
+      let* x = with_busy (fun () -> Http.get !!"api-token") in
       if x.code = 200 then (
         set_api_token x.content;
         Lwt.return_unit)
@@ -50,13 +49,12 @@ let init_api_token set_api_token ?ui hash =
         Dom_html.window##.location##assign (Js.string target);
         Lwt.return_unit
 
-type xhr_result =
+type request_error =
   | BadResult
   | BadStatus of int * string
   | RequestStatus of Belenios_web_api.request_status
 
 let raw_delete_with_token ?ifmatch ~token url =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let ifmatch =
     match ifmatch with Some x -> [ ("If-Match", x) ] | None -> []
   in
@@ -65,35 +63,30 @@ let raw_delete_with_token ?ifmatch ~token url =
     | None -> ifmatch
     | Some token -> ("Authorization", "Bearer " ^ token) :: ifmatch
   in
-  with_busy (fun () -> perform_raw_url ~headers ~override_method:`DELETE !/url)
+  with_busy (fun () -> Http.request ~headers `DELETE !/url)
 
 let raw_put_with_token ~ifmatch ~token x url =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let ifmatch = [ ("If-Match", ifmatch) ] in
   let headers =
     match token with
     | None -> ifmatch
     | Some token -> ("Authorization", "Bearer " ^ token) :: ifmatch
   in
-  let contents = `String x in
-  with_busy (fun () ->
-      perform_raw_url ~headers ~contents ~override_method:`PUT !/url)
+  let body = `String x in
+  with_busy (fun () -> Http.request ~headers ~body `PUT !/url)
 
 let raw_put_blob_with_token ~token x url =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let headers =
     match token with
     | None -> []
     | Some token -> [ ("Authorization", "Bearer " ^ token) ]
   in
-  let contents =
+  let body =
     `Blob (File.blob_from_any ~contentType:"image/png" [ `arrayBuffer x ])
   in
-  with_busy (fun () ->
-      perform_raw_url ~headers ~contents ~override_method:`PUT !/url)
+  with_busy (fun () -> Http.request ~headers ~body `PUT !/url)
 
 let raw_post_with_token ?lang ?ifmatch ~token x url =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let ifmatch =
     match ifmatch with Some x -> [ ("If-Match", x) ] | None -> []
   in
@@ -106,20 +99,18 @@ let raw_post_with_token ?lang ?ifmatch ~token x url =
     | None -> headers
     | Some token -> ("Authorization", "Bearer " ^ token) :: headers
   in
-  let contents = `String x in
-  with_busy (fun () ->
-      perform_raw_url ~headers ~contents ~override_method:`POST !/url)
+  let body = `String x in
+  with_busy (fun () -> Http.request ~headers ~body `POST !/url)
 
 let bad_result = Lwt.return (Error BadResult)
 
 let raw_get_with_token ~token of_string url =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let headers =
     match token with
     | None -> None
     | Some token -> Some [ ("Authorization", "Bearer " ^ token) ]
   in
-  let* x = with_busy (fun () -> perform_raw_url ?headers !/url) in
+  let* x = with_busy (fun () -> Http.get ?headers !/url) in
   match x.code with
   | 200 ->
       let ifmatch = sha256_b64 x.content in
@@ -163,9 +154,8 @@ let string_of_error = function
   | RequestStatus e -> !+request_status_d e
 
 let wrap of_string x =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let* x = x in
-  match x.code with
+  match x.Http.code with
   | 200 ->
       let@ x = Option.unwrap bad_result (Option.wrap of_string x.content) in
       Lwt.return @@ Ok x

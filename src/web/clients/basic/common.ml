@@ -27,8 +27,7 @@ let user = ref (`Admin "" : Belenios_web_api.Endpoints.admin)
 
 let generic_proceed x handler =
   let msg =
-    let open Js_of_ocaml_lwt.XmlHttpRequest in
-    match x.code with
+    match x.Belenios_js.Http.code with
     | 200 -> "Success"
     | code -> Printf.sprintf "Error %d: %s" code x.content
   in

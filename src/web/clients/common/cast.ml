@@ -67,7 +67,7 @@ let get_confirmation configuration election ~state =
   let url =
     Printf.sprintf "%sapi/cast-result/%s" (Common.compute_prefix ()) state
   in
-  let* x = Js_of_ocaml_lwt.XmlHttpRequest.get url in
+  let* x = Http.get url in
   Lwt.return
   @@
   match x.code with

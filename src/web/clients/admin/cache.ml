@@ -52,7 +52,7 @@ let invalidate (Cache x) =
   Dom_html.window##.onbeforeunload := Dom_html.no_handler
 
 let do_get (type a b) (x : (a, b) u) :
-    ((a * string, xhr_result) result * b) Lwt.t =
+    ((a * string, request_error) result * b) Lwt.t =
   let get x = Api.get x !user in
   match x.endpoint with
   | Plain x ->

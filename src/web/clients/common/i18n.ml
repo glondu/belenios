@@ -38,9 +38,8 @@ let dir = ref ""
 let component = ref ""
 
 let build_gettext component lang =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
   let* x =
-    Printf.ksprintf get "%slocales/%s/%s.json" !dir component
+    Printf.ksprintf Http.get "%slocales/%s/%s.json" !dir component
       (Language.unwrap lang)
   in
   match x.code with

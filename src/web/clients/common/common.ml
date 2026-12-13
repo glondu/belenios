@@ -193,8 +193,7 @@ let set_form_target id target uuid token =
   form##.action := Js.string action
 
 let redirect_if_admin target uuid token cont =
-  let open Js_of_ocaml_lwt.XmlHttpRequest in
-  let* x = with_busy (fun () -> get !!"api-token") in
+  let* x = with_busy (fun () -> Http.get !!"api-token") in
   if x.code = 200 then (
     let url = Printf.sprintf "%s/%s/%s" target uuid token in
     Dom_html.window##.location##replace (Js.string url);
