@@ -35,4 +35,8 @@ module Make (_ : CONFIG) : sig
 
   val vote :
     voter:string -> credential:string -> auth:authenticator -> unit Lwt.t
+
+  val vote_with_typo : credential:string -> unit Lwt.t
+  (** Check that a ballot made with a slightly modified credential is rejected,
+      and that the voter is told so. *)
 end

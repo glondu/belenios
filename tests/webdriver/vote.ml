@@ -209,10 +209,7 @@ module Make (Config : CONFIG) = struct
                  "Lists questions need at least 2 lists, and 2 candidates in \
                   the second one")
 
-  let vote ~voter ~credential ~auth =
-    Printf.printf "  Voter %s votes...\n%!" voter;
-    let@ session = Webdriver.with_session ~headless ~url:webdriver () in
-    let session = new Webdriver.helpers session in
+  let submit_ballot (session : Webdriver.helpers) ~credential =
     let url = Printf.sprintf "%s/election#%s" belenios election_id in
     let* () = session#navigate_to url in
     let* () = session#click_on ~selector:"#start" in
@@ -221,8 +218,40 @@ module Make (Config : CONFIG) = struct
     let* () =
       Lwt_list.iteri_s (fun i q -> answer_question session i q) config.questions
     in
-    let* () = session#click_on_last_button in
+    session#click_on_last_button
+
+  let vote ~voter ~credential ~auth =
+    Printf.printf "  Voter %s votes...\n%!" voter;
+    let@ session = Webdriver.with_session ~headless ~url:webdriver () in
+    let session = new Webdriver.helpers session in
+    let* () = submit_ballot session ~credential in
     let* () = auth session in
     let@ _ = session#with_single_element ~selector:".final_step_ok" () in
     Lwt.return_unit
+
+  (* The booth only checks the format of credentials, so a credential with
+     a typo is rejected by the server when the ballot is submitted. The
+     booth must show it. *)
+  let vote_with_typo ~credential =
+    Printf.printf "  Voting with a typo in the credential...\n%!";
+    let@ session = Webdriver.with_session ~headless ~url:webdriver () in
+    let session = new Webdriver.helpers session in
+    let credential =
+      let n = String.length credential - 1 in
+      String.sub credential 0 n ^ if credential.[n] = '2' then "3" else "2"
+    in
+    let* () = submit_ballot session ~credential in
+    let@ _ = session#with_single_element ~selector:".final_step_fail" () in
+    (* 400 means that the server gives a reason, which is then shown *)
+    let* x =
+      session#execute
+        ~script:
+          {|return performance.getEntriesByType("resource").filter(x => x.name.endsWith("/ballots")).map(x => x.responseStatus);|}
+        ~args:[]
+    in
+    match x with
+    | Some (`List [ `Int 400 ]) -> Lwt.return_unit
+    | _ ->
+        Printf.ksprintf failwith "unexpected status of rejected ballot: %s"
+          (match x with None -> "nothing" | Some x -> Yojson.Safe.to_string x)
 end

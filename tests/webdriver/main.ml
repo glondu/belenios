@@ -108,6 +108,8 @@ let questions_of_string = function
       ]
   | _ -> invalid_arg "questions_of_string"
 
+let is_simple = function Admin.Select _ -> true | _ -> false
+
 let trustees : Admin.trustee list =
   [
     { name = "Alice Trustee"; email = "alice@example.org" };
@@ -208,8 +210,8 @@ let scenario admin questions nvoters trustees registrar auth =
   end in
   let module Vote = Vote.Make (Config) in
   let* () =
-    Lwt_list.iter_s
-      (fun voter ->
+    Lwt_list.iteri_s
+      (fun i voter ->
         let credential =
           match e.private_creds with
           | None | Some (Credop _) -> (
@@ -223,6 +225,13 @@ let scenario admin questions nvoters trustees registrar auth =
           | _ -> assert false
         in
         let auth = match auth with Email -> Vote.auth_email ~username:voter in
+        let* () =
+          (* once, and only with simple questions because it does not
+             depend on their types *)
+          if i = 0 && List.for_all is_simple questions then
+            Vote.vote_with_typo ~credential
+          else Lwt.return_unit
+        in
         let* () = Vote.vote ~voter ~credential ~auth in
         check ())
       voters
