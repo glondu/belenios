@@ -5,7 +5,7 @@
    + Switch from `atdgen` to a custom serialization library: it
      changes the way some types are serialized to JSON, making the new
      version not backward-compatible
-   + Drop support for Eliom < 13 stack
+   + Drop support for Eliom < 13 stack and js_of_ocaml < 6.5
    + Update Node stack
  * Cryptographic changes:
    + Bump crypto version to 2
@@ -30,6 +30,9 @@
      questions)
    + Restructure public credentials
    + Raise to 256 bits the entropy of seeds used for private keys
+   + Check group membership of all group elements when parsing them
+   + Accept only canonical encodings of numbers, scalars and group
+     elements
  * Web server:
    + New pool structure; bump its version to 2
    + Store administrator passwords in the spool instead of handling a
@@ -43,6 +46,16 @@
      (identified by a cookie, for GET requests only)
    + Make `deny_revote` a per-election setting instead of a
      server-wide configuration option
+   + Make the size limit of election logos configurable
+   + Administrator interface:
+     - Do not lose clicks and focus when leaving a modified field in
+       the question editor
+   + Voting booth:
+     - Many fixes to the preferential voting UIs
+   + API for third-party booths (`belenios_jslib.js`):
+     - Redesign it and use promises instead of callbacks; existing
+       booths must be adapted
+     - Document it (see `doc/jslib.md`)
    + Trustee management:
      - Add a notion of electoral board: a set of trustees that work
        together on one or more elections; they have their own uuid
@@ -66,8 +79,11 @@
      - Fix scaling test and add a scaling scenario to CI
      - Fix flakiness in webdriver scenarios by making them wait in a
        smarter way
+     - Add webdriver scenarios for Condorcet-Schulze, STV, majority
+       judgment and lists questions
+     - Add a test of `belenios_jslib.js` in Node.js
    + Translations:
-     - Add Estonian, Hebrew, Lao
+     - Add Estonian, Hebrew, Lao, Swedish
 
 3.4.0 (2026-11-24)
 ==================
