@@ -243,7 +243,7 @@ msgstr ""
 msgid "Confirm"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:143
+#: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -278,7 +278,7 @@ msgstr ""
 msgid "Election identifier"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:270
+#: src/web/clients/common/voting.ml:89
 msgid "Election public URL"
 msgstr ""
 
@@ -488,7 +488,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:336
+#: src/web/clients/common/cast.ml:79
 msgid "Session expired"
 msgstr ""
 
@@ -500,8 +500,7 @@ msgstr ""
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:275
-#. src/web/clients/jslib/belenios_jslib.ml:261
+#: src/web/clients/common/voting.ml:94 src/web/clients/common/voting.ml:80
 msgid "Smart ballot tracker"
 msgstr ""
 

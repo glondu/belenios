@@ -35,7 +35,7 @@ msgstr " et sauvegardez le à un endroit sécurisé."
 msgid " and save the file to a secure location."
 msgstr " et sauvez le fichier dans un endroit sécurisé."
 
-#: src/web/clients/admin/elections.ml:1828
+#: src/web/clients/admin/elections.ml:1841
 msgid " and save them in a secure location."
 msgstr " et enregistrez-les dans un endroit sûr."
 
@@ -69,7 +69,7 @@ msgstr " dans la boîte suivante : "
 msgid " is rejected, because "
 msgstr " est refusé, parce que "
 
-#: src/web/clients/admin/elections.ml:1665
+#: src/web/clients/admin/elections.ml:1678
 msgid " or send them manually this link:"
 msgstr " ou envoyez-lui manuellement ce lien :"
 
@@ -108,7 +108,7 @@ msgstr ""
 "3. Téléchargez les parties privées des codes de vote (creds.txt) et "
 "enregistrez le fichier dans un endroit sûr."
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1280
 msgid "30 minutes"
 msgstr "30 minutes"
 
@@ -142,11 +142,11 @@ msgstr "Gestion du compte"
 msgid "Account not found"
 msgstr "Compte introuvable"
 
-#: src/web/clients/admin/elections.ml:881
+#: src/web/clients/admin/elections.ml:894
 msgid "Add"
 msgstr "Ajouter"
 
-#: src/web/clients/admin/questions.ml:595
+#: src/web/clients/admin/questions.ml:601
 msgid "Add a grade"
 msgstr "Ajouter une note"
 
@@ -155,7 +155,7 @@ msgstr "Ajouter une note"
 msgid "Add a trustee"
 msgstr "Ajouter une autorité de déchiffrement"
 
-#: src/web/clients/admin/elections.ml:799
+#: src/web/clients/admin/elections.ml:812
 msgid "Address"
 msgstr ""
 
@@ -172,7 +172,7 @@ msgstr "Profil de l'administrateur : "
 msgid "All voters"
 msgstr "Tous les électeurs"
 
-#: src/web/clients/admin/questions.ml:629
+#: src/web/clients/admin/questions.ml:635
 msgid "Allow blank vote"
 msgstr "Autoriser le vote blanc"
 
@@ -192,7 +192,7 @@ msgstr "Une erreur est survenue lors de l'application du mélange."
 msgid "An error occurred while submitting credentials!"
 msgstr "Une erreur est survenue lors de l'envoi des codes de vote !"
 
-#: src/web/clients/admin/elections.ml:1099
+#: src/web/clients/admin/elections.ml:1112
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "Une identité est soit « adresse » ou « adresse, nom d’utilisateur » ou « "
@@ -214,7 +214,7 @@ msgstr "Élections archivées :"
 msgid "Are you sure you want to delete this election?"
 msgstr "Êtes-vous sûr de vouloir supprimer cette élection ?"
 
-#: src/web/clients/admin/questions.ml:923
+#: src/web/clients/admin/questions.ml:929
 msgid "Are you sure you want to delete this question?"
 msgstr "Êtes-vous sûr de vouloir supprimer cette question ?"
 
@@ -242,11 +242,11 @@ msgstr ""
 msgid "Authentication method: "
 msgstr "Moyen d'authentification : "
 
-#: src/web/clients/admin/elections.ml:2193
+#: src/web/clients/admin/elections.ml:2206
 msgid "Automatic cleaning"
 msgstr "Nettoyage automatique"
 
-#: src/web/clients/admin/elections.ml:1204
+#: src/web/clients/admin/elections.ml:1217
 msgid "Automatic dates"
 msgstr "Dates automatiques"
 
@@ -257,11 +257,11 @@ msgstr "Dates automatiques"
 msgid "Best regards,"
 msgstr "Cordialement,"
 
-#: src/web/clients/admin/elections.ml:1631
+#: src/web/clients/admin/elections.ml:1644
 msgid "By a third-party of your choice"
 msgstr "Par un tiers de votre choix"
 
-#: src/web/clients/admin/elections.ml:1575
+#: src/web/clients/admin/elections.ml:1588
 msgid "By our server (not ideal for decentralized security)"
 msgstr "Par notre serveur (pas idéal pour la sécurité décentralisée)"
 
@@ -273,7 +273,7 @@ msgstr "En continuant, vous autorisez :"
 msgid "By using this site, you accept our "
 msgstr "En utilisant ce site, vous acceptez nos "
 
-#: src/web/clients/admin/elections.ml:1934
+#: src/web/clients/admin/elections.ml:1947
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (serveur d'authentification externe, offre de meilleures garanties de "
@@ -299,20 +299,20 @@ msgstr "Changer le mot de passe"
 msgid "Check certificate"
 msgstr "Vérifier le certificat"
 
-#: src/web/clients/admin/elections.ml:636
+#: src/web/clients/admin/elections.ml:649
 msgid "Clear logo"
 msgstr "Effacer le logo"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "Fermer"
 
-#: src/web/clients/admin/elections.ml:1292
+#: src/web/clients/admin/elections.ml:1305
 msgid "Close: "
 msgstr "Fermer : "
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Code"
 msgstr "Code"
 
@@ -328,7 +328,7 @@ msgstr "Calculer l'empreinte"
 msgid "Compute shuffle"
 msgstr "Calculer le mélange"
 
-#: src/web/clients/admin/questions.ml:506
+#: src/web/clients/admin/questions.ml:512
 msgid "Condorcet-Schulze method"
 msgstr "Méthode de Condorcet-Schulze"
 
@@ -336,7 +336,7 @@ msgstr "Méthode de Condorcet-Schulze"
 msgid "Contact"
 msgstr "Contact"
 
-#: src/web/clients/admin/elections.ml:1503
+#: src/web/clients/admin/elections.ml:1516
 msgid "Contact:"
 msgstr "Contact :"
 
@@ -352,7 +352,7 @@ msgstr "N'a pas pu obtenir l'historique des crédits !"
 msgid "Could not get parameters!"
 msgstr "N'a pas pu récupérer les paramètres !"
 
-#: src/web/clients/admin/elections.ml:2023
+#: src/web/clients/admin/elections.ml:2036
 msgid "Create"
 msgstr "Créer"
 
@@ -403,7 +403,7 @@ msgstr "Protocole de l'autorité de codes de vote"
 msgid "Credential generation"
 msgstr "Génération des codes de vote"
 
-#: src/web/clients/admin/elections.ml:1701
+#: src/web/clients/admin/elections.ml:1714
 msgid "Credential operator"
 msgstr "Opérateur de codes de vote"
 
@@ -411,7 +411,7 @@ msgstr "Opérateur de codes de vote"
 msgid "Credential operator interface"
 msgstr "Interface de l'opérateur de codes de vote"
 
-#: src/web/clients/admin/elections.ml:1692
+#: src/web/clients/admin/elections.ml:1705
 msgid "Credential server"
 msgstr "Serveur de codes de vote"
 
@@ -419,7 +419,7 @@ msgstr "Serveur de codes de vote"
 msgid "Credential server:"
 msgstr "Serveur de codes de vote :"
 
-#: src/web/clients/admin/elections.ml:1849
+#: src/web/clients/admin/elections.ml:1862
 msgid "Credentials are being generated on the server."
 msgstr "Les codes de vote sont en cours de génération sur le serveur."
 
@@ -427,7 +427,7 @@ msgstr "Les codes de vote sont en cours de génération sur le serveur."
 msgid "Credentials have been received and checked!"
 msgstr "Les codes de vote ont été reçus et vérifiés !"
 
-#: src/web/clients/admin/elections.ml:1838
+#: src/web/clients/admin/elections.ml:1851
 msgid "Credentials have been received from the external credential authority."
 msgstr "Les codes de vote ont été reçus de l'autorité externe."
 
@@ -435,11 +435,11 @@ msgstr "Les codes de vote ont été reçus de l'autorité externe."
 msgid "Credit variation"
 msgstr "Variation de crédits"
 
-#: src/web/clients/admin/elections.ml:995
+#: src/web/clients/admin/elections.ml:1008
 msgid "Current turnout:"
 msgstr "Taux de participation actuel :"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:1021
 msgid "Current weighted turnout:"
 msgstr "Taux de participation actuel pondéré :"
 
@@ -461,7 +461,7 @@ msgstr "Date et heure"
 msgid "Dates"
 msgstr "Dates"
 
-#: src/web/clients/admin/elections.ml:1338
+#: src/web/clients/admin/elections.ml:1351
 msgid "Dates can no longer be defined for this election."
 msgstr "Les dates ne peuvent plus être définies pour cette élection."
 
@@ -496,18 +496,18 @@ msgstr "Contact par défaut pour les nouvelles élections : "
 msgid "Default languages for new elections:"
 msgstr "Langue par défaut pour les nouvelles élections :"
 
-#: src/web/clients/admin/elections.ml:2003
+#: src/web/clients/admin/elections.ml:2016
 msgid "Default mode:"
 msgstr "Mode par défaut :"
 
-#: src/web/clients/admin/elections.ml:1322
+#: src/web/clients/admin/elections.ml:1335
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "Définir cette date bloquera le processus de dépouillement jusqu'à cette "
 "date. Par défaut, lorsqu'elle n'est pas définie, les résultats sont publiés "
 "dès que possible."
 
-#: src/web/clients/admin/elections.ml:869
+#: src/web/clients/admin/elections.ml:882
 msgid "Delete all"
 msgstr "Tout supprimer"
 
@@ -515,15 +515,15 @@ msgstr "Tout supprimer"
 msgid "Delete the election"
 msgstr "Supprimer l'élection"
 
-#: src/web/clients/admin/elections.ml:692 src/web/clients/admin/elections.ml:675
+#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
 msgid "Description:"
 msgstr "Description :"
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1456
 msgid "Direction: "
 msgstr "Direction : "
 
-#: src/web/clients/admin/elections.ml:669
+#: src/web/clients/admin/elections.ml:682
 msgid "Do not allow revoting"
 msgstr "Ne pas autoriser le revote"
 
@@ -537,11 +537,11 @@ msgstr "Terminé ?"
 msgid "Download "
 msgstr "Téléchargez "
 
-#: src/web/clients/admin/elections.ml:1174
+#: src/web/clients/admin/elections.ml:1187
 msgid "Download full lists in JSON format"
 msgstr "Télécharger les listes complètes au format JSON"
 
-#: src/web/clients/admin/elections.ml:2139
+#: src/web/clients/admin/elections.ml:2152
 msgid "Download sealing log"
 msgstr "Télécharger le journal de scellement"
 
@@ -555,7 +555,7 @@ msgstr ""
 "Téléchargez votre clé privée. Veillez à bien l'ENREGISTRER, sinon il ne sera "
 "pas possible de faire le dépouillement et l'élection sera annulée."
 
-#: src/web/clients/admin/elections.ml:1958
+#: src/web/clients/admin/elections.ml:1971
 msgid "Dummy auth (should not be used in production): "
 msgstr "Authentification faible (ne doit pas être utilisée en production) : "
 
@@ -576,11 +576,11 @@ msgstr "Éditer le profil"
 msgid "Election identifier:"
 msgstr "Identifiant de l'élection :"
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Election is currently closed"
 msgstr "L'élection est actuellement fermée"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 msgid "Election is currently open"
 msgstr "L'élection est actuellement ouverte"
 
@@ -599,7 +599,7 @@ msgstr "Serveur d'élections"
 msgid "Election server:"
 msgstr "Serveur d'élections :"
 
-#: src/web/clients/admin/elections.ml:2209
+#: src/web/clients/admin/elections.ml:2222
 msgid "Election status"
 msgstr "État de l'élection"
 
@@ -619,7 +619,7 @@ msgstr "Élections en cours de préparation :"
 msgid "Elections you can administer"
 msgstr "Élections que vous pouvez administrer"
 
-#: src/web/clients/admin/elections.ml:1236
+#: src/web/clients/admin/elections.ml:1249
 msgid "Erase"
 msgstr "Effacer"
 
@@ -650,7 +650,7 @@ msgstr ""
 msgid "Error while retrieving election!"
 msgstr "Erreur lors de la récupération de l'élection !"
 
-#: src/web/clients/admin/elections.ml:1896
+#: src/web/clients/admin/elections.ml:1909
 msgid "Error while retrieving server configuration: %s"
 msgstr "Erreur lors de la récupération de la configuration du serveur : %s"
 
@@ -679,7 +679,7 @@ msgstr "Échec (erreur %d) !"
 msgid "Failure"
 msgstr "Échec"
 
-#: src/web/clients/admin/elections.ml:921
+#: src/web/clients/admin/elections.ml:934
 msgid "Filter voters by username prefix"
 msgstr "Filtrer les électeurs par préfixe de nom d'utilisateur"
 
@@ -703,7 +703,7 @@ msgstr "Générer"
 msgid "Generate a key"
 msgstr "Générer une clé"
 
-#: src/web/clients/admin/elections.ml:1581
+#: src/web/clients/admin/elections.ml:1594
 msgid "Generate and send the credentials"
 msgstr "Générer et envoyer les codes de vote"
 
@@ -719,11 +719,11 @@ msgstr "Obtenir le code source"
 msgid "Go back to election"
 msgstr "Revenir à l'élection"
 
-#: src/web/clients/admin/elections.ml:1282
+#: src/web/clients/admin/elections.ml:1295
 msgid "Grace period: "
 msgstr "Délai de grâce : "
 
-#: src/web/clients/admin/questions.ml:353
+#: src/web/clients/admin/questions.ml:359
 msgid "Grade propositions"
 msgstr "Noter des propositions"
 
@@ -747,11 +747,11 @@ msgstr "Si vous n'avez pas de compte, vous pouvez "
 msgid "Impersonate a user"
 msgstr "Prendre l'identité d'un utilisateur"
 
-#: src/web/clients/admin/elections.ml:1116
+#: src/web/clients/admin/elections.ml:1129
 msgid "Import voters "
 msgstr "Importer des électeurs "
 
-#: src/web/clients/admin/elections.ml:1254
+#: src/web/clients/admin/elections.ml:1267
 msgid "In %d minutes"
 msgstr "Dans %d minutes"
 
@@ -763,19 +763,19 @@ msgstr "État incohérent !"
 msgid "Incorrect code"
 msgstr "Code incorrect"
 
-#: src/web/clients/admin/elections.ml:1717
+#: src/web/clients/admin/elections.ml:1730
 msgid "Initiate protocol"
 msgstr "Démarrer le protocole"
 
-#: src/web/clients/admin/questions.ml:806
+#: src/web/clients/admin/questions.ml:812
 msgid "Insert a list"
 msgstr "Insérer une liste"
 
-#: src/web/clients/admin/questions.ml:1036
+#: src/web/clients/admin/questions.ml:1042
 msgid "Insert a question"
 msgstr "Insérer une question"
 
-#: src/web/clients/admin/questions.ml:877
+#: src/web/clients/admin/questions.ml:883
 msgid "Insert an answer"
 msgstr "Insérer une réponse"
 
@@ -793,7 +793,7 @@ msgstr "Identifiant de bureau invalide !"
 msgid "It is now time to compute your partial decryption factors."
 msgstr "Il est désormais temps de calculer votre contribution au déchiffrement."
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Language"
 msgstr "Langue"
 
@@ -801,7 +801,7 @@ msgstr "Langue"
 msgid "Language for administrator interface:"
 msgstr "Langue de l'interface d'administration :"
 
-#: src/web/clients/admin/elections.ml:1424
+#: src/web/clients/admin/elections.ml:1437
 msgid "Language of metadata"
 msgstr "Langue des métadonnées"
 
@@ -809,7 +809,7 @@ msgstr "Langue des métadonnées"
 msgid "Language:"
 msgstr "Langue :"
 
-#: src/web/clients/admin/elections.ml:1438
+#: src/web/clients/admin/elections.ml:1451
 msgid "Language: "
 msgstr "Langue : "
 
@@ -817,15 +817,15 @@ msgstr "Langue : "
 msgid "Languages"
 msgstr "Langues"
 
-#: src/web/clients/admin/elections.ml:1447
+#: src/web/clients/admin/elections.ml:1460
 msgid "Languages of spontaneous e-mails"
 msgstr "Langues des courriels spontanés"
 
-#: src/web/clients/admin/elections.ml:1423
+#: src/web/clients/admin/elections.ml:1436
 msgid "Languages:"
 msgstr "Langues :"
 
-#: src/web/clients/admin/elections.ml:1389
+#: src/web/clients/admin/elections.ml:1402
 msgid "Left to right"
 msgstr "Gauche à droite"
 
@@ -838,15 +838,15 @@ msgstr "Lien à envoyer"
 msgid "Link to trustee interface"
 msgstr "Lien vers l'interface du membre du bureau"
 
-#: src/web/clients/admin/questions.ml:702
+#: src/web/clients/admin/questions.ml:708
 msgid "List name:"
 msgstr "Nom de la liste :"
 
-#: src/web/clients/admin/elections.ml:1463
+#: src/web/clients/admin/elections.ml:1476
 msgid "List of available languages, with their code:"
 msgstr "Liste des langues disponibles, avec leur code :"
 
-#: src/web/clients/admin/questions.ml:354
+#: src/web/clients/admin/questions.ml:360
 msgid "Lists"
 msgstr "Listes"
 
@@ -867,11 +867,11 @@ msgstr "Connexion :"
 msgid "Log out"
 msgstr "Déconnexion"
 
-#: src/web/clients/admin/elections.ml:798
+#: src/web/clients/admin/elections.ml:811
 msgid "Login"
 msgstr "Nom d'utilisateur"
 
-#: src/web/clients/admin/elections.ml:677
+#: src/web/clients/admin/elections.ml:690
 msgid "Logo:"
 msgstr "Logo :"
 
@@ -883,19 +883,19 @@ msgstr "La page principale de l'élection s'ouvrira dans un nouvel onglet."
 msgid "Management"
 msgstr "Gestion"
 
-#: src/web/clients/admin/elections.ml:1878
+#: src/web/clients/admin/elections.ml:1891
 msgid "Management of credentials:"
 msgstr "Gestion des codes de vote :"
 
-#: src/web/clients/admin/questions.ml:410
+#: src/web/clients/admin/questions.ml:416
 msgid "Maximal number of choices to select"
 msgstr "Nombre maximal de choix à sélectionner"
 
-#: src/web/clients/admin/questions.ml:403
+#: src/web/clients/admin/questions.ml:409
 msgid "Minimal number of choices to select"
 msgstr "Nombre minimum de choix à sélectionner"
 
-#: src/web/clients/admin/elections.ml:679
+#: src/web/clients/admin/elections.ml:692
 msgid "Miscellaneous:"
 msgstr "Divers :"
 
@@ -921,7 +921,7 @@ msgstr "Mes élections en préparation"
 msgid "My running elections"
 msgstr "Mes élections en cours"
 
-#: src/web/clients/admin/elections.ml:1772
+#: src/web/clients/admin/elections.ml:1785
 msgid "Name of the credential authority"
 msgstr "Nom de l'autorité de codes de vote"
 
@@ -933,20 +933,20 @@ msgstr "Nom : "
 msgid "Navigator's default"
 msgstr "Défaut du navigateur"
 
-#: src/web/clients/admin/questions.ml:861 src/web/clients/admin/questions.ml:850
+#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
 msgid "New answer"
 msgstr "Nouvelle réponse"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:764
-#. src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
+#. src/web/clients/admin/questions.ml:694
 msgid "New candidate"
 msgstr "Nouveau candidat"
 
-#: src/web/clients/admin/questions.ml:578 src/web/clients/admin/questions.ml:561
+#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
 msgid "New grade"
 msgstr "Nouvelle note"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
 msgid "New list"
 msgstr "Nouvelle liste"
 
@@ -960,7 +960,7 @@ msgstr ""
 "Aucune autorité de déchiffrement externe n'a été définie. Confirmez-vous que "
 "vous faites confiance au serveur pour la protection de la vie privée ?"
 
-#: src/web/clients/admin/elections.ml:620
+#: src/web/clients/admin/elections.ml:626
 msgid "No logo set."
 msgstr "Pas de logo défini."
 
@@ -968,15 +968,15 @@ msgstr "Pas de logo défini."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "Il n'y a rien à montrer ici. Essayez d'aller dans l'onglet État."
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1864
 msgid "Number of credentials left: %d."
 msgstr "Nombre de codes restants : %d."
 
-#: src/web/clients/admin/questions.ml:447
+#: src/web/clients/admin/questions.ml:453
 msgid "Number of seats:"
 msgstr "Nombre de sièges :"
 
-#: src/web/clients/admin/elections.ml:972
+#: src/web/clients/admin/elections.ml:985
 msgid "Number of voters:"
 msgstr "Nombre de votants :"
 
@@ -1009,7 +1009,7 @@ msgstr ""
 "Une fois que l'élection est ouverte, vous devez vérifier qu'elles "
 "correspondent à ce qui est publié par le serveur."
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Open"
 msgstr "Ouvrir"
 
@@ -1021,7 +1021,7 @@ msgstr "Ouvrir / Fermer"
 msgid "Open the link and follow the instructions."
 msgstr "Ouvrez le lien et suivez les instructions."
 
-#: src/web/clients/admin/elections.ml:1289
+#: src/web/clients/admin/elections.ml:1302
 msgid "Open: "
 msgstr "Ouvrir : "
 
@@ -1029,7 +1029,7 @@ msgstr "Ouvrir : "
 msgid "Operator interface:"
 msgstr "Interface de l'opérateur :"
 
-#: src/web/clients/admin/elections.ml:2005
+#: src/web/clients/admin/elections.ml:2018
 msgid "Other authentication modes:"
 msgstr "Autres modes d'authentification :"
 
@@ -1041,7 +1041,7 @@ msgstr "Déchiffrement partiel"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "La soumission du déchiffrement partiel a échoué de façon inattendue !"
 
-#: src/web/clients/admin/elections.ml:1973
+#: src/web/clients/admin/elections.ml:1986
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "Mot de passe envoyé par e-mail lors du vote (un mot de passe court, "
@@ -1059,7 +1059,7 @@ msgstr "Veuillez choisir un mot de passe : "
 msgid "Please choose a username: "
 msgstr "Veuillez choisir un identifiant : "
 
-#: src/web/clients/admin/elections.ml:1826
+#: src/web/clients/admin/elections.ml:1839
 msgid "Please download "
 msgstr "Veuillez télécharger "
 
@@ -1072,7 +1072,7 @@ msgstr "Veuillez entrer "
 msgid "Please enter the code here:"
 msgstr "Veuillez entrer le code ici :"
 
-#: src/web/clients/admin/elections.ml:1082
+#: src/web/clients/admin/elections.ml:1095
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "Veuillez saisir les identités des électeurs à ajouter, une par ligne (max "
@@ -1082,7 +1082,7 @@ msgstr ""
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Veuillez entrer le code de vérification reçu par courriel :"
 
-#: src/web/clients/admin/elections.ml:1889
+#: src/web/clients/admin/elections.ml:1902
 msgid "Please fill-in the voter list first."
 msgstr "Veuillez d'abord remplir la liste électorale."
 
@@ -1114,7 +1114,7 @@ msgstr "Propulsé par "
 msgid "Preview"
 msgstr "Aperçu"
 
-#: src/web/clients/admin/questions.ml:1029
+#: src/web/clients/admin/questions.ml:1035
 msgid "Preview voter's interface"
 msgstr "Aperçu de l'interface de l'électeur"
 
@@ -1143,11 +1143,11 @@ msgstr ""
 "Passer à l'étape suivante ? La liste des autorités de déchiffrement sera "
 "figée."
 
-#: src/web/clients/admin/questions.ml:901
+#: src/web/clients/admin/questions.ml:907
 msgid "Proposed answers:"
 msgstr "Réponses proposées :"
 
-#: src/web/clients/admin/questions.ml:603
+#: src/web/clients/admin/questions.ml:609
 msgid "Proposed grades:"
 msgstr "Notes proposées :"
 
@@ -1165,23 +1165,23 @@ msgstr ""
 msgid "Public key registration succeeded!"
 msgstr "L'enregistrement de la clé publique a réussi !"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1529
 msgid "Public name of the administrator:"
 msgstr "Nom public de l'administrateur :"
 
-#: src/web/clients/admin/elections.ml:1509
+#: src/web/clients/admin/elections.ml:1522
 msgid "Public name of the administrator: "
 msgstr "Nom public de l'administrateur : "
 
-#: src/web/clients/admin/elections.ml:1311
+#: src/web/clients/admin/elections.ml:1324
 msgid "Publish: "
 msgstr "Publier : "
 
-#: src/web/clients/admin/questions.ml:890
+#: src/web/clients/admin/questions.ml:896
 msgid "Question "
 msgstr "Question "
 
-#: src/web/clients/admin/questions.ml:276
+#: src/web/clients/admin/questions.ml:277
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "La question n°%d a trop de choix, il sera impossible de voter !"
 
@@ -1189,15 +1189,15 @@ msgstr "La question n°%d a trop de choix, il sera impossible de voter !"
 msgid "Questions"
 msgstr "Questions"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1048
 msgid "Questions:"
 msgstr "Questions :"
 
-#: src/web/clients/admin/questions.ml:1063
+#: src/web/clients/admin/questions.ml:1069
 msgid "Questions (non editable):"
 msgstr "Questions (non modifiables) :"
 
-#: src/web/clients/admin/elections.ml:2070
+#: src/web/clients/admin/elections.ml:2083
 msgid "Ready to create:"
 msgstr "Prêt à créer :"
 
@@ -1240,11 +1240,11 @@ msgstr "Réinitialiser et repartir à zéro"
 msgid "Restricted mode"
 msgstr "Mode restreint"
 
-#: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
 msgid "Results page"
 msgstr "Page de résultats"
 
-#: src/web/clients/admin/elections.ml:1390
+#: src/web/clients/admin/elections.ml:1403
 msgid "Right to left"
 msgstr "Droite à gauche"
 
@@ -1252,7 +1252,7 @@ msgstr "Droite à gauche"
 msgid "Running or finished elections:"
 msgstr "Élections en cours ou terminées :"
 
-#: src/web/clients/admin/questions.ml:513
+#: src/web/clients/admin/questions.ml:519
 msgid "STV method"
 msgstr "Méthode STV"
 
@@ -1271,21 +1271,21 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "Sauvegardez les deux empreintes ci-dessus."
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "Seal"
 msgstr "Sceller"
 
-#: src/web/clients/admin/elections.ml:2149
+#: src/web/clients/admin/elections.ml:2162
 msgid "Sealing"
 msgstr "Scellement"
 
-#: src/web/clients/admin/elections.ml:2155
+#: src/web/clients/admin/elections.ml:2168
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "Le scellement permet de figer certaines propriétés de l'élection telles que "
 "les dates automatiques."
 
-#: src/web/clients/admin/elections.ml:2160
+#: src/web/clients/admin/elections.ml:2173
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "Les opérations de scellement/descellement sont journalisées, et l'empreinte "
@@ -1300,7 +1300,7 @@ msgstr "Clé secrète :"
 msgid "Security"
 msgstr "Sécurité"
 
-#: src/web/clients/admin/questions.ml:351
+#: src/web/clients/admin/questions.ml:357
 msgid "Select propositions"
 msgstr "Sélectionner des propositions"
 
@@ -1314,7 +1314,7 @@ msgstr ""
 "La sélection de l'authentification CAS nécessite la définition d'un serveur "
 "CAS valide"
 
-#: src/web/clients/admin/elections.ml:1664
+#: src/web/clients/admin/elections.ml:1677
 msgid "Send an e-mail to the credential authority"
 msgstr "Envoyer un courriel à l'autorité de codes de vote"
 
@@ -1322,11 +1322,11 @@ msgstr "Envoyer un courriel à l'autorité de codes de vote"
 msgid "Send link"
 msgstr "Envoyer le lien"
 
-#: src/web/clients/admin/elections.ml:621
+#: src/web/clients/admin/elections.ml:631
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "Définir un logo (.png, max. %d Ko) : "
 
-#: src/web/clients/admin/elections.ml:1708
+#: src/web/clients/admin/elections.ml:1721
 msgid "Set credential authority info"
 msgstr "Définir les informations de l'autorité"
 
@@ -1338,7 +1338,7 @@ msgstr "La définition du bureau a échoué (code %d) !"
 msgid "Setup: "
 msgstr "Préparation : "
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1164
 msgid "Show only missing voters"
 msgstr "N'afficher que les électeurs manquants"
 
@@ -1358,7 +1358,7 @@ msgstr "Passer"
 msgid "Skip all remaining trustees"
 msgstr "Ignorer les autorités restantes"
 
-#: src/web/clients/admin/elections.ml:1364
+#: src/web/clients/admin/elections.ml:1377
 msgid "Some language in the list is not available"
 msgstr "Certaines langues de la liste ne sont pas disponibles"
 
@@ -1372,11 +1372,11 @@ msgstr ""
 "Quelqu'un essaye d'associer votre adresse courriel à un compte sur notre "
 "serveur Belenios."
 
-#: src/web/clients/admin/elections.ml:2060
+#: src/web/clients/admin/elections.ml:2073
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr "Quelque chose ne va pas avec la configuration de l'authentification des électeurs ! Peut-être que l'adresse du serveur CAS est incorrecte ?"
 
-#: src/web/clients/admin/questions.ml:352
+#: src/web/clients/admin/questions.ml:358
 msgid "Sort propositions"
 msgstr "Classer les propositions"
 
@@ -1464,7 +1464,7 @@ msgstr "La création du compte "
 msgid "The account has been created."
 msgstr "Le compte a été créé."
 
-#: src/web/clients/admin/elections.ml:2244
+#: src/web/clients/admin/elections.ml:2257
 msgid "The archive can be downloaded at: "
 msgstr "L'archive peut être téléchargée à l'adresse suivante "
 
@@ -1484,7 +1484,7 @@ msgstr "Le changement "
 msgid "The election administrator"
 msgstr "L'administrateur de l'élection"
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "The election is not sealed."
 msgstr "Cette élection n'est pas scellée."
 
@@ -1492,7 +1492,7 @@ msgstr "Cette élection n'est pas scellée."
 msgid "The election result is already published!"
 msgstr "Le résultat de l'élection est déjà publié !"
 
-#: src/web/clients/admin/elections.ml:608
+#: src/web/clients/admin/elections.ml:613
 msgid "The file is too large! It must be < %d KB."
 msgstr "Le fichier est trop gros ! Il doit peser moins de %d Ko."
 
@@ -1508,7 +1508,7 @@ msgstr "L'empreinte de votre mélange est :"
 msgid "The link to the election will be:"
 msgstr "Le lien vers l'élection sera :"
 
-#: src/web/clients/admin/questions.ml:267
+#: src/web/clients/admin/questions.ml:268
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "Le min de la question n°%d est plus grand que son max, il sera impossible de "
@@ -1545,11 +1545,11 @@ msgstr "Le serveur est toujours l'une des autorités de déchiffrement."
 msgid "The shuffle has been successfully applied!"
 msgstr "Le mélange a été appliqué avec succès !"
 
-#: src/web/clients/admin/elections.ml:2218
+#: src/web/clients/admin/elections.ml:2231
 msgid "The tally for this election has started."
 msgstr "Le dépouillement de cette élection a commencé."
 
-#: src/web/clients/admin/elections.ml:1591
+#: src/web/clients/admin/elections.ml:1604
 msgid "The voter list is empty!"
 msgstr "La liste électorale est vide !"
 
@@ -1559,11 +1559,11 @@ msgstr ""
 "Il y a eu une demande de changement du mot de passe de votre compte sur "
 "notre serveur Belenios."
 
-#: src/web/clients/admin/elections.ml:770 src/web/clients/admin/elections.ml:740
+#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
 msgid "There is an error in the voter list! (%s)"
 msgstr "Il y a une erreur dans la liste électorale ! (%s)"
 
-#: src/web/clients/admin/elections.ml:745
+#: src/web/clients/admin/elections.ml:758
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "Il y a une erreur de syntaxe inattendue dans la liste électorale !"
 
@@ -1579,7 +1579,7 @@ msgstr "Il n'y a pas de bureau électoral pour le moment."
 msgid "This account does not exist"
 msgstr "Ce compte n'existe pas"
 
-#: src/web/clients/admin/elections.ml:1506
+#: src/web/clients/admin/elections.ml:1519
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr "Ce contact sera ajouté aux courriels envoyés aux électeurs."
 
@@ -1587,45 +1587,45 @@ msgstr "Ce contact sera ajouté aux courriels envoyés aux électeurs."
 msgid "This e-mail address is invalid!"
 msgstr "Cette adresse courriel est invalide !"
 
-#: src/web/clients/admin/elections.ml:2226
+#: src/web/clients/admin/elections.ml:2239
 msgid "This election has been tallied"
 msgstr "Ce scrutin a été dépouillé"
 
-#: src/web/clients/admin/elections.ml:2212
+#: src/web/clients/admin/elections.ml:2225
 msgid "This election is a draft."
 msgstr "Cette élection est un brouillon."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is archived"
 msgstr "Cette élection est archivée"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "This election is in shuffling phase."
 msgstr "Cette élection est en cours de mélange."
 
-#: src/web/clients/admin/elections.ml:2214
+#: src/web/clients/admin/elections.ml:2227
 msgid "This election is running."
 msgstr "Cette élection est en cours."
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "This election is sealed."
 msgstr "Cette élection est scellée."
 
-#: src/web/clients/admin/elections.ml:2186
+#: src/web/clients/admin/elections.ml:2199
 msgid "This election will be automatically archived after %s."
 msgstr "Cette élection sera automatiquement archivée après %s."
 
-#: src/web/clients/admin/elections.ml:2200
+#: src/web/clients/admin/elections.ml:2213
 msgid "This election will be automatically deleted after %s."
 msgstr "Cette élection sera automatiquement supprimée après %s."
 
-#: src/web/clients/admin/elections.ml:1454
+#: src/web/clients/admin/elections.ml:1467
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "Il s'agit d'une liste de langues séparées par des espaces qui seront "
 "utilisées dans les e-mails envoyés par le serveur."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1443
 msgid "This is the language of election title, description and questions."
 msgstr "Ceci est la langue du titre de l'élection, de sa description et des questions."
 
@@ -1634,7 +1634,7 @@ msgid "This list must be the one approved by the election commission."
 msgstr ""
 "Cette liste doit être celle qui est approuvée par la commission électorale."
 
-#: src/web/clients/admin/elections.ml:1511
+#: src/web/clients/admin/elections.ml:1524
 msgid "This name will be published on the election result page."
 msgstr "Ce nom sera publié sur la page de résultats de l'élection."
 
@@ -1650,7 +1650,7 @@ msgstr "Mode seuil"
 msgid "Title"
 msgstr "Titre"
 
-#: src/web/clients/admin/elections.ml:690 src/web/clients/admin/elections.ml:673
+#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
 msgid "Title:"
 msgstr "Titre :"
 
@@ -1671,17 +1671,17 @@ msgstr "Pour le confirmer, veuillez utiliser le code suivant :"
 msgid "To use this site, you must accept our "
 msgstr "Pour utiliser ce site, vous devez accepter nos "
 
-#: src/web/clients/admin/cache.ml:285
+#: src/web/clients/admin/cache.ml:298
 msgid "Too many errors while synchronizing with the server! State is probably inconsistent. You should reload the page now."
 msgstr ""
 "Trop d'erreurs lors de la synchronisation avec le serveur ! L'état est "
 "probablement incohérent. Vous devriez maintenant recharger la page."
 
-#: src/web/clients/admin/questions.ml:1001
+#: src/web/clients/admin/questions.ml:1007
 msgid "Total complexity:"
 msgstr "Complexité totale :"
 
-#: src/web/clients/admin/elections.ml:984
+#: src/web/clients/admin/elections.ml:997
 msgid "Total weight:"
 msgstr "Poids total :"
 
@@ -1731,7 +1731,7 @@ msgstr "Nom public de l'autorité"
 msgid "Trustee's public name "
 msgstr "Nom public de l'autorité "
 
-#: src/web/clients/admin/questions.ml:894
+#: src/web/clients/admin/questions.ml:900
 msgid "Type of answer:"
 msgstr "Type de réponse :"
 
@@ -1748,15 +1748,15 @@ msgstr ""
 msgid "Unknown uuid"
 msgstr "Identifiant inconnu"
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "Unseal"
 msgstr "Desceller"
 
-#: src/web/clients/admin/elections.ml:907
+#: src/web/clients/admin/elections.ml:920
 msgid "Upload voter file"
 msgstr "Téléverser un fichier d'électeurs"
 
-#: src/web/clients/admin/elections.ml:1685
+#: src/web/clients/admin/elections.ml:1698
 msgid "Use an external server"
 msgstr "Utiliser un serveur externe"
 
@@ -1772,24 +1772,24 @@ msgstr "Valider le bureau"
 msgid "Variation kind"
 msgstr "Type de variation"
 
-#: src/web/clients/admin/elections.ml:1180
+#: src/web/clients/admin/elections.ml:1193
 msgid "View voter list"
 msgstr "Voir la liste électorale"
 
-#: src/web/clients/admin/elections.ml:1143 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
 msgid "Voter list"
 msgstr "Liste électorale"
 
-#: src/web/clients/admin/elections.ml:1049
+#: src/web/clients/admin/elections.ml:1062
 msgid "Voter list (not editable):"
 msgstr "Liste électorale (non éditable) :"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1050
+#. src/web/clients/admin/elections.ml:1063
 msgid "Voter list:"
 msgstr "Liste électorale :"
 
-#: src/web/clients/admin/elections.ml:1173
+#: src/web/clients/admin/elections.ml:1186
 msgid "Voter list (not editable):"
 msgstr "Liste électorale (non modifiable) :"
 
@@ -1797,12 +1797,12 @@ msgstr "Liste électorale (non modifiable) :"
 msgid "Voter's authentication"
 msgstr "Authentification de l'électeur"
 
-#: src/web/clients/admin/elections.ml:2009
-#. src/web/clients/admin/elections.ml:1901
+#: src/web/clients/admin/elections.ml:2022
+#. src/web/clients/admin/elections.ml:1914
 msgid "Voter's authentication:"
 msgstr "Authentification de l'électeur :"
 
-#: src/web/clients/admin/elections.ml:1138
+#: src/web/clients/admin/elections.ml:1151
 msgid "Voting records"
 msgstr "Liste d'émargement"
 
@@ -1816,7 +1816,7 @@ msgstr "En attente que l'administrateur de l'élection définisse un seuil..."
 msgid "Waiting for the other trustees..."
 msgstr "En attente des autres autorités de déchiffrement..."
 
-#: src/web/clients/admin/elections.ml:870
+#: src/web/clients/admin/elections.ml:883
 msgid "Warning, this action is irreversible"
 msgstr "Attention, cette action est irréversible"
 
@@ -1826,7 +1826,7 @@ msgstr ""
 "Attention, cette opération supprimera la liste actuelle des autorités de "
 "déchiffrement"
 
-#: src/web/clients/admin/elections.ml:1055
+#: src/web/clients/admin/elections.ml:1068
 msgid "Warning:"
 msgstr "Attention :"
 
@@ -1838,17 +1838,17 @@ msgstr ""
 "Attention : ce code est valable pendant 15 minutes, et les codes précédents "
 "envoyés à cette adresse ne sont plus valables."
 
-#: src/web/clients/admin/elections.ml:2071
+#: src/web/clients/admin/elections.ml:2084
 msgid "Warning: this is irreversible!"
 msgstr "Attention : c'est irréversible !"
 
-#: src/web/clients/admin/elections.ml:1733
-#. src/web/clients/admin/elections.ml:1668
-#. src/web/clients/admin/elections.ml:1602
+#: src/web/clients/admin/elections.ml:1746
+#. src/web/clients/admin/elections.ml:1681
+#. src/web/clients/admin/elections.ml:1615
 msgid "Warning: this will freeze the voter list!"
 msgstr "Attention : cela figera la liste électorale !"
 
-#: src/web/clients/admin/elections.ml:800
+#: src/web/clients/admin/elections.ml:813
 msgid "Weight"
 msgstr "Poids"
 
@@ -1956,7 +1956,7 @@ msgstr "Vous l'utiliserez pour déchiffrer le résultat final."
 msgid "You will use it to send credentials to voters."
 msgstr "Vous l'utiliserez pour envoyer les codes de vote aux électeurs."
 
-#: src/web/clients/admin/elections.ml:1064
+#: src/web/clients/admin/elections.ml:1077
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "Vous ne pourrez pas changer les adresses e-mail une fois les codes de vote "
@@ -2027,7 +2027,7 @@ msgstr "en tant qu'électeur pour l'élection %s."
 msgid "as an administrator."
 msgstr "en tant qu'administrateur."
 
-#: src/web/clients/admin/elections.ml:762
+#: src/web/clients/admin/elections.ml:775
 msgid "bad voter: %s"
 msgstr ""
 
@@ -2043,11 +2043,11 @@ msgstr "nous contacter"
 msgid "done"
 msgstr "fait"
 
-#: src/web/clients/admin/elections.ml:760
+#: src/web/clients/admin/elections.ml:773
 msgid "duplicate voter: %s"
 msgstr "électeur en double : %s"
 
-#: src/web/clients/admin/elections.ml:844
+#: src/web/clients/admin/elections.ml:857
 msgid "empty list"
 msgstr "liste vide"
 
@@ -2056,15 +2056,15 @@ msgstr "liste vide"
 msgid "failed"
 msgstr "a échoué"
 
-#: src/web/clients/admin/elections.ml:1122
+#: src/web/clients/admin/elections.ml:1135
 msgid "from a file: "
 msgstr "à partir d'un fichier : "
 
-#: src/web/clients/admin/elections.ml:885
+#: src/web/clients/admin/elections.ml:898
 msgid "from another election"
 msgstr "d'une autre élection"
 
-#: src/web/clients/admin/elections.ml:738
+#: src/web/clients/admin/elections.ml:751
 msgid "invalid identity: %s"
 msgstr "identité invalide : %s"
 
@@ -2121,7 +2121,7 @@ msgstr "le mot de passe est trop faible (%s)"
 msgid "the password starts or ends with a space"
 msgstr "le mot de passe commence ou se termine par un espace"
 
-#: src/web/clients/admin/elections.ml:1821
+#: src/web/clients/admin/elections.ml:1834
 msgid "the private parts of the credentials"
 msgstr "les parties privées des codes de vote"
 
@@ -2150,15 +2150,15 @@ msgstr "il y a une erreur dans la base de données"
 msgid "to access:"
 msgstr "à accéder à :"
 
-#: src/web/clients/admin/elections.ml:765
+#: src/web/clients/admin/elections.ml:778
 msgid "total weight too big: %s/%s"
 msgstr "le poids total est trop gros : %s/%s"
 
-#: src/web/clients/admin/elections.ml:861
+#: src/web/clients/admin/elections.ml:874
 msgid "typical use"
 msgstr "utilisation typique"
 
-#: src/web/clients/admin/elections.ml:801
+#: src/web/clients/admin/elections.ml:814
 msgid "voted?"
 msgstr "a voté ?"
 
@@ -2166,11 +2166,11 @@ msgstr "a voté ?"
 msgid "voter list"
 msgstr "liste électorale"
 
-#: src/web/clients/admin/elections.ml:863
+#: src/web/clients/admin/elections.ml:876
 msgid "when a login is needed, e.g. CAS"
 msgstr "quand un identifiant est nécessaire, par exemple CAS"
 
-#: src/web/clients/admin/elections.ml:865
+#: src/web/clients/admin/elections.ml:878
 msgid "when some voters have several votes"
 msgstr "lorsque certains électeurs ont plusieurs voix"
 
@@ -2178,7 +2178,7 @@ msgstr "lorsque certains électeurs ont plusieurs voix"
 msgid "yes"
 msgstr "oui"
 
-#: src/web/clients/admin/elections.ml:1058
+#: src/web/clients/admin/elections.ml:1071
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr "vous devez vous assurer que les adresses e-mail sont valides."
 

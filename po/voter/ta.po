@@ -251,7 +251,7 @@ msgstr "கணக்கிடப்பட்ட கைரேகை:"
 msgid "Confirm"
 msgstr "உறுதிப்படுத்தவும்"
 
-#: src/web/clients/jslib/belenios_jslib.ml:143
+#: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
 msgstr "சர்வர் உள்ளமைவைப் பெற முடியவில்லை!"
 
@@ -286,7 +286,7 @@ msgstr "தேர்தல் வீடு"
 msgid "Election identifier"
 msgstr "தேர்தல் அடையாளங்காட்டி"
 
-#: src/web/clients/jslib/belenios_jslib.ml:270
+#: src/web/clients/common/voting.ml:89
 msgid "Election public URL"
 msgstr "தேர்தல் பொது முகவரி"
 
@@ -502,7 +502,7 @@ msgstr "சீல் பதிவு கைரேகை"
 msgid "See accepted ballots"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளைப் பார்க்கவும்"
 
-#: src/web/clients/jslib/belenios_jslib.ml:336
+#: src/web/clients/common/cast.ml:79
 msgid "Session expired"
 msgstr "அமர்வு காலாவதியானது"
 
@@ -515,8 +515,7 @@ msgid "Several techniques exist to decide which candidate to elect when there is
 msgstr ""
 "காண்டோர்செட் வெற்றியாளர் இல்லாதபோது எந்த வேட்பாளரைத் தேர்ந்தெடுப்பது என்பதை தீர்மானிக்க பல நுட்பங்கள் உள்ளன."
 
-#: src/web/clients/jslib/belenios_jslib.ml:275
-#. src/web/clients/jslib/belenios_jslib.ml:261
+#: src/web/clients/common/voting.ml:94 src/web/clients/common/voting.ml:80
 msgid "Smart ballot tracker"
 msgstr "அறிவுள்ள பேலட் டிராக்கர்"
 

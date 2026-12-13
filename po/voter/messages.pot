@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 11:25+0000\n"
+"POT-Creation-Date: 2026-12-13 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -245,7 +245,7 @@ msgstr ""
 msgid "Confirm"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:143
+#: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -280,7 +280,7 @@ msgstr ""
 msgid "Election identifier"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:270
+#: src/web/clients/common/voting.ml:89
 msgid "Election public URL"
 msgstr ""
 
@@ -490,7 +490,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:336
+#: src/web/clients/common/cast.ml:79
 msgid "Session expired"
 msgstr ""
 
@@ -502,8 +502,7 @@ msgstr ""
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 
-#: src/web/clients/jslib/belenios_jslib.ml:275
-#. src/web/clients/jslib/belenios_jslib.ml:261
+#: src/web/clients/common/voting.ml:94 src/web/clients/common/voting.ml:80
 msgid "Smart ballot tracker"
 msgstr ""
 

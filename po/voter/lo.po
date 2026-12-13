@@ -247,7 +247,7 @@ msgstr "ລາຍນິ້ວມືທີ່ຄິດໄລ່ໄດ້:"
 msgid "Confirm"
 msgstr "ຢືນຢັນ"
 
-#: src/web/clients/jslib/belenios_jslib.ml:143
+#: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
 msgstr "ບໍ່ສາມາດດຶງຂໍ້ມູນການຕັ້ງຄ່າເຊີເວີໄດ້!"
 
@@ -282,7 +282,7 @@ msgstr "ໜ້າຫຼັກການເລືອກຕັ້ງ"
 msgid "Election identifier"
 msgstr "ລະຫັດກຳນົດການເລືອກຕັ້ງ"
 
-#: src/web/clients/jslib/belenios_jslib.ml:270
+#: src/web/clients/common/voting.ml:89
 msgid "Election public URL"
 msgstr "URL ສາທາລະນະຂອງການເລືອກຕັ້ງ"
 
@@ -495,7 +495,7 @@ msgstr "ລາຍນິ້ວມືຂອງບັນທຶກການປິດ
 msgid "See accepted ballots"
 msgstr "ເບິ່ງບັດທີ່ຖືກຍອມຮັບ"
 
-#: src/web/clients/jslib/belenios_jslib.ml:336
+#: src/web/clients/common/cast.ml:79
 msgid "Session expired"
 msgstr "ເຊດຊັນໝົດອາຍຸ"
 
@@ -507,8 +507,7 @@ msgstr "ຕັ້ງຄ່າ"
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr "ມີຫຼາຍເຕັກນິກໃນການຕັດສິນໃຈເລືອກຜູ້ສະໝັກ ເມື່ອບໍ່ມີຜູ້ຊະນະແບບ Condorcet."
 
-#: src/web/clients/jslib/belenios_jslib.ml:275
-#. src/web/clients/jslib/belenios_jslib.ml:261
+#: src/web/clients/common/voting.ml:94 src/web/clients/common/voting.ml:80
 msgid "Smart ballot tracker"
 msgstr "ລະຫັດຕິດຕາມບັດອັດສະລິຍະ"
 

@@ -1,8 +1,4 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
@@ -40,7 +36,7 @@ msgstr " och spara det på en säker plats."
 msgid " and save the file to a secure location."
 msgstr " och spara filen på en säker plats."
 
-#: src/web/clients/admin/elections.ml:1828
+#: src/web/clients/admin/elections.ml:1841
 msgid " and save them in a secure location."
 msgstr " och spara dem på en säker plats."
 
@@ -56,8 +52,8 @@ msgstr " när som helst under valet."
 msgid " as user "
 msgstr " som användare "
 
-#. src/web/server/common/pages_admin.ml:324
 #: src/web/server/common/pages_admin.ml:375
+#. src/web/server/common/pages_admin.ml:324
 msgid " because "
 msgstr " eftersom "
 
@@ -65,8 +61,8 @@ msgstr " eftersom "
 msgid " has been accepted."
 msgstr " har godkänts."
 
-#. src/web/server/common/pages_admin.ml:224
 #: src/web/server/common/pages_admin.ml:257
+#. src/web/server/common/pages_admin.ml:224
 msgid " in the following box: "
 msgstr " i följande ruta: "
 
@@ -74,7 +70,7 @@ msgstr " i följande ruta: "
 msgid " is rejected, because "
 msgstr " avvisas, eftersom "
 
-#: src/web/clients/admin/elections.ml:1665
+#: src/web/clients/admin/elections.ml:1678
 msgid " or send them manually this link:"
 msgstr " eller skicka länken till dem manuellt:"
 
@@ -94,8 +90,8 @@ msgstr "(ingen titel)"
 msgid "(none)"
 msgstr "(inga)"
 
-#. src/web/server/common/pages_admin.ml:326
 #: src/web/server/common/pages_admin.ml:377
+#. src/web/server/common/pages_admin.ml:326
 msgid ". Please try again with a different one."
 msgstr ". Försök igen med ett annat värde."
 
@@ -113,7 +109,7 @@ msgstr ""
 "3. Hämta de privata röstningsuppgifterna (creds.txt) och spara filen på en "
 "säker plats."
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1280
 msgid "30 minutes"
 msgstr "30 minuter"
 
@@ -147,25 +143,25 @@ msgstr "Kontohantering"
 msgid "Account not found"
 msgstr "Kontot hittades inte"
 
-#: src/web/clients/admin/elections.ml:881
+#: src/web/clients/admin/elections.ml:894
 msgid "Add"
 msgstr "Lägg till"
 
-#: src/web/clients/admin/questions.ml:595
+#: src/web/clients/admin/questions.ml:601
 msgid "Add a grade"
 msgstr "Lägg till ett betyg"
 
-#. src/web/clients/admin/trustees_tab.ml:119
 #: src/web/clients/admin/trustees_tab.ml:158
+#. src/web/clients/admin/trustees_tab.ml:119
 msgid "Add a trustee"
 msgstr "Lägg till en valförvaltare"
 
-#: src/web/clients/admin/elections.ml:799
+#: src/web/clients/admin/elections.ml:812
 msgid "Address"
 msgstr "Adress"
 
-#. src/web/clients/admin/admin.ml:62
 #: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
+#. src/web/clients/admin/admin.ml:62
 msgid "Administration"
 msgstr "Administration"
 
@@ -177,7 +173,7 @@ msgstr "Valadministratörens profil: "
 msgid "All voters"
 msgstr "Alla väljare"
 
-#: src/web/clients/admin/questions.ml:629
+#: src/web/clients/admin/questions.ml:635
 msgid "Allow blank vote"
 msgstr "Tillåt blankröst"
 
@@ -197,7 +193,7 @@ msgstr "Det uppstod ett fel när röstsedlarna blandades."
 msgid "An error occurred while submitting credentials!"
 msgstr "Det uppstod ett fel när röstningsuppgifterna skickades in!"
 
-#: src/web/clients/admin/elections.ml:1099
+#: src/web/clients/admin/elections.ml:1112
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "En identitet anges som \"address\", \"address,username\", "
@@ -217,7 +213,7 @@ msgstr "Arkiverade val:"
 msgid "Are you sure you want to delete this election?"
 msgstr "Vill du verkligen ta bort det här valet?"
 
-#: src/web/clients/admin/questions.ml:923
+#: src/web/clients/admin/questions.ml:929
 msgid "Are you sure you want to delete this question?"
 msgstr "Vill du verkligen ta bort den här frågan?"
 
@@ -245,26 +241,26 @@ msgstr ""
 msgid "Authentication method: "
 msgstr "Autentiseringsmetod: "
 
-#: src/web/clients/admin/elections.ml:2193
+#: src/web/clients/admin/elections.ml:2206
 msgid "Automatic cleaning"
 msgstr "Automatisk rensning"
 
-#: src/web/clients/admin/elections.ml:1204
+#: src/web/clients/admin/elections.ml:1217
 msgid "Automatic dates"
 msgstr "Automatiska datum"
 
+#: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
 #. src/web/server/common/mails_admin.ml:83
 #. src/web/server/common/mails_admin.ml:49
-#: src/web/server/common/mails_admin.ml:168
 msgid "Best regards,"
 msgstr "Med vänlig hälsning,"
 
-#: src/web/clients/admin/elections.ml:1631
+#: src/web/clients/admin/elections.ml:1644
 msgid "By a third-party of your choice"
 msgstr "Via en valfri tredje part"
 
-#: src/web/clients/admin/elections.ml:1575
+#: src/web/clients/admin/elections.ml:1588
 msgid "By our server (not ideal for decentralized security)"
 msgstr "Via vår server (inte idealiskt för decentraliserad säkerhet)"
 
@@ -276,7 +272,7 @@ msgstr "Genom att fortsätta godkänner du:"
 msgid "By using this site, you accept our "
 msgstr "Genom att använda den här webbplatsen godkänner du våra "
 
-#: src/web/clients/admin/elections.ml:1934
+#: src/web/clients/admin/elections.ml:1947
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (extern autentiseringsserver som, när det är möjligt, ger bättre "
@@ -290,11 +286,11 @@ msgstr "Avbryt"
 msgid "Change e-mail address"
 msgstr "Ändra e-postadress"
 
+#: src/web/server/common/site_admin.ml:379
 #. src/web/server/common/site_admin.ml:264
 #. src/web/server/common/mails_admin.ml:90
 #. src/web/server/common/pages_admin.ml:409
 #. src/web/server/common/pages_admin.ml:266
-#: src/web/server/common/site_admin.ml:379
 msgid "Change password"
 msgstr "Ändra lösenord"
 
@@ -302,20 +298,20 @@ msgstr "Ändra lösenord"
 msgid "Check certificate"
 msgstr "Kontrollera certifikatet"
 
-#: src/web/clients/admin/elections.ml:636
+#: src/web/clients/admin/elections.ml:649
 msgid "Clear logo"
 msgstr "Ta bort logotyp"
 
+#: src/web/clients/admin/elections.ml:2098
 #. src/web/clients/common/secondary_ui.ml:83
-#: src/web/clients/admin/elections.ml:2085
 msgid "Close"
 msgstr "Stäng"
 
-#: src/web/clients/admin/elections.ml:1292
+#: src/web/clients/admin/elections.ml:1305
 msgid "Close: "
 msgstr "Stänger: "
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Code"
 msgstr "Kod"
 
@@ -331,7 +327,7 @@ msgstr "Beräkna fingeravtryck"
 msgid "Compute shuffle"
 msgstr "Beräkna blandning"
 
-#: src/web/clients/admin/questions.ml:506
+#: src/web/clients/admin/questions.ml:512
 msgid "Condorcet-Schulze method"
 msgstr "Condorcet–Schulze-metoden"
 
@@ -339,7 +335,7 @@ msgstr "Condorcet–Schulze-metoden"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: src/web/clients/admin/elections.ml:1503
+#: src/web/clients/admin/elections.ml:1516
 msgid "Contact:"
 msgstr "Kontakt:"
 
@@ -355,7 +351,7 @@ msgstr "Det gick inte att hämta kredithistoriken!"
 msgid "Could not get parameters!"
 msgstr "Det gick inte att hämta parametrarna!"
 
-#: src/web/clients/admin/elections.ml:2023
+#: src/web/clients/admin/elections.ml:2036
 msgid "Create"
 msgstr "Skapa"
 
@@ -367,14 +363,14 @@ msgstr "Skapa en ny anslagstavla"
 msgid "Create a new election"
 msgstr "Skapa ett nytt val"
 
+#: src/web/server/common/site_admin.ml:349
 #. src/web/server/common/site_admin.ml:220
 #. src/web/server/common/mails_admin.ml:56
-#: src/web/server/common/site_admin.ml:349
 msgid "Create account"
 msgstr "Skapa konto"
 
-#. src/web/server/common/pages_admin.ml:233
 #: src/web/server/common/pages_admin.ml:353
+#. src/web/server/common/pages_admin.ml:233
 msgid "Create an account"
 msgstr "Skapa ett konto"
 
@@ -406,7 +402,7 @@ msgstr "Protokoll för utfärdaren av röstningsuppgifter"
 msgid "Credential generation"
 msgstr "Skapande av röstningsuppgifter"
 
-#: src/web/clients/admin/elections.ml:1701
+#: src/web/clients/admin/elections.ml:1714
 msgid "Credential operator"
 msgstr "Operatör för röstningsuppgifter"
 
@@ -414,7 +410,7 @@ msgstr "Operatör för röstningsuppgifter"
 msgid "Credential operator interface"
 msgstr "Gränssnitt för operatör av röstningsuppgifter"
 
-#: src/web/clients/admin/elections.ml:1692
+#: src/web/clients/admin/elections.ml:1705
 msgid "Credential server"
 msgstr "Server för röstningsuppgifter"
 
@@ -422,7 +418,7 @@ msgstr "Server för röstningsuppgifter"
 msgid "Credential server:"
 msgstr "Server för röstningsuppgifter:"
 
-#: src/web/clients/admin/elections.ml:1849
+#: src/web/clients/admin/elections.ml:1862
 msgid "Credentials are being generated on the server."
 msgstr "Röstningsuppgifterna skapas på servern."
 
@@ -430,7 +426,7 @@ msgstr "Röstningsuppgifterna skapas på servern."
 msgid "Credentials have been received and checked!"
 msgstr "Röstningsuppgifterna har tagits emot och kontrollerats!"
 
-#: src/web/clients/admin/elections.ml:1838
+#: src/web/clients/admin/elections.ml:1851
 msgid "Credentials have been received from the external credential authority."
 msgstr "Röstningsuppgifterna har tagits emot från den externa utfärdaren."
 
@@ -438,11 +434,11 @@ msgstr "Röstningsuppgifterna har tagits emot från den externa utfärdaren."
 msgid "Credit variation"
 msgstr "Kreditändring"
 
-#: src/web/clients/admin/elections.ml:995
+#: src/web/clients/admin/elections.ml:1008
 msgid "Current turnout:"
 msgstr "Nuvarande valdeltagande:"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:1021
 msgid "Current weighted turnout:"
 msgstr "Nuvarande viktade valdeltagande:"
 
@@ -463,14 +459,14 @@ msgstr "Datum och tid"
 msgid "Dates"
 msgstr "Datum"
 
-#: src/web/clients/admin/elections.ml:1338
+#: src/web/clients/admin/elections.ml:1351
 msgid "Dates can no longer be defined for this election."
 msgstr "Det går inte längre att ange datum för det här valet."
 
+#: src/web/server/common/mails_admin.ml:147
 #. src/web/server/common/mails_admin.ml:97
 #. src/web/server/common/mails_admin.ml:63
 #. src/web/server/common/mails_admin.ml:29
-#: src/web/server/common/mails_admin.ml:147
 msgid "Dear %s,"
 msgstr "Hej %s,"
 
@@ -498,17 +494,17 @@ msgstr "Standardkontakt för nya val: "
 msgid "Default languages for new elections:"
 msgstr "Standardspråk för nya val:"
 
-#: src/web/clients/admin/elections.ml:2003
+#: src/web/clients/admin/elections.ml:2016
 msgid "Default mode:"
 msgstr "Standardläge:"
 
-#: src/web/clients/admin/elections.ml:1322
+#: src/web/clients/admin/elections.ml:1335
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "Om du anger det här datumet går det inte att slutföra rösträkningen före "
 "dess. Om inget datum anges publiceras resultatet så snart som möjligt."
 
-#: src/web/clients/admin/elections.ml:869
+#: src/web/clients/admin/elections.ml:882
 msgid "Delete all"
 msgstr "Ta bort alla"
 
@@ -516,33 +512,33 @@ msgstr "Ta bort alla"
 msgid "Delete the election"
 msgstr "Ta bort valet"
 
-#: src/web/clients/admin/elections.ml:692 src/web/clients/admin/elections.ml:675
+#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
 msgid "Description:"
 msgstr "Beskrivning:"
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1456
 msgid "Direction: "
 msgstr "Riktning: "
 
-#: src/web/clients/admin/elections.ml:669
+#: src/web/clients/admin/elections.ml:682
 msgid "Do not allow revoting"
 msgstr "Tillåt inte omröstning igen"
 
-#. src/web/clients/admin/trustees_tab.ml:527
 #: src/web/clients/admin/trustees_tab.ml:624
+#. src/web/clients/admin/trustees_tab.ml:527
 msgid "Done?"
 msgstr "Klart?"
 
-#. src/web/clients/credauth/generate.ml:117
 #: src/web/clients/credauth/generate.ml:125
+#. src/web/clients/credauth/generate.ml:117
 msgid "Download "
 msgstr "Hämta "
 
-#: src/web/clients/admin/elections.ml:1174
+#: src/web/clients/admin/elections.ml:1187
 msgid "Download full lists in JSON format"
 msgstr "Hämta fullständiga listor i JSON-format"
 
-#: src/web/clients/admin/elections.ml:2139
+#: src/web/clients/admin/elections.ml:2152
 msgid "Download sealing log"
 msgstr "Hämta förseglingsloggen"
 
@@ -556,12 +552,12 @@ msgstr ""
 "Hämta din privata nyckel. Se till att du SPARAR DEN ordentligt, annars går "
 "det inte att räkna samman rösterna och valet måste ställas in."
 
-#: src/web/clients/admin/elections.ml:1958
+#: src/web/clients/admin/elections.ml:1971
 msgid "Dummy auth (should not be used in production): "
 msgstr "Testautentisering (ska inte användas i produktionsmiljö): "
 
-#. src/web/server/common/pages_admin.ml:214
 #: src/web/server/common/pages_admin.ml:244
+#. src/web/server/common/pages_admin.ml:214
 msgid "E-mail address:"
 msgstr "E-postadress:"
 
@@ -577,11 +573,11 @@ msgstr "Redigera profil"
 msgid "Election identifier:"
 msgstr "Valets identifierare:"
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Election is currently closed"
 msgstr "Valet är för närvarande stängt"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 msgid "Election is currently open"
 msgstr "Valet är för närvarande öppet"
 
@@ -589,10 +585,10 @@ msgstr "Valet är för närvarande öppet"
 msgid "Election main page"
 msgstr "Valets huvudsida"
 
+#: src/web/server/common/pages_admin.ml:190
 #. src/web/server/common/pages_admin.ml:45
 #. src/web/common/pages_common.ml:143
 #. src/web/common/pages_common.ml:134
-#: src/web/server/common/pages_admin.ml:190
 msgid "Election server"
 msgstr "Valserver"
 
@@ -600,7 +596,7 @@ msgstr "Valserver"
 msgid "Election server:"
 msgstr "Valserver:"
 
-#: src/web/clients/admin/elections.ml:2209
+#: src/web/clients/admin/elections.ml:2222
 msgid "Election status"
 msgstr "Valstatus"
 
@@ -620,13 +616,13 @@ msgstr "Val som konfigureras:"
 msgid "Elections you can administer"
 msgstr "Val du kan administrera"
 
-#: src/web/clients/admin/elections.ml:1236
+#: src/web/clients/admin/elections.ml:1249
 msgid "Erase"
 msgstr "Rensa"
 
+#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 #. src/web/clients/credauth/credauth.ml:36
 #. src/web/server/common/site_admin.ml:166
-#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 msgid "Error"
 msgstr "Fel"
 
@@ -650,7 +646,7 @@ msgstr "Det gick inte att bearbeta den privata nyckeln. Läste du in rätt fil?"
 msgid "Error while retrieving election!"
 msgstr "Det gick inte att hämta valet!"
 
-#: src/web/clients/admin/elections.ml:1896
+#: src/web/clients/admin/elections.ml:1909
 msgid "Error while retrieving server configuration: %s"
 msgstr "Det gick inte att hämta serverkonfigurationen: %s"
 
@@ -666,8 +662,8 @@ msgstr "Beräknar tidsåtgång…"
 msgid "FAIL!"
 msgstr "MISSLYCKADES!"
 
-#. src/web/clients/admin/trustees_tab.ml:519
 #: src/web/clients/admin/trustees_tab.ml:615
+#. src/web/clients/admin/trustees_tab.ml:519
 msgid "Failed to connect; please reload"
 msgstr "Det gick inte att ansluta; läs in sidan igen"
 
@@ -679,7 +675,7 @@ msgstr "Misslyckades med felkod %d!"
 msgid "Failure"
 msgstr "Misslyckades"
 
-#: src/web/clients/admin/elections.ml:921
+#: src/web/clients/admin/elections.ml:934
 msgid "Filter voters by username prefix"
 msgstr "Filtrera väljare efter början av användarnamnet"
 
@@ -703,7 +699,7 @@ msgstr "Generera"
 msgid "Generate a key"
 msgstr "Generera en nyckel"
 
-#: src/web/clients/admin/elections.ml:1581
+#: src/web/clients/admin/elections.ml:1594
 msgid "Generate and send the credentials"
 msgstr "Generera och skicka röstningsuppgifterna"
 
@@ -719,11 +715,11 @@ msgstr "Hämta källkoden"
 msgid "Go back to election"
 msgstr "Tillbaka till valet"
 
-#: src/web/clients/admin/elections.ml:1282
+#: src/web/clients/admin/elections.ml:1295
 msgid "Grace period: "
 msgstr "Väntetid: "
 
-#: src/web/clients/admin/questions.ml:353
+#: src/web/clients/admin/questions.ml:359
 msgid "Grade propositions"
 msgstr "Betygsätt förslag"
 
@@ -747,11 +743,11 @@ msgstr "Om du inte har ett konto kan du "
 msgid "Impersonate a user"
 msgstr "Agera som användare"
 
-#: src/web/clients/admin/elections.ml:1116
+#: src/web/clients/admin/elections.ml:1129
 msgid "Import voters "
 msgstr "Importera väljare "
 
-#: src/web/clients/admin/elections.ml:1254
+#: src/web/clients/admin/elections.ml:1267
 msgid "In %d minutes"
 msgstr "Om %d minuter"
 
@@ -763,25 +759,25 @@ msgstr "Inkonsekvent tillstånd!"
 msgid "Incorrect code"
 msgstr "Felaktig kod"
 
-#: src/web/clients/admin/elections.ml:1717
+#: src/web/clients/admin/elections.ml:1730
 msgid "Initiate protocol"
 msgstr "Initiera protokollet"
 
-#: src/web/clients/admin/questions.ml:806
+#: src/web/clients/admin/questions.ml:812
 msgid "Insert a list"
 msgstr "Infoga en lista"
 
-#: src/web/clients/admin/questions.ml:1036
+#: src/web/clients/admin/questions.ml:1042
 msgid "Insert a question"
 msgstr "Infoga en fråga"
 
-#: src/web/clients/admin/questions.ml:877
+#: src/web/clients/admin/questions.ml:883
 msgid "Insert an answer"
 msgstr "Infoga ett svar"
 
+#: src/web/clients/credauth/generate.ml:112
 #. src/web/clients/trustee/decrypt.ml:126
 #. src/web/clients/trustee/generate.ml:170
-#: src/web/clients/credauth/generate.ml:112
 msgid "Instructions:"
 msgstr "Instruktioner:"
 
@@ -793,7 +789,7 @@ msgstr "Ogiltig identifierare för anslagstavlan!"
 msgid "It is now time to compute your partial decryption factors."
 msgstr "Nu är det dags att beräkna dina partiella dekrypteringsfaktorer."
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Language"
 msgstr "Språk"
 
@@ -801,7 +797,7 @@ msgstr "Språk"
 msgid "Language for administrator interface:"
 msgstr "Språk för administratörsgränssnittet:"
 
-#: src/web/clients/admin/elections.ml:1424
+#: src/web/clients/admin/elections.ml:1437
 msgid "Language of metadata"
 msgstr "Metadata-språk"
 
@@ -809,7 +805,7 @@ msgstr "Metadata-språk"
 msgid "Language:"
 msgstr "Språk:"
 
-#: src/web/clients/admin/elections.ml:1438
+#: src/web/clients/admin/elections.ml:1451
 msgid "Language: "
 msgstr "Språk: "
 
@@ -817,20 +813,20 @@ msgstr "Språk: "
 msgid "Languages"
 msgstr "Språk"
 
-#: src/web/clients/admin/elections.ml:1447
+#: src/web/clients/admin/elections.ml:1460
 msgid "Languages of spontaneous e-mails"
 msgstr "Språk för automatiska e-postmeddelanden"
 
-#: src/web/clients/admin/elections.ml:1423
+#: src/web/clients/admin/elections.ml:1436
 msgid "Languages:"
 msgstr "Språk:"
 
-#: src/web/clients/admin/elections.ml:1389
+#: src/web/clients/admin/elections.ml:1402
 msgid "Left to right"
 msgstr "Vänster till höger"
 
-#. src/web/clients/admin/trustees_tab.ml:417
 #: src/web/clients/admin/trustees_tab.ml:526
+#. src/web/clients/admin/trustees_tab.ml:417
 msgid "Link to send"
 msgstr "Länk att skicka"
 
@@ -838,15 +834,15 @@ msgstr "Länk att skicka"
 msgid "Link to trustee interface"
 msgstr "Länk till valförvaltargränssnittet"
 
-#: src/web/clients/admin/questions.ml:702
+#: src/web/clients/admin/questions.ml:708
 msgid "List name:"
 msgstr "Listnamn:"
 
-#: src/web/clients/admin/elections.ml:1463
+#: src/web/clients/admin/elections.ml:1476
 msgid "List of available languages, with their code:"
 msgstr "Lista över tillgängliga språk med språkkod:"
 
-#: src/web/clients/admin/questions.ml:354
+#: src/web/clients/admin/questions.ml:360
 msgid "Lists"
 msgstr "Listor"
 
@@ -862,16 +858,16 @@ msgstr "Logga in med"
 msgid "Log in:"
 msgstr "Logga in:"
 
-#. src/web/server/common/pages_admin.ml:110
 #: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
+#. src/web/server/common/pages_admin.ml:110
 msgid "Log out"
 msgstr "Logga ut"
 
-#: src/web/clients/admin/elections.ml:798
+#: src/web/clients/admin/elections.ml:811
 msgid "Login"
 msgstr "Inloggning"
 
-#: src/web/clients/admin/elections.ml:677
+#: src/web/clients/admin/elections.ml:690
 msgid "Logo:"
 msgstr "Logotyp:"
 
@@ -883,19 +879,19 @@ msgstr "Valets huvudsida öppnas i en ny flik."
 msgid "Management"
 msgstr "Hantering"
 
-#: src/web/clients/admin/elections.ml:1878
+#: src/web/clients/admin/elections.ml:1891
 msgid "Management of credentials:"
 msgstr "Hantering av röstningsuppgifter:"
 
-#: src/web/clients/admin/questions.ml:410
+#: src/web/clients/admin/questions.ml:416
 msgid "Maximal number of choices to select"
 msgstr "Maximalt antal svarsalternativ att välja"
 
-#: src/web/clients/admin/questions.ml:403
+#: src/web/clients/admin/questions.ml:409
 msgid "Minimal number of choices to select"
 msgstr "Minimalt antal svarsalternativ att välja"
 
-#: src/web/clients/admin/elections.ml:679
+#: src/web/clients/admin/elections.ml:692
 msgid "Miscellaneous:"
 msgstr "Övrigt:"
 
@@ -921,7 +917,7 @@ msgstr "Mina utkast till val"
 msgid "My running elections"
 msgstr "Mina pågående val"
 
-#: src/web/clients/admin/elections.ml:1772
+#: src/web/clients/admin/elections.ml:1785
 msgid "Name of the credential authority"
 msgstr "Utfärdarens namn för röstningsuppgifter"
 
@@ -933,20 +929,20 @@ msgstr "Namn: "
 msgid "Navigator's default"
 msgstr "Webbläsarens standardinställning"
 
-#: src/web/clients/admin/questions.ml:861 src/web/clients/admin/questions.ml:850
+#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
 msgid "New answer"
 msgstr "Nytt svar"
 
-#. src/web/clients/admin/questions.ml:688
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:764
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
+#. src/web/clients/admin/questions.ml:694
 msgid "New candidate"
 msgstr "Ny kandidat"
 
-#: src/web/clients/admin/questions.ml:578 src/web/clients/admin/questions.ml:561
+#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
 msgid "New grade"
 msgstr "Nytt betyg"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
 msgid "New list"
 msgstr "Ny lista"
 
@@ -960,7 +956,7 @@ msgstr ""
 "Inga externa valförvaltare har angetts. Bekräftar du att du litar på servern "
 "när det gäller valhemligheten?"
 
-#: src/web/clients/admin/elections.ml:620
+#: src/web/clients/admin/elections.ml:626
 msgid "No logo set."
 msgstr "Ingen logotyp har angetts."
 
@@ -968,15 +964,15 @@ msgstr "Ingen logotyp har angetts."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "Inget att visa här. Gå till fliken Status."
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1864
 msgid "Number of credentials left: %d."
 msgstr "Antal återstående röstningsuppgifter: %d."
 
-#: src/web/clients/admin/questions.ml:447
+#: src/web/clients/admin/questions.ml:453
 msgid "Number of seats:"
 msgstr "Antal mandat:"
 
-#: src/web/clients/admin/elections.ml:972
+#: src/web/clients/admin/elections.ml:985
 msgid "Number of voters:"
 msgstr "Antal väljare:"
 
@@ -1008,7 +1004,7 @@ msgstr ""
 "När valet har öppnat måste du kontrollera att de stämmer överens med det som "
 "servern har publicerat."
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Open"
 msgstr "Öppna"
 
@@ -1020,7 +1016,7 @@ msgstr "Öppna/stäng"
 msgid "Open the link and follow the instructions."
 msgstr "Öppna länken och följ instruktionerna."
 
-#: src/web/clients/admin/elections.ml:1289
+#: src/web/clients/admin/elections.ml:1302
 msgid "Open: "
 msgstr "Öppnar: "
 
@@ -1028,7 +1024,7 @@ msgstr "Öppnar: "
 msgid "Operator interface:"
 msgstr "Operatörsgränssnitt:"
 
-#: src/web/clients/admin/elections.ml:2005
+#: src/web/clients/admin/elections.ml:2018
 msgid "Other authentication modes:"
 msgstr "Andra autentiseringsmetoder:"
 
@@ -1040,7 +1036,7 @@ msgstr "Partiell dekryptering"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "Det gick oväntat inte att skicka in den partiella dekrypteringen!"
 
-#: src/web/clients/admin/elections.ml:1973
+#: src/web/clients/admin/elections.ml:1986
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "Lösenord skickas med e-post vid röstning (ett kort lösenord som byts ut för "
@@ -1058,12 +1054,12 @@ msgstr "Välj ett lösenord: "
 msgid "Please choose a username: "
 msgstr "Välj ett användarnamn: "
 
-#: src/web/clients/admin/elections.ml:1826
+#: src/web/clients/admin/elections.ml:1839
 msgid "Please download "
 msgstr "Hämta "
 
-#. src/web/server/common/pages_admin.ml:222
 #: src/web/server/common/pages_admin.ml:255
+#. src/web/server/common/pages_admin.ml:222
 msgid "Please enter "
 msgstr "Ange "
 
@@ -1071,7 +1067,7 @@ msgstr "Ange "
 msgid "Please enter the code here:"
 msgstr "Ange koden här:"
 
-#: src/web/clients/admin/elections.ml:1082
+#: src/web/clients/admin/elections.ml:1095
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "Ange identiteterna för väljarna som ska läggas till, en per rad (högst %s)."
@@ -1080,7 +1076,7 @@ msgstr ""
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Ange verifieringskoden du fick via e-post:"
 
-#: src/web/clients/admin/elections.ml:1889
+#: src/web/clients/admin/elections.ml:1902
 msgid "Please fill-in the voter list first."
 msgstr "Fyll i väljarlistan först."
 
@@ -1112,7 +1108,7 @@ msgstr "Drivs av "
 msgid "Preview"
 msgstr "Förhandsgranska"
 
-#: src/web/clients/admin/questions.ml:1029
+#: src/web/clients/admin/questions.ml:1035
 msgid "Preview voter's interface"
 msgstr "Förhandsgranska väljargränssnittet"
 
@@ -1124,10 +1120,10 @@ msgstr "Förhandsgranskningen öppnas i en ny flik"
 msgid "Private key is missing!"
 msgstr "Den privata nyckeln saknas!"
 
+#: src/web/server/common/pages_admin.ml:505
 #. src/web/server/common/pages_admin.ml:492
 #. src/web/server/common/pages_admin.ml:466
 #. src/web/server/common/pages_admin.ml:437
-#: src/web/server/common/pages_admin.ml:505
 msgid "Proceed"
 msgstr "Fortsätt"
 
@@ -1139,11 +1135,11 @@ msgstr "Fortsätt till nyckelgenerering"
 msgid "Proceed to next step? This will freeze the list of trustees."
 msgstr "Fortsätta till nästa steg? Då låses listan över valförvaltare."
 
-#: src/web/clients/admin/questions.ml:901
+#: src/web/clients/admin/questions.ml:907
 msgid "Proposed answers:"
 msgstr "Föreslagna svar:"
 
-#: src/web/clients/admin/questions.ml:603
+#: src/web/clients/admin/questions.ml:609
 msgid "Proposed grades:"
 msgstr "Föreslagna betyg:"
 
@@ -1161,23 +1157,23 @@ msgstr ""
 msgid "Public key registration succeeded!"
 msgstr "Den publika nyckeln har registrerats!"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1529
 msgid "Public name of the administrator:"
 msgstr "Valadministratörens offentliga namn:"
 
-#: src/web/clients/admin/elections.ml:1509
+#: src/web/clients/admin/elections.ml:1522
 msgid "Public name of the administrator: "
 msgstr "Valadministratörens offentliga namn: "
 
-#: src/web/clients/admin/elections.ml:1311
+#: src/web/clients/admin/elections.ml:1324
 msgid "Publish: "
 msgstr "Publicera: "
 
-#: src/web/clients/admin/questions.ml:890
+#: src/web/clients/admin/questions.ml:896
 msgid "Question "
 msgstr "Fråga "
 
-#: src/web/clients/admin/questions.ml:276
+#: src/web/clients/admin/questions.ml:277
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "Fråga nr %d har för många svarsalternativ. Det går inte att rösta!"
 
@@ -1185,22 +1181,22 @@ msgstr "Fråga nr %d har för många svarsalternativ. Det går inte att rösta!"
 msgid "Questions"
 msgstr "Frågor"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1048
 msgid "Questions:"
 msgstr "Frågor:"
 
-#: src/web/clients/admin/questions.ml:1063
+#: src/web/clients/admin/questions.ml:1069
 msgid "Questions (non editable):"
 msgstr "Frågor (kan inte redigeras):"
 
-#: src/web/clients/admin/elections.ml:2070
+#: src/web/clients/admin/elections.ml:2083
 msgid "Ready to create:"
 msgstr "Klar att skapa:"
 
+#: src/web/clients/trustee/trustee.ml:197
 #. src/web/clients/admin/trustees_tab.ml:702
 #. src/web/clients/admin/trustees_tab.ml:547
 #. src/web/clients/admin/trustees_tab.ml:441
-#: src/web/clients/trustee/trustee.ml:197
 msgid "Refresh status"
 msgstr "Uppdatera status"
 
@@ -1235,11 +1231,11 @@ msgstr "Återställ och börja om från början"
 msgid "Restricted mode"
 msgstr "Begränsat läge"
 
-#: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
 msgid "Results page"
 msgstr "Resultatsida"
 
-#: src/web/clients/admin/elections.ml:1390
+#: src/web/clients/admin/elections.ml:1403
 msgid "Right to left"
 msgstr "Höger till vänster"
 
@@ -1247,7 +1243,7 @@ msgstr "Höger till vänster"
 msgid "Running or finished elections:"
 msgstr "Pågående eller avslutade val:"
 
-#: src/web/clients/admin/questions.ml:513
+#: src/web/clients/admin/questions.ml:519
 msgid "STV method"
 msgstr "STV-metoden"
 
@@ -1266,21 +1262,21 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "Spara de två fingeravtrycken ovan."
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "Seal"
 msgstr "Försegla"
 
-#: src/web/clients/admin/elections.ml:2149
+#: src/web/clients/admin/elections.ml:2162
 msgid "Sealing"
 msgstr "Försegling"
 
-#: src/web/clients/admin/elections.ml:2155
+#: src/web/clients/admin/elections.ml:2168
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "Försegling låser vissa inställningar för valet, till exempel automatiska "
 "datum."
 
-#: src/web/clients/admin/elections.ml:2160
+#: src/web/clients/admin/elections.ml:2173
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "Försegling och öppning loggas. Loggens fingeravtryck publiceras på valets "
@@ -1294,7 +1290,7 @@ msgstr "Hemlig nyckel:"
 msgid "Security"
 msgstr "Säkerhet"
 
-#: src/web/clients/admin/questions.ml:351
+#: src/web/clients/admin/questions.ml:357
 msgid "Select propositions"
 msgstr "Välj förslag"
 
@@ -1306,7 +1302,7 @@ msgstr "Välj den här valförvaltaren"
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr "Om du väljer CAS-autentisering måste du ange en giltig CAS-server"
 
-#: src/web/clients/admin/elections.ml:1664
+#: src/web/clients/admin/elections.ml:1677
 msgid "Send an e-mail to the credential authority"
 msgstr "Skicka ett e-postmeddelande till utfärdaren av röstningsuppgifter"
 
@@ -1314,11 +1310,11 @@ msgstr "Skicka ett e-postmeddelande till utfärdaren av röstningsuppgifter"
 msgid "Send link"
 msgstr "Skicka länken"
 
-#: src/web/clients/admin/elections.ml:621
+#: src/web/clients/admin/elections.ml:631
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "Ange en logotyp (.png, högst %d kB): "
 
-#: src/web/clients/admin/elections.ml:1708
+#: src/web/clients/admin/elections.ml:1721
 msgid "Set credential authority info"
 msgstr "Ange uppgifter om utfärdaren av röstningsuppgifter"
 
@@ -1330,7 +1326,7 @@ msgstr "Det gick inte att konfigurera anslagstavlan (felkod %d)!"
 msgid "Setup: "
 msgstr "Konfiguration: "
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1164
 msgid "Show only missing voters"
 msgstr "Visa bara saknade väljare"
 
@@ -1350,7 +1346,7 @@ msgstr "Hoppa över"
 msgid "Skip all remaining trustees"
 msgstr "Hoppa över alla återstående valförvaltare"
 
-#: src/web/clients/admin/elections.ml:1364
+#: src/web/clients/admin/elections.ml:1377
 msgid "Some language in the list is not available"
 msgstr "Ett av språken i listan är inte tillgängligt"
 
@@ -1363,13 +1359,13 @@ msgid "Someone is trying to associate your e-mail address to an account on our B
 msgstr ""
 "Någon försöker koppla din e-postadress till ett konto på vår Belenios-server."
 
-#: src/web/clients/admin/elections.ml:2060
+#: src/web/clients/admin/elections.ml:2073
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 "Konfigurationen för väljarautentisering är felaktig! Kanske har en ogiltig "
 "CAS-server angetts?"
 
-#: src/web/clients/admin/questions.ml:352
+#: src/web/clients/admin/questions.ml:358
 msgid "Sort propositions"
 msgstr "Sortera förslag"
 
@@ -1377,8 +1373,8 @@ msgstr "Sortera förslag"
 msgid "Specification"
 msgstr "Specifikation"
 
-#. src/web/clients/admin/elections.ml:403
 #: src/web/clients/admin/trustees_tab.ml:418
+#. src/web/clients/admin/elections.ml:403
 msgid "Status"
 msgstr "Status"
 
@@ -1386,12 +1382,12 @@ msgstr "Status"
 msgid "Step %d/7"
 msgstr "Steg %d/7"
 
+#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 #. src/web/server/common/pages_admin.ml:404
 #. src/web/server/common/pages_admin.ml:348
 #. src/web/server/common/pages_admin.ml:292
 #. src/web/server/common/pages_admin.ml:260
 #. src/web/server/common/pages_admin.ml:227
-#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 msgid "Submit"
 msgstr "Skicka in"
 
@@ -1455,7 +1451,7 @@ msgstr "Kontoskapandet "
 msgid "The account has been created."
 msgstr "Kontot har skapats."
 
-#: src/web/clients/admin/elections.ml:2244
+#: src/web/clients/admin/elections.ml:2257
 msgid "The archive can be downloaded at: "
 msgstr "Arkivet kan hämtas här: "
 
@@ -1475,7 +1471,7 @@ msgstr "Ändringen "
 msgid "The election administrator"
 msgstr "Valadministratören"
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "The election is not sealed."
 msgstr "Valet är inte förseglat."
 
@@ -1483,7 +1479,7 @@ msgstr "Valet är inte förseglat."
 msgid "The election result is already published!"
 msgstr "Valresultatet har redan publicerats!"
 
-#: src/web/clients/admin/elections.ml:608
+#: src/web/clients/admin/elections.ml:613
 msgid "The file is too large! It must be < %d KB."
 msgstr "Filen är för stor! Den får vara högst %d kB."
 
@@ -1499,7 +1495,7 @@ msgstr "Fingeravtrycket för din blandning är:"
 msgid "The link to the election will be:"
 msgstr "Valets länk är:"
 
-#: src/web/clients/admin/questions.ml:267
+#: src/web/clients/admin/questions.ml:268
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "Det minsta antalet svarsalternativ för fråga nr %d är större än det högsta. "
@@ -1527,8 +1523,8 @@ msgstr "Koden är felaktig. Gå tillbaka och försök igen."
 msgid "The secret key is not valid!"
 msgstr "Den hemliga nyckeln är ogiltig!"
 
-#. src/web/clients/admin/trustees_tab.ml:83
 #: src/web/clients/admin/trustees_tab.ml:337
+#. src/web/clients/admin/trustees_tab.ml:83
 msgid "The server is always one of the trustees"
 msgstr "Servern är alltid en av valförvaltarna"
 
@@ -1536,11 +1532,11 @@ msgstr "Servern är alltid en av valförvaltarna"
 msgid "The shuffle has been successfully applied!"
 msgstr "Röstsedlarna har blandats!"
 
-#: src/web/clients/admin/elections.ml:2218
+#: src/web/clients/admin/elections.ml:2231
 msgid "The tally for this election has started."
 msgstr "Rösträkningen för det här valet har startat."
 
-#: src/web/clients/admin/elections.ml:1591
+#: src/web/clients/admin/elections.ml:1604
 msgid "The voter list is empty!"
 msgstr "Väljarlistan är tom!"
 
@@ -1550,11 +1546,11 @@ msgstr ""
 "Någon har begärt att lösenordet för ditt konto på vår Belenios-server ska "
 "ändras."
 
-#: src/web/clients/admin/elections.ml:770 src/web/clients/admin/elections.ml:740
+#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
 msgid "There is an error in the voter list! (%s)"
 msgstr "Det finns ett fel i väljarlistan! (%s)"
 
-#: src/web/clients/admin/elections.ml:745
+#: src/web/clients/admin/elections.ml:758
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "Det finns ett oväntat syntaxfel i väljarlistan!"
 
@@ -1570,7 +1566,7 @@ msgstr "Det finns ingen anslagstavla för valet just nu."
 msgid "This account does not exist"
 msgstr "Det här kontot finns inte"
 
-#: src/web/clients/admin/elections.ml:1506
+#: src/web/clients/admin/elections.ml:1519
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr "Den här kontaktuppgiften läggs till i e-postmeddelanden till väljarna."
 
@@ -1578,45 +1574,45 @@ msgstr "Den här kontaktuppgiften läggs till i e-postmeddelanden till väljarna
 msgid "This e-mail address is invalid!"
 msgstr "Den här e-postadressen är ogiltig!"
 
-#: src/web/clients/admin/elections.ml:2226
+#: src/web/clients/admin/elections.ml:2239
 msgid "This election has been tallied"
 msgstr "Rösterna i det här valet har räknats"
 
-#: src/web/clients/admin/elections.ml:2212
+#: src/web/clients/admin/elections.ml:2225
 msgid "This election is a draft."
 msgstr "Det här valet är ett utkast."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is archived"
 msgstr "Det här valet är arkiverat"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "This election is in shuffling phase."
 msgstr "Röstsedlarna i det här valet blandas."
 
-#: src/web/clients/admin/elections.ml:2214
+#: src/web/clients/admin/elections.ml:2227
 msgid "This election is running."
 msgstr "Det här valet pågår."
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "This election is sealed."
 msgstr "Det här valet är förseglat."
 
-#: src/web/clients/admin/elections.ml:2186
+#: src/web/clients/admin/elections.ml:2199
 msgid "This election will be automatically archived after %s."
 msgstr "Det här valet arkiveras automatiskt efter %s."
 
-#: src/web/clients/admin/elections.ml:2200
+#: src/web/clients/admin/elections.ml:2213
 msgid "This election will be automatically deleted after %s."
 msgstr "Det här valet tas bort automatiskt efter %s."
 
-#: src/web/clients/admin/elections.ml:1454
+#: src/web/clients/admin/elections.ml:1467
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "Det här är en blankstegsseparerad lista med språkkoder som används i e-"
 "postmeddelanden från servern."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1443
 msgid "This is the language of election title, description and questions."
 msgstr "Det här är språket för valets rubrik, beskrivning och frågor."
 
@@ -1624,7 +1620,7 @@ msgstr "Det här är språket för valets rubrik, beskrivning och frågor."
 msgid "This list must be the one approved by the election commission."
 msgstr "Listan måste vara den som valnämnden har godkänt."
 
-#: src/web/clients/admin/elections.ml:1511
+#: src/web/clients/admin/elections.ml:1524
 msgid "This name will be published on the election result page."
 msgstr "Namnet publiceras på valresultatsidan."
 
@@ -1640,7 +1636,7 @@ msgstr "Tröskelläge"
 msgid "Title"
 msgstr "Rubrik"
 
-#: src/web/clients/admin/elections.ml:690 src/web/clients/admin/elections.ml:673
+#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
 msgid "Title:"
 msgstr "Rubrik:"
 
@@ -1652,8 +1648,8 @@ msgstr "Du måste logga in för att administrera ett val."
 msgid "To confirm this creation, please use the following code:"
 msgstr "Använd följande kod för att bekräfta skapandet:"
 
-#. src/web/server/common/mails_admin.ml:70
 #: src/web/server/common/mails_admin.ml:104
+#. src/web/server/common/mails_admin.ml:70
 msgid "To confirm this, please use the following code:"
 msgstr "Använd följande kod för att bekräfta detta:"
 
@@ -1661,17 +1657,17 @@ msgstr "Använd följande kod för att bekräfta detta:"
 msgid "To use this site, you must accept our "
 msgstr "För att använda webbplatsen måste du godkänna våra "
 
-#: src/web/clients/admin/cache.ml:285
+#: src/web/clients/admin/cache.ml:298
 msgid "Too many errors while synchronizing with the server! State is probably inconsistent. You should reload the page now."
 msgstr ""
 "För många fel uppstod vid synkroniseringen med servern! Tillståndet är "
 "förmodligen inkonsekvent. Läs in sidan igen."
 
-#: src/web/clients/admin/questions.ml:1001
+#: src/web/clients/admin/questions.ml:1007
 msgid "Total complexity:"
 msgstr "Total komplexitet:"
 
-#: src/web/clients/admin/elections.ml:984
+#: src/web/clients/admin/elections.ml:997
 msgid "Total weight:"
 msgstr "Sammanlagd röstvikt:"
 
@@ -1695,10 +1691,10 @@ msgstr "Konfiguration av valförvaltare – steg 1: välj valförvaltare"
 msgid "Trustee setup - Step 2: key generation"
 msgstr "Konfiguration av valförvaltare – steg 2: generera nycklar"
 
+#: src/web/clients/admin/trustees_tab.ml:525
 #. src/web/clients/admin/trustees_tab.ml:415
 #. src/web/clients/admin/trustees_tab.ml:327
 #. src/web/clients/admin/trustees_tab.ml:73
-#: src/web/clients/admin/trustees_tab.ml:525
 msgid "Trustee's e-mail"
 msgstr "Valförvaltarens e-postadress"
 
@@ -1710,8 +1706,8 @@ msgstr "Valförvaltarens e-postadress "
 msgid "Trustee's name"
 msgstr "Valförvaltarens namn"
 
-#. src/web/clients/admin/trustees_tab.ml:74
 #: src/web/clients/admin/trustees_tab.ml:328
+#. src/web/clients/admin/trustees_tab.ml:74
 msgid "Trustee's public name"
 msgstr "Valförvaltarens offentliga namn"
 
@@ -1719,12 +1715,12 @@ msgstr "Valförvaltarens offentliga namn"
 msgid "Trustee's public name "
 msgstr "Valförvaltarens offentliga namn "
 
-#: src/web/clients/admin/questions.ml:894
+#: src/web/clients/admin/questions.ml:900
 msgid "Type of answer:"
 msgstr "Typ av svar:"
 
-#. src/web/server/common/pages_admin.ml:344
 #: src/web/server/common/pages_admin.ml:400
+#. src/web/server/common/pages_admin.ml:344
 msgid "Type the password again: "
 msgstr "Skriv lösenordet igen: "
 
@@ -1736,15 +1732,15 @@ msgstr "Okänt tillstånd!"
 msgid "Unknown uuid"
 msgstr "Okänt UUID"
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "Unseal"
 msgstr "Öppna förseglingen"
 
-#: src/web/clients/admin/elections.ml:907
+#: src/web/clients/admin/elections.ml:920
 msgid "Upload voter file"
 msgstr "Ladda upp väljarfil"
 
-#: src/web/clients/admin/elections.ml:1685
+#: src/web/clients/admin/elections.ml:1698
 msgid "Use an external server"
 msgstr "Använd en extern server"
 
@@ -1760,24 +1756,24 @@ msgstr "Verifiera anslagstavlan"
 msgid "Variation kind"
 msgstr "Typ av förändring"
 
-#: src/web/clients/admin/elections.ml:1180
+#: src/web/clients/admin/elections.ml:1193
 msgid "View voter list"
 msgstr "Visa väljarlistan"
 
-#: src/web/clients/admin/elections.ml:1143 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
 msgid "Voter list"
 msgstr "Väljarlista"
 
-#: src/web/clients/admin/elections.ml:1049
+#: src/web/clients/admin/elections.ml:1062
 msgid "Voter list (not editable):"
 msgstr "Väljarlista (kan inte redigeras):"
 
-#. src/web/clients/admin/elections.ml:1050
 #: src/web/clients/credauth/generate.ml:197
+#. src/web/clients/admin/elections.ml:1063
 msgid "Voter list:"
 msgstr "Väljarlista:"
 
-#: src/web/clients/admin/elections.ml:1173
+#: src/web/clients/admin/elections.ml:1186
 msgid "Voter list (not editable):"
 msgstr "Väljarlista (kan inte redigeras):"
 
@@ -1785,12 +1781,12 @@ msgstr "Väljarlista (kan inte redigeras):"
 msgid "Voter's authentication"
 msgstr "Väljarautentisering"
 
-#. src/web/clients/admin/elections.ml:1901
-#: src/web/clients/admin/elections.ml:2009
+#: src/web/clients/admin/elections.ml:2022
+#. src/web/clients/admin/elections.ml:1914
 msgid "Voter's authentication:"
 msgstr "Väljarautentisering:"
 
-#: src/web/clients/admin/elections.ml:1138
+#: src/web/clients/admin/elections.ml:1151
 msgid "Voting records"
 msgstr "Röstningsposter"
 
@@ -1798,13 +1794,13 @@ msgstr "Röstningsposter"
 msgid "Waiting for the election administrator to set the threshold..."
 msgstr "Väntar på att valadministratören ska ange tröskelvärdet …"
 
+#: src/web/clients/trustee/generate.ml:293
 #. src/web/clients/trustee/generate.ml:229
 #. src/web/clients/trustee/generate.ml:211
-#: src/web/clients/trustee/generate.ml:293
 msgid "Waiting for the other trustees..."
 msgstr "Väntar på de andra valförvaltarna …"
 
-#: src/web/clients/admin/elections.ml:870
+#: src/web/clients/admin/elections.ml:883
 msgid "Warning, this action is irreversible"
 msgstr "Varning! Åtgärden går inte att ångra"
 
@@ -1812,29 +1808,29 @@ msgstr "Varning! Åtgärden går inte att ångra"
 msgid "Warning, this will delete the current list of trustees"
 msgstr "Varning! Det här tar bort den aktuella listan över valförvaltare"
 
-#: src/web/clients/admin/elections.ml:1055
+#: src/web/clients/admin/elections.ml:1068
 msgid "Warning:"
 msgstr "Varning:"
 
+#: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
 #. src/web/server/common/mails_admin.ml:44
-#: src/web/server/common/mails_admin.ml:112
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
 "Varning: Koden gäller i 15 minuter. Tidigare koder som skickats till den här "
 "adressen är inte längre giltiga."
 
-#: src/web/clients/admin/elections.ml:2071
+#: src/web/clients/admin/elections.ml:2084
 msgid "Warning: this is irreversible!"
 msgstr "Varning: det här går inte att ångra!"
 
-#. src/web/clients/admin/elections.ml:1668
-#. src/web/clients/admin/elections.ml:1602
-#: src/web/clients/admin/elections.ml:1733
+#: src/web/clients/admin/elections.ml:1746
+#. src/web/clients/admin/elections.ml:1681
+#. src/web/clients/admin/elections.ml:1615
 msgid "Warning: this will freeze the voter list!"
 msgstr "Varning: det här låser väljarlistan!"
 
-#: src/web/clients/admin/elections.ml:800
+#: src/web/clients/admin/elections.ml:813
 msgid "Weight"
 msgstr "Vikt"
 
@@ -1935,7 +1931,7 @@ msgstr "Du använder den för att dekryptera slutresultatet."
 msgid "You will use it to send credentials to voters."
 msgstr "Du använder den för att skicka röstningsuppgifter till väljarna."
 
-#: src/web/clients/admin/elections.ml:1064
+#: src/web/clients/admin/elections.ml:1077
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "Du kan inte ändra e-postadresserna när röstningsuppgifterna har skapats. "
@@ -1945,8 +1941,8 @@ msgstr ""
 msgid "Your ballot for "
 msgstr "Din röst i "
 
-#. src/web/server/common/pages_admin.ml:442
 #: src/web/server/common/pages_admin.ml:475
+#. src/web/server/common/pages_admin.ml:442
 msgid "Your e-mail address"
 msgstr "Din e-postadress"
 
@@ -1969,15 +1965,15 @@ msgstr ""
 msgid "Your partial decryption has been received and checked!"
 msgstr "Din partiella dekryptering har tagits emot och kontrollerats!"
 
+#: src/web/clients/trustee/generate.ml:304
 #. src/web/clients/trustee/generate.ml:292
 #. src/web/clients/trustee/generate.ml:259
-#: src/web/clients/trustee/generate.ml:304
 msgid "Your private key is valid!"
 msgstr "Din privata nyckel är giltig!"
 
+#: src/web/clients/trustee/generate.ml:301
 #. src/web/clients/trustee/generate.ml:288
 #. src/web/clients/trustee/generate.ml:256
-#: src/web/clients/trustee/generate.ml:301
 msgid "Your public key has already been registered!"
 msgstr "Din publika nyckel har redan registrerats!"
 
@@ -2005,7 +2001,7 @@ msgstr "som väljare i valet %s."
 msgid "as an administrator."
 msgstr "som administratör."
 
-#: src/web/clients/admin/elections.ml:762
+#: src/web/clients/admin/elections.ml:775
 msgid "bad voter: %s"
 msgstr "felaktig väljare: %s"
 
@@ -2021,28 +2017,28 @@ msgstr "kontakta oss"
 msgid "done"
 msgstr "klar"
 
-#: src/web/clients/admin/elections.ml:760
+#: src/web/clients/admin/elections.ml:773
 msgid "duplicate voter: %s"
 msgstr "dubblett av väljare: %s"
 
-#: src/web/clients/admin/elections.ml:844
+#: src/web/clients/admin/elections.ml:857
 msgid "empty list"
 msgstr "tom lista"
 
-#. src/web/server/common/pages_admin.ml:323
 #: src/web/server/common/pages_admin.ml:374
+#. src/web/server/common/pages_admin.ml:323
 msgid "failed"
 msgstr "misslyckades"
 
-#: src/web/clients/admin/elections.ml:1122
+#: src/web/clients/admin/elections.ml:1135
 msgid "from a file: "
 msgstr "från en fil: "
 
-#: src/web/clients/admin/elections.ml:885
+#: src/web/clients/admin/elections.ml:898
 msgid "from another election"
 msgstr "från ett annat val"
 
-#: src/web/clients/admin/elections.ml:738
+#: src/web/clients/admin/elections.ml:751
 msgid "invalid identity: %s"
 msgstr "ogiltig identitet: %s"
 
@@ -2078,8 +2074,8 @@ msgstr "steg %d/7"
 msgid "step 0?"
 msgstr "steg 0?"
 
-#. src/web/server/common/pages_admin.ml:51
 #: src/web/clients/common/secondary_ui.ml:74
+#. src/web/server/common/pages_admin.ml:51
 msgid "terms of service"
 msgstr "användarvillkor"
 
@@ -2099,12 +2095,12 @@ msgstr "lösenordet är för svagt (%s)"
 msgid "the password starts or ends with a space"
 msgstr "lösenordet börjar eller slutar med ett blanksteg"
 
-#: src/web/clients/admin/elections.ml:1821
+#: src/web/clients/admin/elections.ml:1834
 msgid "the private parts of the credentials"
 msgstr "röstningsuppgifternas privata delar"
 
-#. src/web/server/common/pages_admin.ml:315
 #: src/web/server/common/pages_admin.ml:364
+#. src/web/server/common/pages_admin.ml:315
 msgid "the two passwords are not the same"
 msgstr "lösenorden är inte likadana"
 
@@ -2128,15 +2124,15 @@ msgstr "det har uppstått ett fel i databasen"
 msgid "to access:"
 msgstr "för att komma åt:"
 
-#: src/web/clients/admin/elections.ml:765
+#: src/web/clients/admin/elections.ml:778
 msgid "total weight too big: %s/%s"
 msgstr "den sammanlagda vikten är för stor: %s/%s"
 
-#: src/web/clients/admin/elections.ml:861
+#: src/web/clients/admin/elections.ml:874
 msgid "typical use"
 msgstr "typisk användning"
 
-#: src/web/clients/admin/elections.ml:801
+#: src/web/clients/admin/elections.ml:814
 msgid "voted?"
 msgstr "röstat?"
 
@@ -2144,11 +2140,11 @@ msgstr "röstat?"
 msgid "voter list"
 msgstr "väljarlista"
 
-#: src/web/clients/admin/elections.ml:863
+#: src/web/clients/admin/elections.ml:876
 msgid "when a login is needed, e.g. CAS"
 msgstr "när inloggning krävs, t.ex. CAS"
 
-#: src/web/clients/admin/elections.ml:865
+#: src/web/clients/admin/elections.ml:878
 msgid "when some voters have several votes"
 msgstr "när vissa väljare har flera röster"
 
@@ -2156,7 +2152,7 @@ msgstr "när vissa väljare har flera röster"
 msgid "yes"
 msgstr "ja"
 
-#: src/web/clients/admin/elections.ml:1058
+#: src/web/clients/admin/elections.ml:1071
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr "du måste kontrollera att e-postadresserna är giltiga."
 
@@ -2171,3 +2167,4 @@ msgstr "din e-postadress:"
 #: src/web/server/common/pages_admin.ml:530
 msgid "your name:"
 msgstr "ditt namn:"
+

@@ -256,7 +256,7 @@ msgstr "Arvutatud sõrmejälg:"
 msgid "Confirm"
 msgstr "Kinnita"
 
-#: src/web/clients/jslib/belenios_jslib.ml:143
+#: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
 msgstr "Serveri konfiguratsiooni ei õnnestunud hankida!"
 
@@ -291,7 +291,7 @@ msgstr "Valimiste leht"
 msgid "Election identifier"
 msgstr "Valimiste tunnus"
 
-#: src/web/clients/jslib/belenios_jslib.ml:270
+#: src/web/clients/common/voting.ml:89
 msgid "Election public URL"
 msgstr "Valimiste avalik veebilink"
 
@@ -512,7 +512,7 @@ msgstr "Pitserilogi sõrmejälg"
 msgid "See accepted ballots"
 msgstr "Vaata heakskiidetud hääletussedelid"
 
-#: src/web/clients/jslib/belenios_jslib.ml:336
+#: src/web/clients/common/cast.ml:79
 msgid "Session expired"
 msgstr "Seanss on aegunud"
 
@@ -526,8 +526,7 @@ msgstr ""
 "Kui Condorceti võitjat ei ole, on olemas mitu meetodit, mille abil "
 "otsustada, keda valida."
 
-#: src/web/clients/jslib/belenios_jslib.ml:275
-#. src/web/clients/jslib/belenios_jslib.ml:261
+#: src/web/clients/common/voting.ml:94 src/web/clients/common/voting.ml:80
 msgid "Smart ballot tracker"
 msgstr "Nutikas hääletustulemuste jälgija"
 

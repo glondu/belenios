@@ -36,7 +36,7 @@ msgstr " і збережіть його в безпечному місці."
 msgid " and save the file to a secure location."
 msgstr " і збережіть файл у безпечному місці."
 
-#: src/web/clients/admin/elections.ml:1828
+#: src/web/clients/admin/elections.ml:1841
 msgid " and save them in a secure location."
 msgstr " і збережіть їх у безпечному місці."
 
@@ -70,7 +70,7 @@ msgstr " у наступному полі: "
 msgid " is rejected, because "
 msgstr " відхиляється, оскільки "
 
-#: src/web/clients/admin/elections.ml:1665
+#: src/web/clients/admin/elections.ml:1678
 msgid " or send them manually this link:"
 msgstr " або надішліть їх вручну за цим посиланням:"
 
@@ -109,7 +109,7 @@ msgstr ""
 "3. Завантажте приватні облікові дані (creds.txt) і збережіть файл у "
 "безпечному місці."
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1280
 msgid "30 minutes"
 msgstr "30 хвилин"
 
@@ -143,11 +143,11 @@ msgstr "Управління обліковим записом"
 msgid "Account not found"
 msgstr "Обліковий запис не знайдено"
 
-#: src/web/clients/admin/elections.ml:881
+#: src/web/clients/admin/elections.ml:894
 msgid "Add"
 msgstr "додати"
 
-#: src/web/clients/admin/questions.ml:595
+#: src/web/clients/admin/questions.ml:601
 msgid "Add a grade"
 msgstr "Додайте оцінку"
 
@@ -156,7 +156,7 @@ msgstr "Додайте оцінку"
 msgid "Add a trustee"
 msgstr "Додайте довірену особу"
 
-#: src/web/clients/admin/elections.ml:799
+#: src/web/clients/admin/elections.ml:812
 msgid "Address"
 msgstr ""
 
@@ -173,7 +173,7 @@ msgstr "Профіль адміністратора: "
 msgid "All voters"
 msgstr "Усі виборці"
 
-#: src/web/clients/admin/questions.ml:629
+#: src/web/clients/admin/questions.ml:635
 msgid "Allow blank vote"
 msgstr "Дозволити порожнє голосування"
 
@@ -193,7 +193,7 @@ msgstr "Під час застосування перемішування ста
 msgid "An error occurred while submitting credentials!"
 msgstr "Під час подання облікових даних сталася помилка!"
 
-#: src/web/clients/admin/elections.ml:1099
+#: src/web/clients/admin/elections.ml:1112
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "Ідентичність – це або «адреса», або «адреса, ім’я користувача», або «адреса, "
@@ -214,7 +214,7 @@ msgstr "Вибори в архіві:"
 msgid "Are you sure you want to delete this election?"
 msgstr "Ви впевнені, що хочете видалити ці вибори??"
 
-#: src/web/clients/admin/questions.ml:923
+#: src/web/clients/admin/questions.ml:929
 msgid "Are you sure you want to delete this question?"
 msgstr "Ви впевнені, що хочете видалити це запитання?"
 
@@ -238,11 +238,11 @@ msgstr "Як довірена особа, ваша перша роль — пе�
 msgid "Authentication method: "
 msgstr "Метод автентифікації: "
 
-#: src/web/clients/admin/elections.ml:2193
+#: src/web/clients/admin/elections.ml:2206
 msgid "Automatic cleaning"
 msgstr "Автоматичне очищення"
 
-#: src/web/clients/admin/elections.ml:1204
+#: src/web/clients/admin/elections.ml:1217
 msgid "Automatic dates"
 msgstr "Автоматичні дати"
 
@@ -253,11 +253,11 @@ msgstr "Автоматичні дати"
 msgid "Best regards,"
 msgstr "З повагою,"
 
-#: src/web/clients/admin/elections.ml:1631
+#: src/web/clients/admin/elections.ml:1644
 msgid "By a third-party of your choice"
 msgstr "Третьою стороною на ваш вибір"
 
-#: src/web/clients/admin/elections.ml:1575
+#: src/web/clients/admin/elections.ml:1588
 msgid "By our server (not ideal for decentralized security)"
 msgstr "На нашому сервері (не ідеально підходить для децентралізованої безпеки)"
 
@@ -269,7 +269,7 @@ msgstr "Продовжуючи, ви дозволяєте:"
 msgid "By using this site, you accept our "
 msgstr "Використовуючи цей сайт, ви приймаєте наші "
 
-#: src/web/clients/admin/elections.ml:1934
+#: src/web/clients/admin/elections.ml:1947
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (зовнішній сервер автентифікації, пропонує кращі гарантії безпеки, якщо "
@@ -295,20 +295,20 @@ msgstr "Змінити пароль"
 msgid "Check certificate"
 msgstr "Перевірити сертифікат"
 
-#: src/web/clients/admin/elections.ml:636
+#: src/web/clients/admin/elections.ml:649
 msgid "Clear logo"
 msgstr "Очистити логотип"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "Зачинено"
 
-#: src/web/clients/admin/elections.ml:1292
+#: src/web/clients/admin/elections.ml:1305
 msgid "Close: "
 msgstr "Закрити: "
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Code"
 msgstr "Код"
 
@@ -324,7 +324,7 @@ msgstr "Обчислити відбиток пальця"
 msgid "Compute shuffle"
 msgstr "Перемішування обчислень"
 
-#: src/web/clients/admin/questions.ml:506
+#: src/web/clients/admin/questions.ml:512
 msgid "Condorcet-Schulze method"
 msgstr "Метод Кондорсе-Шульце"
 
@@ -332,7 +332,7 @@ msgstr "Метод Кондорсе-Шульце"
 msgid "Contact"
 msgstr "Контакт"
 
-#: src/web/clients/admin/elections.ml:1503
+#: src/web/clients/admin/elections.ml:1516
 msgid "Contact:"
 msgstr "Контакт:"
 
@@ -348,7 +348,7 @@ msgstr "Не вдалося отримати кредитну історію!"
 msgid "Could not get parameters!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2023
+#: src/web/clients/admin/elections.ml:2036
 msgid "Create"
 msgstr "Створити"
 
@@ -399,7 +399,7 @@ msgstr "Протокол авторизації"
 msgid "Credential generation"
 msgstr "Генерація облікових даних"
 
-#: src/web/clients/admin/elections.ml:1701
+#: src/web/clients/admin/elections.ml:1714
 msgid "Credential operator"
 msgstr "Оператор облікових даних"
 
@@ -407,7 +407,7 @@ msgstr "Оператор облікових даних"
 msgid "Credential operator interface"
 msgstr "Інтерфейс оператора облікових даних"
 
-#: src/web/clients/admin/elections.ml:1692
+#: src/web/clients/admin/elections.ml:1705
 msgid "Credential server"
 msgstr "Сервер облікових даних"
 
@@ -415,7 +415,7 @@ msgstr "Сервер облікових даних"
 msgid "Credential server:"
 msgstr "Сервер облікових даних:"
 
-#: src/web/clients/admin/elections.ml:1849
+#: src/web/clients/admin/elections.ml:1862
 msgid "Credentials are being generated on the server."
 msgstr "Облікові дані генеруються на сервері."
 
@@ -423,7 +423,7 @@ msgstr "Облікові дані генеруються на сервері."
 msgid "Credentials have been received and checked!"
 msgstr "Облікові дані отримані та перевірені!"
 
-#: src/web/clients/admin/elections.ml:1838
+#: src/web/clients/admin/elections.ml:1851
 msgid "Credentials have been received from the external credential authority."
 msgstr "Облікові дані отримано від зовнішнього центру ідентифікації."
 
@@ -431,11 +431,11 @@ msgstr "Облікові дані отримано від зовнішнього
 msgid "Credit variation"
 msgstr "Варіація кредиту"
 
-#: src/web/clients/admin/elections.ml:995
+#: src/web/clients/admin/elections.ml:1008
 msgid "Current turnout:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:1021
 msgid "Current weighted turnout:"
 msgstr ""
 
@@ -456,7 +456,7 @@ msgstr "Дата та час"
 msgid "Dates"
 msgstr "Дати"
 
-#: src/web/clients/admin/elections.ml:1338
+#: src/web/clients/admin/elections.ml:1351
 msgid "Dates can no longer be defined for this election."
 msgstr "Дати цих виборів більше не можуть бути визначені."
 
@@ -491,17 +491,17 @@ msgstr ""
 msgid "Default languages for new elections:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2003
+#: src/web/clients/admin/elections.ml:2016
 msgid "Default mode:"
 msgstr "Режим за замовчуванням:"
 
-#: src/web/clients/admin/elections.ml:1322
+#: src/web/clients/admin/elections.ml:1335
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "Визначення цієї дати заблокує завершення процесу підрахунку до цієї дати. За "
 "умовчанням, якщо не встановлено, результати публікуються якнайшвидше."
 
-#: src/web/clients/admin/elections.ml:869
+#: src/web/clients/admin/elections.ml:882
 msgid "Delete all"
 msgstr "Видалити все"
 
@@ -509,15 +509,15 @@ msgstr "Видалити все"
 msgid "Delete the election"
 msgstr "Видалити вибори"
 
-#: src/web/clients/admin/elections.ml:692 src/web/clients/admin/elections.ml:675
+#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
 msgid "Description:"
 msgstr "Опис:"
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1456
 msgid "Direction: "
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:669
+#: src/web/clients/admin/elections.ml:682
 msgid "Do not allow revoting"
 msgstr ""
 
@@ -531,11 +531,11 @@ msgstr "Готово?"
 msgid "Download "
 msgstr "Завантажити "
 
-#: src/web/clients/admin/elections.ml:1174
+#: src/web/clients/admin/elections.ml:1187
 msgid "Download full lists in JSON format"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2139
+#: src/web/clients/admin/elections.ml:2152
 msgid "Download sealing log"
 msgstr "Завантажити журнал пломбування"
 
@@ -549,7 +549,7 @@ msgstr ""
 "Завантажте свій закритий ключ. Переконайтеся, що ви ЗБЕРЕГЛИ ЙОГО належним "
 "чином, інакше підрахунок буде неможливим, і вибори будуть скасовані."
 
-#: src/web/clients/admin/elections.ml:1958
+#: src/web/clients/admin/elections.ml:1971
 msgid "Dummy auth (should not be used in production): "
 msgstr "Фіктивна автентифікація (не слід використовувати у виробництві): "
 
@@ -570,11 +570,11 @@ msgstr "Редагувати профіль"
 msgid "Election identifier:"
 msgstr "Ідентифікатор виборів:"
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Election is currently closed"
 msgstr "Наразі вибори закрито"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 msgid "Election is currently open"
 msgstr "Вибори наразі відкриті"
 
@@ -593,7 +593,7 @@ msgstr "Виборчий сервер"
 msgid "Election server:"
 msgstr "Виборчий сервер:"
 
-#: src/web/clients/admin/elections.ml:2209
+#: src/web/clients/admin/elections.ml:2222
 msgid "Election status"
 msgstr "Статус виборів"
 
@@ -613,7 +613,7 @@ msgstr "Призначаються вибори:"
 msgid "Elections you can administer"
 msgstr "Вибори, якими ви можете керувати"
 
-#: src/web/clients/admin/elections.ml:1236
+#: src/web/clients/admin/elections.ml:1249
 msgid "Erase"
 msgstr "Стерти"
 
@@ -644,7 +644,7 @@ msgstr ""
 msgid "Error while retrieving election!"
 msgstr "Помилка під час отримання виборів!"
 
-#: src/web/clients/admin/elections.ml:1896
+#: src/web/clients/admin/elections.ml:1909
 msgid "Error while retrieving server configuration: %s"
 msgstr "Помилка під час отримання конфігурації сервера: %s"
 
@@ -673,7 +673,7 @@ msgstr ""
 msgid "Failure"
 msgstr "Невдача"
 
-#: src/web/clients/admin/elections.ml:921
+#: src/web/clients/admin/elections.ml:934
 msgid "Filter voters by username prefix"
 msgstr ""
 
@@ -697,7 +697,7 @@ msgstr "Генерувати"
 msgid "Generate a key"
 msgstr "Згенеруйте ключ"
 
-#: src/web/clients/admin/elections.ml:1581
+#: src/web/clients/admin/elections.ml:1594
 msgid "Generate and send the credentials"
 msgstr "Згенеруйте та надішліть облікові дані"
 
@@ -713,11 +713,11 @@ msgstr "Отримати вихідний код"
 msgid "Go back to election"
 msgstr "Поверніться до виборів"
 
-#: src/web/clients/admin/elections.ml:1282
+#: src/web/clients/admin/elections.ml:1295
 msgid "Grace period: "
 msgstr "Пільговий період: "
 
-#: src/web/clients/admin/questions.ml:353
+#: src/web/clients/admin/questions.ml:359
 msgid "Grade propositions"
 msgstr "Пропозиції оцінок"
 
@@ -741,11 +741,11 @@ msgstr "Якщо у вас немає облікового запису, ви м
 msgid "Impersonate a user"
 msgstr "Видавати себе за користувача"
 
-#: src/web/clients/admin/elections.ml:1116
+#: src/web/clients/admin/elections.ml:1129
 msgid "Import voters "
 msgstr "Імпорт виборців "
 
-#: src/web/clients/admin/elections.ml:1254
+#: src/web/clients/admin/elections.ml:1267
 msgid "In %d minutes"
 msgstr "Через %d хвилин"
 
@@ -757,19 +757,19 @@ msgstr "Непослідовний стан!"
 msgid "Incorrect code"
 msgstr "Невірний код"
 
-#: src/web/clients/admin/elections.ml:1717
+#: src/web/clients/admin/elections.ml:1730
 msgid "Initiate protocol"
 msgstr "Ініціювати протокол"
 
-#: src/web/clients/admin/questions.ml:806
+#: src/web/clients/admin/questions.ml:812
 msgid "Insert a list"
 msgstr "Вставте список"
 
-#: src/web/clients/admin/questions.ml:1036
+#: src/web/clients/admin/questions.ml:1042
 msgid "Insert a question"
 msgstr "Вставте запитання"
 
-#: src/web/clients/admin/questions.ml:877
+#: src/web/clients/admin/questions.ml:883
 msgid "Insert an answer"
 msgstr "Вставте відповідь"
 
@@ -787,7 +787,7 @@ msgstr ""
 msgid "It is now time to compute your partial decryption factors."
 msgstr "Настав час обчислити часткові коефіцієнти дешифрування."
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Language"
 msgstr "Мова"
 
@@ -795,7 +795,7 @@ msgstr "Мова"
 msgid "Language for administrator interface:"
 msgstr "Мова інтерфейсу адміністратора:"
 
-#: src/web/clients/admin/elections.ml:1424
+#: src/web/clients/admin/elections.ml:1437
 msgid "Language of metadata"
 msgstr ""
 
@@ -803,7 +803,7 @@ msgstr ""
 msgid "Language:"
 msgstr "Мова:"
 
-#: src/web/clients/admin/elections.ml:1438
+#: src/web/clients/admin/elections.ml:1451
 msgid "Language: "
 msgstr ""
 
@@ -811,15 +811,15 @@ msgstr ""
 msgid "Languages"
 msgstr "Мови"
 
-#: src/web/clients/admin/elections.ml:1447
+#: src/web/clients/admin/elections.ml:1460
 msgid "Languages of spontaneous e-mails"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1423
+#: src/web/clients/admin/elections.ml:1436
 msgid "Languages:"
 msgstr "Мови:"
 
-#: src/web/clients/admin/elections.ml:1389
+#: src/web/clients/admin/elections.ml:1402
 msgid "Left to right"
 msgstr ""
 
@@ -832,15 +832,15 @@ msgstr "Посилання для відправки"
 msgid "Link to trustee interface"
 msgstr ""
 
-#: src/web/clients/admin/questions.ml:702
+#: src/web/clients/admin/questions.ml:708
 msgid "List name:"
 msgstr "Назва списку:"
 
-#: src/web/clients/admin/elections.ml:1463
+#: src/web/clients/admin/elections.ml:1476
 msgid "List of available languages, with their code:"
 msgstr "Список доступних мов з їх кодом:"
 
-#: src/web/clients/admin/questions.ml:354
+#: src/web/clients/admin/questions.ml:360
 msgid "Lists"
 msgstr "Списки"
 
@@ -861,11 +861,11 @@ msgstr "Увійти:"
 msgid "Log out"
 msgstr "Вийти"
 
-#: src/web/clients/admin/elections.ml:798
+#: src/web/clients/admin/elections.ml:811
 msgid "Login"
 msgstr "Логін"
 
-#: src/web/clients/admin/elections.ml:677
+#: src/web/clients/admin/elections.ml:690
 msgid "Logo:"
 msgstr "Логотип:"
 
@@ -877,19 +877,19 @@ msgstr "Головна сторінка виборів відкриється в
 msgid "Management"
 msgstr "управління"
 
-#: src/web/clients/admin/elections.ml:1878
+#: src/web/clients/admin/elections.ml:1891
 msgid "Management of credentials:"
 msgstr "Управління обліковими даними:"
 
-#: src/web/clients/admin/questions.ml:410
+#: src/web/clients/admin/questions.ml:416
 msgid "Maximal number of choices to select"
 msgstr "Максимальна кількість варіантів для вибору"
 
-#: src/web/clients/admin/questions.ml:403
+#: src/web/clients/admin/questions.ml:409
 msgid "Minimal number of choices to select"
 msgstr "Мінімальна кількість варіантів для вибору"
 
-#: src/web/clients/admin/elections.ml:679
+#: src/web/clients/admin/elections.ml:692
 msgid "Miscellaneous:"
 msgstr ""
 
@@ -915,7 +915,7 @@ msgstr "Мій проект виборів"
 msgid "My running elections"
 msgstr "Мої вибори"
 
-#: src/web/clients/admin/elections.ml:1772
+#: src/web/clients/admin/elections.ml:1785
 msgid "Name of the credential authority"
 msgstr "Назва центру повноважень"
 
@@ -927,20 +927,20 @@ msgstr "Ім'я: "
 msgid "Navigator's default"
 msgstr "Навігатор за замовчуванням"
 
-#: src/web/clients/admin/questions.ml:861 src/web/clients/admin/questions.ml:850
+#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
 msgid "New answer"
 msgstr "Нова відповідь"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:764
-#. src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
+#. src/web/clients/admin/questions.ml:694
 msgid "New candidate"
 msgstr "Новий кандидат"
 
-#: src/web/clients/admin/questions.ml:578 src/web/clients/admin/questions.ml:561
+#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
 msgid "New grade"
 msgstr "Новий сорт"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
 msgid "New list"
 msgstr "Новий список"
 
@@ -954,7 +954,7 @@ msgstr ""
 "Зовнішня довірена особа не встановлена. Ви підтверджуєте, що довіряєте "
 "серверу щодо конфіденційності?"
 
-#: src/web/clients/admin/elections.ml:620
+#: src/web/clients/admin/elections.ml:626
 msgid "No logo set."
 msgstr "Логотип не встановлено."
 
@@ -962,15 +962,15 @@ msgstr "Логотип не встановлено."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "Тут нічого не показувати. Спробуйте перейти на вкладку Статус."
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1864
 msgid "Number of credentials left: %d."
 msgstr "Залишилася кількість облікових даних: %d."
 
-#: src/web/clients/admin/questions.ml:447
+#: src/web/clients/admin/questions.ml:453
 msgid "Number of seats:"
 msgstr "Кількість місць:"
 
-#: src/web/clients/admin/elections.ml:972
+#: src/web/clients/admin/elections.ml:985
 msgid "Number of voters:"
 msgstr ""
 
@@ -1000,7 +1000,7 @@ msgstr ""
 "Коли вибори відкрито, ви повинні перевірити, чи вони збігаються з тим, що "
 "опубліковано сервером."
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Open"
 msgstr "Відчинено"
 
@@ -1012,7 +1012,7 @@ msgstr "Відкрити / Закрити"
 msgid "Open the link and follow the instructions."
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1289
+#: src/web/clients/admin/elections.ml:1302
 msgid "Open: "
 msgstr "Відчинено: "
 
@@ -1020,7 +1020,7 @@ msgstr "Відчинено: "
 msgid "Operator interface:"
 msgstr "Інтерфейс оператора:"
 
-#: src/web/clients/admin/elections.ml:2005
+#: src/web/clients/admin/elections.ml:2018
 msgid "Other authentication modes:"
 msgstr "Інші режими аутентифікації:"
 
@@ -1032,7 +1032,7 @@ msgstr "Часткова розшифровка"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "Несподівана помилка надсилання часткового розшифрування!"
 
-#: src/web/clients/admin/elections.ml:1973
+#: src/web/clients/admin/elections.ml:1986
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "Пароль, який надсилається на електронну пошту під час голосування (короткий "
@@ -1050,7 +1050,7 @@ msgstr "Виберіть пароль: "
 msgid "Please choose a username: "
 msgstr "Виберіть ім'я користувача: "
 
-#: src/web/clients/admin/elections.ml:1826
+#: src/web/clients/admin/elections.ml:1839
 msgid "Please download "
 msgstr "Будь ласка, завантажте "
 
@@ -1063,7 +1063,7 @@ msgstr "Будь ласка, введіть "
 msgid "Please enter the code here:"
 msgstr "Будь ласка, введіть код тут:"
 
-#: src/web/clients/admin/elections.ml:1082
+#: src/web/clients/admin/elections.ml:1095
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "Введіть імена виборців, яких потрібно додати, по одному на рядок (максимум "
@@ -1073,7 +1073,7 @@ msgstr ""
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Будь ласка, введіть код підтвердження, отриманий електронною поштою:"
 
-#: src/web/clients/admin/elections.ml:1889
+#: src/web/clients/admin/elections.ml:1902
 msgid "Please fill-in the voter list first."
 msgstr "Спочатку заповніть список виборців."
 
@@ -1105,7 +1105,7 @@ msgstr "На основі "
 msgid "Preview"
 msgstr "Попередній перегляд"
 
-#: src/web/clients/admin/questions.ml:1029
+#: src/web/clients/admin/questions.ml:1035
 msgid "Preview voter's interface"
 msgstr "Попередній перегляд інтерфейсу виборця"
 
@@ -1132,11 +1132,11 @@ msgstr "Перейти до генерації ключів"
 msgid "Proceed to next step? This will freeze the list of trustees."
 msgstr "Перейти до наступного кроку? Це заморозить список довірених осіб."
 
-#: src/web/clients/admin/questions.ml:901
+#: src/web/clients/admin/questions.ml:907
 msgid "Proposed answers:"
 msgstr "Пропоновані відповіді:"
 
-#: src/web/clients/admin/questions.ml:603
+#: src/web/clients/admin/questions.ml:609
 msgid "Proposed grades:"
 msgstr "Пропоновані оцінки:"
 
@@ -1154,23 +1154,23 @@ msgstr ""
 msgid "Public key registration succeeded!"
 msgstr "Реєстрація відкритого ключа пройшла успішно!"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1529
 msgid "Public name of the administrator:"
 msgstr "Публічне ім'я адміністратора:"
 
-#: src/web/clients/admin/elections.ml:1509
+#: src/web/clients/admin/elections.ml:1522
 msgid "Public name of the administrator: "
 msgstr "Публічне ім'я адміністратора: "
 
-#: src/web/clients/admin/elections.ml:1311
+#: src/web/clients/admin/elections.ml:1324
 msgid "Publish: "
 msgstr "Опублікувати: "
 
-#: src/web/clients/admin/questions.ml:890
+#: src/web/clients/admin/questions.ml:896
 msgid "Question "
 msgstr "Питання "
 
-#: src/web/clients/admin/questions.ml:276
+#: src/web/clients/admin/questions.ml:277
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "У питанні #%d забагато варіантів, голосування не вдасться!"
 
@@ -1178,15 +1178,15 @@ msgstr "У питанні #%d забагато варіантів, голосу�
 msgid "Questions"
 msgstr "Питання"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1048
 msgid "Questions:"
 msgstr "Питання:"
 
-#: src/web/clients/admin/questions.ml:1063
+#: src/web/clients/admin/questions.ml:1069
 msgid "Questions (non editable):"
 msgstr "Питання (не редагуються):"
 
-#: src/web/clients/admin/elections.ml:2070
+#: src/web/clients/admin/elections.ml:2083
 msgid "Ready to create:"
 msgstr "Готовий до створення:"
 
@@ -1229,11 +1229,11 @@ msgstr "Скинути та почати з нуля"
 msgid "Restricted mode"
 msgstr "Обмежений режим"
 
-#: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
 msgid "Results page"
 msgstr "Сторінка результатів"
 
-#: src/web/clients/admin/elections.ml:1390
+#: src/web/clients/admin/elections.ml:1403
 msgid "Right to left"
 msgstr ""
 
@@ -1241,7 +1241,7 @@ msgstr ""
 msgid "Running or finished elections:"
 msgstr "Вибори, що тривають або закінчилися:"
 
-#: src/web/clients/admin/questions.ml:513
+#: src/web/clients/admin/questions.ml:519
 msgid "STV method"
 msgstr "Метод СТВ"
 
@@ -1260,21 +1260,21 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "Збережіть два відбитки пальців вище."
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "Seal"
 msgstr "Печатка"
 
-#: src/web/clients/admin/elections.ml:2149
+#: src/web/clients/admin/elections.ml:2162
 msgid "Sealing"
 msgstr "Пломбування"
 
-#: src/web/clients/admin/elections.ml:2155
+#: src/web/clients/admin/elections.ml:2168
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "Запечатування дозволяє заморозити деякі властивості виборів, наприклад "
 "автоматичні дати."
 
-#: src/web/clients/admin/elections.ml:2160
+#: src/web/clients/admin/elections.ml:2173
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "Операції опечатування/розпечатування реєструються, а відбиток журналу "
@@ -1289,7 +1289,7 @@ msgstr "Секретний ключ:"
 msgid "Security"
 msgstr "Безпека"
 
-#: src/web/clients/admin/questions.ml:351
+#: src/web/clients/admin/questions.ml:357
 msgid "Select propositions"
 msgstr "Виберіть пропозиції"
 
@@ -1301,7 +1301,7 @@ msgstr "Виберіть цю довірену особу"
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr "Для вибору автентифікації CAS потрібно встановити дійсний сервер CAS"
 
-#: src/web/clients/admin/elections.ml:1664
+#: src/web/clients/admin/elections.ml:1677
 msgid "Send an e-mail to the credential authority"
 msgstr "Надішліть електронний лист до центру облікових даних"
 
@@ -1309,11 +1309,11 @@ msgstr "Надішліть електронний лист до центру о�
 msgid "Send link"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:621
+#: src/web/clients/admin/elections.ml:631
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "Встановити логотип (.png, макс. %d КБ): "
 
-#: src/web/clients/admin/elections.ml:1708
+#: src/web/clients/admin/elections.ml:1721
 msgid "Set credential authority info"
 msgstr "Встановити інформацію про центр облікових даних"
 
@@ -1325,7 +1325,7 @@ msgstr ""
 msgid "Setup: "
 msgstr "Налаштування: "
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1164
 msgid "Show only missing voters"
 msgstr "Показати лише відсутніх виборців"
 
@@ -1345,7 +1345,7 @@ msgstr "Пропустити"
 msgid "Skip all remaining trustees"
 msgstr "Пропустити всіх довірених осіб, що залишилися"
 
-#: src/web/clients/admin/elections.ml:1364
+#: src/web/clients/admin/elections.ml:1377
 msgid "Some language in the list is not available"
 msgstr "Деякі мови в списку недоступні"
 
@@ -1359,11 +1359,11 @@ msgstr ""
 "Хтось намагається пов’язати вашу адресу електронної пошти з обліковим "
 "записом на нашому сервері Belenios."
 
-#: src/web/clients/admin/elections.ml:2060
+#: src/web/clients/admin/elections.ml:2073
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 
-#: src/web/clients/admin/questions.ml:352
+#: src/web/clients/admin/questions.ml:358
 msgid "Sort propositions"
 msgstr "Сортування пропозицій"
 
@@ -1449,7 +1449,7 @@ msgstr "Створення облікового запису "
 msgid "The account has been created."
 msgstr "Обліковий запис створено."
 
-#: src/web/clients/admin/elections.ml:2244
+#: src/web/clients/admin/elections.ml:2257
 msgid "The archive can be downloaded at: "
 msgstr "Архів можна завантажити за адресою: "
 
@@ -1469,7 +1469,7 @@ msgstr "Зміна "
 msgid "The election administrator"
 msgstr "Адміністратор виборів"
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "The election is not sealed."
 msgstr "Вибори не закриті."
 
@@ -1477,7 +1477,7 @@ msgstr "Вибори не закриті."
 msgid "The election result is already published!"
 msgstr "Результати виборів вже опубліковані!"
 
-#: src/web/clients/admin/elections.ml:608
+#: src/web/clients/admin/elections.ml:613
 msgid "The file is too large! It must be < %d KB."
 msgstr "Файл занадто великий! Він має бути < %d КБ."
 
@@ -1493,7 +1493,7 @@ msgstr "Відбиток вашого перемішування:"
 msgid "The link to the election will be:"
 msgstr "Посилання на вибори буде таким:"
 
-#: src/web/clients/admin/questions.ml:267
+#: src/web/clients/admin/questions.ml:268
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "Мінімальна кількість запитання #%d більша за максимальну, голосування буде "
@@ -1530,11 +1530,11 @@ msgstr "Сервер завжди є одним із довірених осіб
 msgid "The shuffle has been successfully applied!"
 msgstr "Перемішування успішно застосовано!"
 
-#: src/web/clients/admin/elections.ml:2218
+#: src/web/clients/admin/elections.ml:2231
 msgid "The tally for this election has started."
 msgstr "Підрахунок голосів на цих виборах розпочався."
 
-#: src/web/clients/admin/elections.ml:1591
+#: src/web/clients/admin/elections.ml:1604
 msgid "The voter list is empty!"
 msgstr "Список виборців порожній!"
 
@@ -1544,11 +1544,11 @@ msgstr ""
 "Був запит на зміну пароля вашого облікового запису на нашому сервері "
 "Belenios."
 
-#: src/web/clients/admin/elections.ml:770 src/web/clients/admin/elections.ml:740
+#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
 msgid "There is an error in the voter list! (%s)"
 msgstr "У списку виборців помилка! (%s)"
 
-#: src/web/clients/admin/elections.ml:745
+#: src/web/clients/admin/elections.ml:758
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "У списку виборців неочікувана синтаксична помилка!"
 
@@ -1564,7 +1564,7 @@ msgstr ""
 msgid "This account does not exist"
 msgstr "Цей обліковий запис не існує"
 
-#: src/web/clients/admin/elections.ml:1506
+#: src/web/clients/admin/elections.ml:1519
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr "Цей контакт буде додано до електронних листів, надісланих виборцям."
 
@@ -1572,45 +1572,45 @@ msgstr "Цей контакт буде додано до електронних 
 msgid "This e-mail address is invalid!"
 msgstr "Ця адреса електронної пошти недійсна!"
 
-#: src/web/clients/admin/elections.ml:2226
+#: src/web/clients/admin/elections.ml:2239
 msgid "This election has been tallied"
 msgstr "Ці вибори підраховано"
 
-#: src/web/clients/admin/elections.ml:2212
+#: src/web/clients/admin/elections.ml:2225
 msgid "This election is a draft."
 msgstr "Ці вибори є проектом."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is archived"
 msgstr "Ці вибори заархівовано"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "This election is in shuffling phase."
 msgstr "Ці вибори перебувають у фазі перестановки."
 
-#: src/web/clients/admin/elections.ml:2214
+#: src/web/clients/admin/elections.ml:2227
 msgid "This election is running."
 msgstr "Ці вибори проходять."
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "This election is sealed."
 msgstr "Ці вибори закриті."
 
-#: src/web/clients/admin/elections.ml:2186
+#: src/web/clients/admin/elections.ml:2199
 msgid "This election will be automatically archived after %s."
 msgstr "Ці вибори буде автоматично заархівовано через %s."
 
-#: src/web/clients/admin/elections.ml:2200
+#: src/web/clients/admin/elections.ml:2213
 msgid "This election will be automatically deleted after %s."
 msgstr "Ці вибори буде автоматично видалено через %s."
 
-#: src/web/clients/admin/elections.ml:1454
+#: src/web/clients/admin/elections.ml:1467
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "Це розділений пробілами список мов, які використовуватимуться в електронних "
 "листах, надісланих сервером."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1443
 msgid "This is the language of election title, description and questions."
 msgstr ""
 
@@ -1618,7 +1618,7 @@ msgstr ""
 msgid "This list must be the one approved by the election commission."
 msgstr "Цей список має бути затверджений виборчою комісією."
 
-#: src/web/clients/admin/elections.ml:1511
+#: src/web/clients/admin/elections.ml:1524
 msgid "This name will be published on the election result page."
 msgstr "Це ім’я буде опубліковано на сторінці результатів виборів."
 
@@ -1634,7 +1634,7 @@ msgstr "Пороговий режим"
 msgid "Title"
 msgstr "Назва"
 
-#: src/web/clients/admin/elections.ml:690 src/web/clients/admin/elections.ml:673
+#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
 msgid "Title:"
 msgstr "Назва:"
 
@@ -1655,17 +1655,17 @@ msgstr "Щоб підтвердити це, використовуйте нас�
 msgid "To use this site, you must accept our "
 msgstr "Щоб використовувати цей сайт, ви "
 
-#: src/web/clients/admin/cache.ml:285
+#: src/web/clients/admin/cache.ml:298
 msgid "Too many errors while synchronizing with the server! State is probably inconsistent. You should reload the page now."
 msgstr ""
 "Забагато помилок під час синхронізації із сервером! Ймовірно, стан "
 "несумісний. Вам слід перезавантажити сторінку зараз."
 
-#: src/web/clients/admin/questions.ml:1001
+#: src/web/clients/admin/questions.ml:1007
 msgid "Total complexity:"
 msgstr "Загальна складність:"
 
-#: src/web/clients/admin/elections.ml:984
+#: src/web/clients/admin/elections.ml:997
 msgid "Total weight:"
 msgstr ""
 
@@ -1713,7 +1713,7 @@ msgstr "Публічне ім'я довіреної особи"
 msgid "Trustee's public name "
 msgstr "Публічне ім'я довіреної особи "
 
-#: src/web/clients/admin/questions.ml:894
+#: src/web/clients/admin/questions.ml:900
 msgid "Type of answer:"
 msgstr "Тип відповіді:"
 
@@ -1730,15 +1730,15 @@ msgstr ""
 msgid "Unknown uuid"
 msgstr "Невідомий uuid"
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "Unseal"
 msgstr "Розпечатати"
 
-#: src/web/clients/admin/elections.ml:907
+#: src/web/clients/admin/elections.ml:920
 msgid "Upload voter file"
 msgstr "Завантажте файл виборців"
 
-#: src/web/clients/admin/elections.ml:1685
+#: src/web/clients/admin/elections.ml:1698
 msgid "Use an external server"
 msgstr "Використовуйте зовнішній сервер"
 
@@ -1754,24 +1754,24 @@ msgstr ""
 msgid "Variation kind"
 msgstr "Вид варіації"
 
-#: src/web/clients/admin/elections.ml:1180
+#: src/web/clients/admin/elections.ml:1193
 msgid "View voter list"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1143 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
 msgid "Voter list"
 msgstr "Список виборців"
 
-#: src/web/clients/admin/elections.ml:1049
+#: src/web/clients/admin/elections.ml:1062
 msgid "Voter list (not editable):"
 msgstr "Список виборців (не підлягає редагуванню):"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1050
+#. src/web/clients/admin/elections.ml:1063
 msgid "Voter list:"
 msgstr "Список виборців:"
 
-#: src/web/clients/admin/elections.ml:1173
+#: src/web/clients/admin/elections.ml:1186
 msgid "Voter list (not editable):"
 msgstr "Список виборців (не редагується):"
 
@@ -1779,12 +1779,12 @@ msgstr "Список виборців (не редагується):"
 msgid "Voter's authentication"
 msgstr "Аутентифікація виборця"
 
-#: src/web/clients/admin/elections.ml:2009
-#. src/web/clients/admin/elections.ml:1901
+#: src/web/clients/admin/elections.ml:2022
+#. src/web/clients/admin/elections.ml:1914
 msgid "Voter's authentication:"
 msgstr "Автентифікація виборця:"
 
-#: src/web/clients/admin/elections.ml:1138
+#: src/web/clients/admin/elections.ml:1151
 msgid "Voting records"
 msgstr "Протоколи голосування"
 
@@ -1798,7 +1798,7 @@ msgstr "Чекаємо, поки виборчий адміністратор в�
 msgid "Waiting for the other trustees..."
 msgstr "Чекаємо на інших довірених осіб..."
 
-#: src/web/clients/admin/elections.ml:870
+#: src/web/clients/admin/elections.ml:883
 msgid "Warning, this action is irreversible"
 msgstr "Попередження, ця дія незворотна"
 
@@ -1806,7 +1806,7 @@ msgstr "Попередження, ця дія незворотна"
 msgid "Warning, this will delete the current list of trustees"
 msgstr "Попередження, це призведе до видалення поточного списку довірених осіб"
 
-#: src/web/clients/admin/elections.ml:1055
+#: src/web/clients/admin/elections.ml:1068
 msgid "Warning:"
 msgstr "УВАГА:"
 
@@ -1818,17 +1818,17 @@ msgstr ""
 "Попередження: цей код дійсний протягом 15 хвилин, попередні коди, надіслані "
 "на цю адресу, більше не дійсні."
 
-#: src/web/clients/admin/elections.ml:2071
+#: src/web/clients/admin/elections.ml:2084
 msgid "Warning: this is irreversible!"
 msgstr "Попередження: це незворотньо!"
 
-#: src/web/clients/admin/elections.ml:1733
-#. src/web/clients/admin/elections.ml:1668
-#. src/web/clients/admin/elections.ml:1602
+#: src/web/clients/admin/elections.ml:1746
+#. src/web/clients/admin/elections.ml:1681
+#. src/web/clients/admin/elections.ml:1615
 msgid "Warning: this will freeze the voter list!"
 msgstr "Попередження: це заморозить список виборців!"
 
-#: src/web/clients/admin/elections.ml:800
+#: src/web/clients/admin/elections.ml:813
 msgid "Weight"
 msgstr "Вага"
 
@@ -1932,7 +1932,7 @@ msgstr "Ви будете використовувати його для роз�
 msgid "You will use it to send credentials to voters."
 msgstr "Ви використовуватимете його для надсилання повноважень виборцям."
 
-#: src/web/clients/admin/elections.ml:1064
+#: src/web/clients/admin/elections.ml:1077
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "Ви не зможете змінити адреси електронної пошти після створення облікових "
@@ -2004,7 +2004,7 @@ msgstr "як виборець на виборах %s."
 msgid "as an administrator."
 msgstr "як адміністратор."
 
-#: src/web/clients/admin/elections.ml:762
+#: src/web/clients/admin/elections.ml:775
 msgid "bad voter: %s"
 msgstr ""
 
@@ -2020,11 +2020,11 @@ msgstr "зв'яжіться з нами"
 msgid "done"
 msgstr "зроблено"
 
-#: src/web/clients/admin/elections.ml:760
+#: src/web/clients/admin/elections.ml:773
 msgid "duplicate voter: %s"
 msgstr "дублікат виборця: %s"
 
-#: src/web/clients/admin/elections.ml:844
+#: src/web/clients/admin/elections.ml:857
 msgid "empty list"
 msgstr "порожній список"
 
@@ -2033,15 +2033,15 @@ msgstr "порожній список"
 msgid "failed"
 msgstr "не вдалося"
 
-#: src/web/clients/admin/elections.ml:1122
+#: src/web/clients/admin/elections.ml:1135
 msgid "from a file: "
 msgstr "з файлу: "
 
-#: src/web/clients/admin/elections.ml:885
+#: src/web/clients/admin/elections.ml:898
 msgid "from another election"
 msgstr "з інших виборів"
 
-#: src/web/clients/admin/elections.ml:738
+#: src/web/clients/admin/elections.ml:751
 msgid "invalid identity: %s"
 msgstr "недійсна ідентифікація: %s"
 
@@ -2098,7 +2098,7 @@ msgstr "пароль занадто слабкий (%s)"
 msgid "the password starts or ends with a space"
 msgstr "пароль починається або закінчується пробілом"
 
-#: src/web/clients/admin/elections.ml:1821
+#: src/web/clients/admin/elections.ml:1834
 msgid "the private parts of the credentials"
 msgstr "приватні частини облікових даних"
 
@@ -2127,15 +2127,15 @@ msgstr "є помилка в базі даних"
 msgid "to access:"
 msgstr "для доступу:"
 
-#: src/web/clients/admin/elections.ml:765
+#: src/web/clients/admin/elections.ml:778
 msgid "total weight too big: %s/%s"
 msgstr "загальна вага занадто велика: %s/%s"
 
-#: src/web/clients/admin/elections.ml:861
+#: src/web/clients/admin/elections.ml:874
 msgid "typical use"
 msgstr "типове використання"
 
-#: src/web/clients/admin/elections.ml:801
+#: src/web/clients/admin/elections.ml:814
 msgid "voted?"
 msgstr "проголосував?"
 
@@ -2143,11 +2143,11 @@ msgstr "проголосував?"
 msgid "voter list"
 msgstr "список виборців"
 
-#: src/web/clients/admin/elections.ml:863
+#: src/web/clients/admin/elections.ml:876
 msgid "when a login is needed, e.g. CAS"
 msgstr "коли потрібен логін, напр. CAS"
 
-#: src/web/clients/admin/elections.ml:865
+#: src/web/clients/admin/elections.ml:878
 msgid "when some voters have several votes"
 msgstr "коли деякі виборці мають декілька голосів"
 
@@ -2155,7 +2155,7 @@ msgstr "коли деякі виборці мають декілька голо�
 msgid "yes"
 msgstr "так"
 
-#: src/web/clients/admin/elections.ml:1058
+#: src/web/clients/admin/elections.ml:1071
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr "ви повинні переконатися, що адреси електронної пошти дійсні."
 

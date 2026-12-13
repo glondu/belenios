@@ -35,7 +35,7 @@ msgstr " και να το αποθηκεύσετε σε ασφαλή τοποθ�
 msgid " and save the file to a secure location."
 msgstr " και να αποθηκεύσετε το αρχείο σε ασφαλή τοποθεσία."
 
-#: src/web/clients/admin/elections.ml:1828
+#: src/web/clients/admin/elections.ml:1841
 msgid " and save them in a secure location."
 msgstr " και αποθηκεύστε τα σε ασφαλές μέρος."
 
@@ -69,7 +69,7 @@ msgstr " στο ακόλουθο πεδίο: "
 msgid " is rejected, because "
 msgstr " απορρίπτεται, επειδή "
 
-#: src/web/clients/admin/elections.ml:1665
+#: src/web/clients/admin/elections.ml:1678
 msgid " or send them manually this link:"
 msgstr " ή στείλτε τους χειροκίνητα αυτόν τον σύνδεσμο:"
 
@@ -108,7 +108,7 @@ msgstr ""
 "3. Κατεβάστε τα ιδιωτικά διαπιστευτήρια (creds.txt) και αποθηκεύστε το "
 "αρχείο σε ασφαλές μέρος."
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1280
 msgid "30 minutes"
 msgstr "30 λεπτά"
 
@@ -142,11 +142,11 @@ msgstr "Διαχείριση λογαριασμού"
 msgid "Account not found"
 msgstr "Ο λογαριασμός δεν βρέθηκε"
 
-#: src/web/clients/admin/elections.ml:881
+#: src/web/clients/admin/elections.ml:894
 msgid "Add"
 msgstr "Προσθήκη"
 
-#: src/web/clients/admin/questions.ml:595
+#: src/web/clients/admin/questions.ml:601
 msgid "Add a grade"
 msgstr "Προσθήκη βαθμού"
 
@@ -155,7 +155,7 @@ msgstr "Προσθήκη βαθμού"
 msgid "Add a trustee"
 msgstr "Προσθήκη μέλους της εφορευτικής επιτροπής"
 
-#: src/web/clients/admin/elections.ml:799
+#: src/web/clients/admin/elections.ml:812
 msgid "Address"
 msgstr "Διεύθυνση"
 
@@ -172,7 +172,7 @@ msgstr "Προφίλ διαχειριστή: "
 msgid "All voters"
 msgstr "Όλοι οι ψηφοφόροι"
 
-#: src/web/clients/admin/questions.ml:629
+#: src/web/clients/admin/questions.ml:635
 msgid "Allow blank vote"
 msgstr "Να επιτρέπεται η λευκή ψήφος"
 
@@ -192,7 +192,7 @@ msgstr "Παρουσιάστηκε σφάλμα κατά την εφαρμογή
 msgid "An error occurred while submitting credentials!"
 msgstr "Παρουσιάστηκε σφάλμα κατά την υποβολή των διαπιστευτηρίων!"
 
-#: src/web/clients/admin/elections.ml:1099
+#: src/web/clients/admin/elections.ml:1112
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "Κάθε εγγραφή έχει τη μορφή «address», «address,username», «"
@@ -213,7 +213,7 @@ msgstr "Αρχειοθετημένες ψηφοφορίες:"
 msgid "Are you sure you want to delete this election?"
 msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή την ψηφοφορία;"
 
-#: src/web/clients/admin/questions.ml:923
+#: src/web/clients/admin/questions.ml:929
 msgid "Are you sure you want to delete this question?"
 msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή την ερώτηση;"
 
@@ -242,11 +242,11 @@ msgstr ""
 msgid "Authentication method: "
 msgstr "Μέθοδος ταυτοποίησης: "
 
-#: src/web/clients/admin/elections.ml:2193
+#: src/web/clients/admin/elections.ml:2206
 msgid "Automatic cleaning"
 msgstr "Αυτόματος καθαρισμός"
 
-#: src/web/clients/admin/elections.ml:1204
+#: src/web/clients/admin/elections.ml:1217
 msgid "Automatic dates"
 msgstr "Αυτόματες ημερομηνίες"
 
@@ -257,11 +257,11 @@ msgstr "Αυτόματες ημερομηνίες"
 msgid "Best regards,"
 msgstr "Με εκτίμηση,"
 
-#: src/web/clients/admin/elections.ml:1631
+#: src/web/clients/admin/elections.ml:1644
 msgid "By a third-party of your choice"
 msgstr "Από τρίτο φορέα της επιλογής σας"
 
-#: src/web/clients/admin/elections.ml:1575
+#: src/web/clients/admin/elections.ml:1588
 msgid "By our server (not ideal for decentralized security)"
 msgstr "Από τον διακομιστή μας (δεν είναι ιδανικό για αποκεντρωμένη ασφάλεια)"
 
@@ -273,7 +273,7 @@ msgstr "Συνεχίζοντας, επιτρέπετε:"
 msgid "By using this site, you accept our "
 msgstr "Χρησιμοποιώντας αυτόν τον ιστότοπο, αποδέχεστε τους "
 
-#: src/web/clients/admin/elections.ml:1934
+#: src/web/clients/admin/elections.ml:1947
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (εξωτερικός διακομιστής ταυτοποίησης, παρέχει καλύτερες εγγυήσεις "
@@ -299,20 +299,20 @@ msgstr "Αλλαγή κωδικού πρόσβασης"
 msgid "Check certificate"
 msgstr "Έλεγχος πιστοποιητικού"
 
-#: src/web/clients/admin/elections.ml:636
+#: src/web/clients/admin/elections.ml:649
 msgid "Clear logo"
 msgstr "Αφαίρεση λογοτύπου"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: src/web/clients/admin/elections.ml:1292
+#: src/web/clients/admin/elections.ml:1305
 msgid "Close: "
 msgstr "Κλείσιμο: "
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Code"
 msgstr "Κωδικός"
 
@@ -328,7 +328,7 @@ msgstr "Υπολογισμός αποτυπώματος"
 msgid "Compute shuffle"
 msgstr "Υπολογισμός ανάμειξης"
 
-#: src/web/clients/admin/questions.ml:506
+#: src/web/clients/admin/questions.ml:512
 msgid "Condorcet-Schulze method"
 msgstr "Μέθοδος Condorcet-Schulze"
 
@@ -336,7 +336,7 @@ msgstr "Μέθοδος Condorcet-Schulze"
 msgid "Contact"
 msgstr "Επικοινωνία"
 
-#: src/web/clients/admin/elections.ml:1503
+#: src/web/clients/admin/elections.ml:1516
 msgid "Contact:"
 msgstr "Επικοινωνία:"
 
@@ -352,7 +352,7 @@ msgstr "Δεν ήταν δυνατή η ανάκτηση του ιστορικο
 msgid "Could not get parameters!"
 msgstr "Δεν ήταν δυνατή η ανάκτηση των παραμέτρων!"
 
-#: src/web/clients/admin/elections.ml:2023
+#: src/web/clients/admin/elections.ml:2036
 msgid "Create"
 msgstr "Δημιουργία"
 
@@ -403,7 +403,7 @@ msgstr "Πρωτόκολλο αρχής έκδοσης διαπιστευτηρ�
 msgid "Credential generation"
 msgstr "Δημιουργία διαπιστευτηρίων"
 
-#: src/web/clients/admin/elections.ml:1701
+#: src/web/clients/admin/elections.ml:1714
 msgid "Credential operator"
 msgstr "Χειριστής διαπιστευτηρίων"
 
@@ -411,7 +411,7 @@ msgstr "Χειριστής διαπιστευτηρίων"
 msgid "Credential operator interface"
 msgstr "Διεπαφή χειριστή διαπιστευτηρίων"
 
-#: src/web/clients/admin/elections.ml:1692
+#: src/web/clients/admin/elections.ml:1705
 msgid "Credential server"
 msgstr "Διακομιστής διαπιστευτηρίων"
 
@@ -419,7 +419,7 @@ msgstr "Διακομιστής διαπιστευτηρίων"
 msgid "Credential server:"
 msgstr "Διακομιστής διαπιστευτηρίων:"
 
-#: src/web/clients/admin/elections.ml:1849
+#: src/web/clients/admin/elections.ml:1862
 msgid "Credentials are being generated on the server."
 msgstr "Τα διαπιστευτήρια δημιουργούνται στον διακομιστή."
 
@@ -427,7 +427,7 @@ msgstr "Τα διαπιστευτήρια δημιουργούνται στον 
 msgid "Credentials have been received and checked!"
 msgstr "Τα διαπιστευτήρια παραλήφθηκαν και ελέγχθηκαν!"
 
-#: src/web/clients/admin/elections.ml:1838
+#: src/web/clients/admin/elections.ml:1851
 msgid "Credentials have been received from the external credential authority."
 msgstr ""
 "Τα διαπιστευτήρια παραλήφθηκαν από την εξωτερική αρχή έκδοσης "
@@ -437,11 +437,11 @@ msgstr ""
 msgid "Credit variation"
 msgstr "Μεταβολή πιστώσεων"
 
-#: src/web/clients/admin/elections.ml:995
+#: src/web/clients/admin/elections.ml:1008
 msgid "Current turnout:"
 msgstr "Τρέχουσα συμμετοχή:"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:1021
 msgid "Current weighted turnout:"
 msgstr "Τρέχουσα σταθμισμένη συμμετοχή:"
 
@@ -463,7 +463,7 @@ msgstr "Ημερομηνία και ώρα"
 msgid "Dates"
 msgstr "Ημερομηνίες"
 
-#: src/web/clients/admin/elections.ml:1338
+#: src/web/clients/admin/elections.ml:1351
 msgid "Dates can no longer be defined for this election."
 msgstr "Δεν είναι πλέον δυνατός ο ορισμός ημερομηνιών για αυτή την ψηφοφορία."
 
@@ -498,18 +498,18 @@ msgstr "Προεπιλεγμένα στοιχεία επικοινωνίας γ�
 msgid "Default languages for new elections:"
 msgstr "Προεπιλεγμένες γλώσσες για νέες ψηφοφορίες:"
 
-#: src/web/clients/admin/elections.ml:2003
+#: src/web/clients/admin/elections.ml:2016
 msgid "Default mode:"
 msgstr "Προεπιλεγμένη λειτουργία:"
 
-#: src/web/clients/admin/elections.ml:1322
+#: src/web/clients/admin/elections.ml:1335
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "Ο ορισμός αυτής της ημερομηνίας εμποδίζει την ολοκλήρωση της καταμέτρησης "
 "μέχρι τότε. Εάν δεν οριστεί, τα αποτελέσματα δημοσιεύονται από προεπιλογή το "
 "συντομότερο δυνατό."
 
-#: src/web/clients/admin/elections.ml:869
+#: src/web/clients/admin/elections.ml:882
 msgid "Delete all"
 msgstr "Διαγραφή όλων"
 
@@ -517,15 +517,15 @@ msgstr "Διαγραφή όλων"
 msgid "Delete the election"
 msgstr "Διαγραφή της ψηφοφορίας"
 
-#: src/web/clients/admin/elections.ml:692 src/web/clients/admin/elections.ml:675
+#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
 msgid "Description:"
 msgstr "Περιγραφή:"
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1456
 msgid "Direction: "
 msgstr "Κατεύθυνση: "
 
-#: src/web/clients/admin/elections.ml:669
+#: src/web/clients/admin/elections.ml:682
 msgid "Do not allow revoting"
 msgstr "Να μην επιτρέπεται η επανάληψη της ψήφου"
 
@@ -539,11 +539,11 @@ msgstr "Ολοκληρώθηκε;"
 msgid "Download "
 msgstr "Κατεβάστε "
 
-#: src/web/clients/admin/elections.ml:1174
+#: src/web/clients/admin/elections.ml:1187
 msgid "Download full lists in JSON format"
 msgstr "Λήψη πλήρων καταλόγων σε μορφή JSON"
 
-#: src/web/clients/admin/elections.ml:2139
+#: src/web/clients/admin/elections.ml:2152
 msgid "Download sealing log"
 msgstr "Λήψη αρχείου καταγραφής σφράγισης"
 
@@ -557,7 +557,7 @@ msgstr ""
 "Κατεβάστε το ιδιωτικό σας κλειδί. Βεβαιωθείτε ότι το ΑΠΟΘΗΚΕΥΣΑΤΕ σωστά, "
 "διαφορετικά δεν θα είναι δυνατή η καταμέτρηση και η ψηφοφορία θα ακυρωθεί."
 
-#: src/web/clients/admin/elections.ml:1958
+#: src/web/clients/admin/elections.ml:1971
 msgid "Dummy auth (should not be used in production): "
 msgstr "Εικονική ταυτοποίηση (να μη χρησιμοποιείται σε περιβάλλον παραγωγής): "
 
@@ -578,11 +578,11 @@ msgstr "Επεξεργασία προφίλ"
 msgid "Election identifier:"
 msgstr "Αναγνωριστικό ψηφοφορίας:"
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Election is currently closed"
 msgstr "Η ψηφοφορία είναι προς το παρόν κλειστή"
 
-#: src/web/clients/admin/elections.ml:2085
+#: src/web/clients/admin/elections.ml:2098
 msgid "Election is currently open"
 msgstr "Η ψηφοφορία είναι προς το παρόν ανοιχτή"
 
@@ -601,7 +601,7 @@ msgstr "Διακομιστής ψηφοφορίας"
 msgid "Election server:"
 msgstr "Διακομιστής ψηφοφορίας:"
 
-#: src/web/clients/admin/elections.ml:2209
+#: src/web/clients/admin/elections.ml:2222
 msgid "Election status"
 msgstr "Κατάσταση ψηφοφορίας"
 
@@ -621,7 +621,7 @@ msgstr "Ψηφοφορίες υπό προετοιμασία:"
 msgid "Elections you can administer"
 msgstr "Ψηφοφορίες που μπορείτε να διαχειριστείτε"
 
-#: src/web/clients/admin/elections.ml:1236
+#: src/web/clients/admin/elections.ml:1249
 msgid "Erase"
 msgstr "Διαγραφή"
 
@@ -653,7 +653,7 @@ msgstr ""
 msgid "Error while retrieving election!"
 msgstr "Σφάλμα κατά την ανάκτηση της ψηφοφορίας!"
 
-#: src/web/clients/admin/elections.ml:1896
+#: src/web/clients/admin/elections.ml:1909
 msgid "Error while retrieving server configuration: %s"
 msgstr "Σφάλμα κατά την ανάκτηση των ρυθμίσεων του διακομιστή: %s"
 
@@ -682,7 +682,7 @@ msgstr "Αποτυχία με σφάλμα %d!"
 msgid "Failure"
 msgstr "Αποτυχία"
 
-#: src/web/clients/admin/elections.ml:921
+#: src/web/clients/admin/elections.ml:934
 msgid "Filter voters by username prefix"
 msgstr "Φιλτράρισμα ψηφοφόρων βάσει προθέματος ονόματος χρήστη"
 
@@ -706,7 +706,7 @@ msgstr "Δημιουργία"
 msgid "Generate a key"
 msgstr "Δημιουργία κλειδιού"
 
-#: src/web/clients/admin/elections.ml:1581
+#: src/web/clients/admin/elections.ml:1594
 msgid "Generate and send the credentials"
 msgstr "Δημιουργία και αποστολή διαπιστευτηρίων"
 
@@ -722,11 +722,11 @@ msgstr "Λήψη του πηγαίου κώδικα"
 msgid "Go back to election"
 msgstr "Επιστροφή στην ψηφοφορία"
 
-#: src/web/clients/admin/elections.ml:1282
+#: src/web/clients/admin/elections.ml:1295
 msgid "Grace period: "
 msgstr "Περίοδος χάριτος: "
 
-#: src/web/clients/admin/questions.ml:353
+#: src/web/clients/admin/questions.ml:359
 msgid "Grade propositions"
 msgstr "Βαθμολόγηση προτάσεων"
 
@@ -750,11 +750,11 @@ msgstr "Εάν δεν διαθέτετε λογαριασμό, μπορείτε 
 msgid "Impersonate a user"
 msgstr "Σύνδεση ως άλλος χρήστης"
 
-#: src/web/clients/admin/elections.ml:1116
+#: src/web/clients/admin/elections.ml:1129
 msgid "Import voters "
 msgstr "Εισαγωγή ψηφοφόρων "
 
-#: src/web/clients/admin/elections.ml:1254
+#: src/web/clients/admin/elections.ml:1267
 msgid "In %d minutes"
 msgstr "Σε %d λεπτά"
 
@@ -766,19 +766,19 @@ msgstr "Ασυνεπής κατάσταση!"
 msgid "Incorrect code"
 msgstr "Λανθασμένος κωδικός"
 
-#: src/web/clients/admin/elections.ml:1717
+#: src/web/clients/admin/elections.ml:1730
 msgid "Initiate protocol"
 msgstr "Έναρξη πρωτοκόλλου"
 
-#: src/web/clients/admin/questions.ml:806
+#: src/web/clients/admin/questions.ml:812
 msgid "Insert a list"
 msgstr "Εισαγωγή λίστας"
 
-#: src/web/clients/admin/questions.ml:1036
+#: src/web/clients/admin/questions.ml:1042
 msgid "Insert a question"
 msgstr "Εισαγωγή ερώτησης"
 
-#: src/web/clients/admin/questions.ml:877
+#: src/web/clients/admin/questions.ml:883
 msgid "Insert an answer"
 msgstr "Εισαγωγή απάντησης"
 
@@ -797,7 +797,7 @@ msgid "It is now time to compute your partial decryption factors."
 msgstr ""
 "Ήρθε η ώρα να υπολογίσετε τους παράγοντες μερικής αποκρυπτογράφησής σας."
 
-#: src/web/clients/admin/elections.ml:1417
+#: src/web/clients/admin/elections.ml:1430
 msgid "Language"
 msgstr "Γλώσσα"
 
@@ -805,7 +805,7 @@ msgstr "Γλώσσα"
 msgid "Language for administrator interface:"
 msgstr "Γλώσσα διεπαφής διαχειριστή:"
 
-#: src/web/clients/admin/elections.ml:1424
+#: src/web/clients/admin/elections.ml:1437
 msgid "Language of metadata"
 msgstr "Γλώσσα μεταδεδομένων"
 
@@ -813,7 +813,7 @@ msgstr "Γλώσσα μεταδεδομένων"
 msgid "Language:"
 msgstr "Γλώσσα:"
 
-#: src/web/clients/admin/elections.ml:1438
+#: src/web/clients/admin/elections.ml:1451
 msgid "Language: "
 msgstr "Γλώσσα: "
 
@@ -821,15 +821,15 @@ msgstr "Γλώσσα: "
 msgid "Languages"
 msgstr "Γλώσσες"
 
-#: src/web/clients/admin/elections.ml:1447
+#: src/web/clients/admin/elections.ml:1460
 msgid "Languages of spontaneous e-mails"
 msgstr "Γλώσσες αυτόματων μηνυμάτων ηλεκτρονικού ταχυδρομείου"
 
-#: src/web/clients/admin/elections.ml:1423
+#: src/web/clients/admin/elections.ml:1436
 msgid "Languages:"
 msgstr "Γλώσσες:"
 
-#: src/web/clients/admin/elections.ml:1389
+#: src/web/clients/admin/elections.ml:1402
 msgid "Left to right"
 msgstr "Από αριστερά προς τα δεξιά"
 
@@ -842,15 +842,15 @@ msgstr "Σύνδεσμος προς αποστολή"
 msgid "Link to trustee interface"
 msgstr "Σύνδεσμος προς τη διεπαφή μέλους της εφορευτικής επιτροπής"
 
-#: src/web/clients/admin/questions.ml:702
+#: src/web/clients/admin/questions.ml:708
 msgid "List name:"
 msgstr "Όνομα λίστας:"
 
-#: src/web/clients/admin/elections.ml:1463
+#: src/web/clients/admin/elections.ml:1476
 msgid "List of available languages, with their code:"
 msgstr "Κατάλογος διαθέσιμων γλωσσών με τους κωδικούς τους:"
 
-#: src/web/clients/admin/questions.ml:354
+#: src/web/clients/admin/questions.ml:360
 msgid "Lists"
 msgstr "Λίστες"
 
@@ -871,11 +871,11 @@ msgstr "Σύνδεση:"
 msgid "Log out"
 msgstr "Αποσύνδεση"
 
-#: src/web/clients/admin/elections.ml:798
+#: src/web/clients/admin/elections.ml:811
 msgid "Login"
 msgstr "Σύνδεση"
 
-#: src/web/clients/admin/elections.ml:677
+#: src/web/clients/admin/elections.ml:690
 msgid "Logo:"
 msgstr "Λογότυπο:"
 
@@ -887,19 +887,19 @@ msgstr "Η κεντρική σελίδα της ψηφοφορίας θα ανο
 msgid "Management"
 msgstr "Διαχείριση"
 
-#: src/web/clients/admin/elections.ml:1878
+#: src/web/clients/admin/elections.ml:1891
 msgid "Management of credentials:"
 msgstr "Διαχείριση διαπιστευτηρίων:"
 
-#: src/web/clients/admin/questions.ml:410
+#: src/web/clients/admin/questions.ml:416
 msgid "Maximal number of choices to select"
 msgstr "Μέγιστος αριθμός επιλογών"
 
-#: src/web/clients/admin/questions.ml:403
+#: src/web/clients/admin/questions.ml:409
 msgid "Minimal number of choices to select"
 msgstr "Ελάχιστος αριθμός επιλογών"
 
-#: src/web/clients/admin/elections.ml:679
+#: src/web/clients/admin/elections.ml:692
 msgid "Miscellaneous:"
 msgstr "Διάφορα:"
 
@@ -925,7 +925,7 @@ msgstr "Οι πρόχειρες ψηφοφορίες μου"
 msgid "My running elections"
 msgstr "Οι ψηφοφορίες μου σε εξέλιξη"
 
-#: src/web/clients/admin/elections.ml:1772
+#: src/web/clients/admin/elections.ml:1785
 msgid "Name of the credential authority"
 msgstr "Όνομα της αρχής έκδοσης διαπιστευτηρίων"
 
@@ -937,20 +937,20 @@ msgstr "Όνομα: "
 msgid "Navigator's default"
 msgstr "Προεπιλογή του προγράμματος περιήγησης"
 
-#: src/web/clients/admin/questions.ml:861 src/web/clients/admin/questions.ml:850
+#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
 msgid "New answer"
 msgstr "Νέα απάντηση"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:764
-#. src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
+#. src/web/clients/admin/questions.ml:694
 msgid "New candidate"
 msgstr "Νέος υποψήφιος"
 
-#: src/web/clients/admin/questions.ml:578 src/web/clients/admin/questions.ml:561
+#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
 msgid "New grade"
 msgstr "Νέος βαθμός"
 
-#: src/web/clients/admin/questions.ml:787 src/web/clients/admin/questions.ml:688
+#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
 msgid "New list"
 msgstr "Νέα λίστα"
 
@@ -964,7 +964,7 @@ msgstr ""
 "Δεν έχουν οριστεί εξωτερικά μέλη της εφορευτικής επιτροπής. Επιβεβαιώνετε "
 "ότι εμπιστεύεστε τον διακομιστή για τη διασφάλιση του απορρήτου;"
 
-#: src/web/clients/admin/elections.ml:620
+#: src/web/clients/admin/elections.ml:626
 msgid "No logo set."
 msgstr "Δεν έχει οριστεί λογότυπο."
 
@@ -973,15 +973,15 @@ msgid "Nothing to show here. Try going to the Status tab."
 msgstr ""
 "Δεν υπάρχει τίποτα προς εμφάνιση εδώ. Δοκιμάστε την καρτέλα «Κατάσταση»."
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1864
 msgid "Number of credentials left: %d."
 msgstr "Αριθμός διαπιστευτηρίων που απομένουν: %d."
 
-#: src/web/clients/admin/questions.ml:447
+#: src/web/clients/admin/questions.ml:453
 msgid "Number of seats:"
 msgstr "Αριθμός εδρών:"
 
-#: src/web/clients/admin/elections.ml:972
+#: src/web/clients/admin/elections.ml:985
 msgid "Number of voters:"
 msgstr "Αριθμός ψηφοφόρων:"
 
@@ -1014,7 +1014,7 @@ msgstr ""
 "Μόλις ανοίξει η ψηφοφορία, πρέπει να ελέγξετε ότι συμφωνούν με όσα "
 "δημοσιεύει ο διακομιστής."
 
-#: src/web/clients/admin/elections.ml:2086
+#: src/web/clients/admin/elections.ml:2099
 msgid "Open"
 msgstr "Άνοιγμα"
 
@@ -1026,7 +1026,7 @@ msgstr "Άνοιγμα / Κλείσιμο"
 msgid "Open the link and follow the instructions."
 msgstr "Ανοίξτε τον σύνδεσμο και ακολουθήστε τις οδηγίες."
 
-#: src/web/clients/admin/elections.ml:1289
+#: src/web/clients/admin/elections.ml:1302
 msgid "Open: "
 msgstr "Άνοιγμα: "
 
@@ -1034,7 +1034,7 @@ msgstr "Άνοιγμα: "
 msgid "Operator interface:"
 msgstr "Διεπαφή χειριστή:"
 
-#: src/web/clients/admin/elections.ml:2005
+#: src/web/clients/admin/elections.ml:2018
 msgid "Other authentication modes:"
 msgstr "Άλλοι τρόποι ταυτοποίησης:"
 
@@ -1046,7 +1046,7 @@ msgstr "Μερική αποκρυπτογράφηση"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "Η υποβολή της μερικής αποκρυπτογράφησης απέτυχε απροσδόκητα!"
 
-#: src/web/clients/admin/elections.ml:1973
+#: src/web/clients/admin/elections.ml:1986
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "Κωδικός πρόσβασης που αποστέλλεται μέσω ηλεκτρονικού ταχυδρομείου κατά την "
@@ -1064,7 +1064,7 @@ msgstr "Επιλέξτε έναν κωδικό πρόσβασης: "
 msgid "Please choose a username: "
 msgstr "Επιλέξτε ένα όνομα χρήστη: "
 
-#: src/web/clients/admin/elections.ml:1826
+#: src/web/clients/admin/elections.ml:1839
 msgid "Please download "
 msgstr "Παρακαλούμε κατεβάστε "
 
@@ -1077,7 +1077,7 @@ msgstr "Παρακαλούμε εισαγάγετε "
 msgid "Please enter the code here:"
 msgstr "Εισαγάγετε τον κωδικό εδώ:"
 
-#: src/web/clients/admin/elections.ml:1082
+#: src/web/clients/admin/elections.ml:1095
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "Εισαγάγετε τα στοιχεία των ψηφοφόρων που θα προστεθούν, έναν ανά γραμμή (έως "
@@ -1088,7 +1088,7 @@ msgid "Please enter the verification code received by e-mail:"
 msgstr ""
 "Εισαγάγετε τον κωδικό επαλήθευσης που λάβατε μέσω ηλεκτρονικού ταχυδρομείου:"
 
-#: src/web/clients/admin/elections.ml:1889
+#: src/web/clients/admin/elections.ml:1902
 msgid "Please fill-in the voter list first."
 msgstr "Συμπληρώστε πρώτα τον κατάλογο ψηφοφόρων."
 
@@ -1120,7 +1120,7 @@ msgstr "Με την υποστήριξη του "
 msgid "Preview"
 msgstr "Προεπισκόπηση"
 
-#: src/web/clients/admin/questions.ml:1029
+#: src/web/clients/admin/questions.ml:1035
 msgid "Preview voter's interface"
 msgstr "Προεπισκόπηση διεπαφής ψηφοφόρου"
 
@@ -1149,11 +1149,11 @@ msgstr ""
 "Να προχωρήσουμε στο επόμενο βήμα; Ο κατάλογος των μελών της εφορευτικής "
 "επιτροπής θα οριστικοποιηθεί."
 
-#: src/web/clients/admin/questions.ml:901
+#: src/web/clients/admin/questions.ml:907
 msgid "Proposed answers:"
 msgstr "Προτεινόμενες απαντήσεις:"
 
-#: src/web/clients/admin/questions.ml:603
+#: src/web/clients/admin/questions.ml:609
 msgid "Proposed grades:"
 msgstr "Προτεινόμενοι βαθμοί:"
 
@@ -1171,23 +1171,23 @@ msgstr ""
 msgid "Public key registration succeeded!"
 msgstr "Η καταχώριση του δημόσιου κλειδιού ολοκληρώθηκε επιτυχώς!"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1529
 msgid "Public name of the administrator:"
 msgstr "Δημόσιο όνομα του διαχειριστή:"
 
-#: src/web/clients/admin/elections.ml:1509
+#: src/web/clients/admin/elections.ml:1522
 msgid "Public name of the administrator: "
 msgstr "Δημόσιο όνομα του διαχειριστή: "
 
-#: src/web/clients/admin/elections.ml:1311
+#: src/web/clients/admin/elections.ml:1324
 msgid "Publish: "
 msgstr "Δημοσίευση: "
 
-#: src/web/clients/admin/questions.ml:890
+#: src/web/clients/admin/questions.ml:896
 msgid "Question "
 msgstr "Ερώτηση "
 
-#: src/web/clients/admin/questions.ml:276
+#: src/web/clients/admin/questions.ml:277
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "Η ερώτηση #%d έχει υπερβολικά πολλές επιλογές· η ψηφοφορία θα αποτύχει!"
 
@@ -1195,15 +1195,15 @@ msgstr "Η ερώτηση #%d έχει υπερβολικά πολλές επι�
 msgid "Questions"
 msgstr "Ερωτήσεις"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1048
 msgid "Questions:"
 msgstr "Ερωτήσεις:"
 
-#: src/web/clients/admin/questions.ml:1063
+#: src/web/clients/admin/questions.ml:1069
 msgid "Questions (non editable):"
 msgstr "Ερωτήσεις (δεν επιδέχονται επεξεργασία):"
 
-#: src/web/clients/admin/elections.ml:2070
+#: src/web/clients/admin/elections.ml:2083
 msgid "Ready to create:"
 msgstr "Έτοιμη για δημιουργία:"
 
@@ -1247,11 +1247,11 @@ msgstr "Επαναφορά και επανεκκίνηση από την αρχ�
 msgid "Restricted mode"
 msgstr "Περιορισμένη λειτουργία"
 
-#: src/web/clients/admin/elections.ml:2237 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
 msgid "Results page"
 msgstr "Σελίδα αποτελεσμάτων"
 
-#: src/web/clients/admin/elections.ml:1390
+#: src/web/clients/admin/elections.ml:1403
 msgid "Right to left"
 msgstr "Από δεξιά προς τα αριστερά"
 
@@ -1259,7 +1259,7 @@ msgstr "Από δεξιά προς τα αριστερά"
 msgid "Running or finished elections:"
 msgstr "Ψηφοφορίες σε εξέλιξη ή ολοκληρωμένες:"
 
-#: src/web/clients/admin/questions.ml:513
+#: src/web/clients/admin/questions.ml:519
 msgid "STV method"
 msgstr "Μέθοδος ενιαίας μεταβιβάσιμης ψήφου (STV)"
 
@@ -1278,21 +1278,21 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "Αποθηκεύστε τα δύο παραπάνω αποτυπώματα."
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "Seal"
 msgstr "Σφράγιση"
 
-#: src/web/clients/admin/elections.ml:2149
+#: src/web/clients/admin/elections.ml:2162
 msgid "Sealing"
 msgstr "Σφράγιση"
 
-#: src/web/clients/admin/elections.ml:2155
+#: src/web/clients/admin/elections.ml:2168
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "Η σφράγιση σάς επιτρέπει να οριστικοποιήσετε ορισμένες ιδιότητες της "
 "ψηφοφορίας, όπως τις αυτόματες ημερομηνίες."
 
-#: src/web/clients/admin/elections.ml:2160
+#: src/web/clients/admin/elections.ml:2173
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "Οι ενέργειες σφράγισης και αποσφράγισης καταγράφονται και το αποτύπωμα του "
@@ -1307,7 +1307,7 @@ msgstr "Μυστικό κλειδί:"
 msgid "Security"
 msgstr "Ασφάλεια"
 
-#: src/web/clients/admin/questions.ml:351
+#: src/web/clients/admin/questions.ml:357
 msgid "Select propositions"
 msgstr "Επιλογή προτάσεων"
 
@@ -1319,7 +1319,7 @@ msgstr "Επιλογή αυτού του μέλους της εφορευτικ�
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr "Η επιλογή ταυτοποίησης CAS απαιτεί τον ορισμό έγκυρου διακομιστή CAS"
 
-#: src/web/clients/admin/elections.ml:1664
+#: src/web/clients/admin/elections.ml:1677
 msgid "Send an e-mail to the credential authority"
 msgstr ""
 "Αποστολή μηνύματος ηλεκτρονικού ταχυδρομείου στην αρχή έκδοσης "
@@ -1329,11 +1329,11 @@ msgstr ""
 msgid "Send link"
 msgstr "Αποστολή συνδέσμου"
 
-#: src/web/clients/admin/elections.ml:621
+#: src/web/clients/admin/elections.ml:631
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "Ορισμός λογοτύπου (.png, έως %d KB): "
 
-#: src/web/clients/admin/elections.ml:1708
+#: src/web/clients/admin/elections.ml:1721
 msgid "Set credential authority info"
 msgstr "Ορισμός στοιχείων αρχής έκδοσης διαπιστευτηρίων"
 
@@ -1345,7 +1345,7 @@ msgstr "Ο ορισμός της επιτροπής απέτυχε με κωδι
 msgid "Setup: "
 msgstr "Ρύθμιση: "
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1164
 msgid "Show only missing voters"
 msgstr "Εμφάνιση μόνο των ψηφοφόρων που δεν έχουν ψηφίσει"
 
@@ -1365,7 +1365,7 @@ msgstr "Παράλειψη"
 msgid "Skip all remaining trustees"
 msgstr "Παράλειψη όλων των υπόλοιπων μελών της εφορευτικής επιτροπής"
 
-#: src/web/clients/admin/elections.ml:1364
+#: src/web/clients/admin/elections.ml:1377
 msgid "Some language in the list is not available"
 msgstr "Κάποια γλώσσα στον κατάλογο δεν είναι διαθέσιμη"
 
@@ -1379,13 +1379,13 @@ msgstr ""
 "Κάποιος προσπαθεί να συνδέσει τη διεύθυνση ηλεκτρονικού ταχυδρομείου σας με "
 "έναν λογαριασμό στον διακομιστή Belenios μας."
 
-#: src/web/clients/admin/elections.ml:2060
+#: src/web/clients/admin/elections.ml:2073
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 "Υπάρχει πρόβλημα με τις ρυθμίσεις ταυτοποίησης των ψηφοφόρων! Μήπως ορίστηκε "
 "μη έγκυρος διακομιστής CAS;"
 
-#: src/web/clients/admin/questions.ml:352
+#: src/web/clients/admin/questions.ml:358
 msgid "Sort propositions"
 msgstr "Κατάταξη προτάσεων"
 
@@ -1471,7 +1471,7 @@ msgstr "Η δημιουργία του λογαριασμού "
 msgid "The account has been created."
 msgstr "Ο λογαριασμός δημιουργήθηκε."
 
-#: src/web/clients/admin/elections.ml:2244
+#: src/web/clients/admin/elections.ml:2257
 msgid "The archive can be downloaded at: "
 msgstr "Το αρχείο είναι διαθέσιμο για λήψη στη διεύθυνση: "
 
@@ -1491,7 +1491,7 @@ msgstr "Η αλλαγή "
 msgid "The election administrator"
 msgstr "Ο διαχειριστής της ψηφοφορίας"
 
-#: src/web/clients/admin/elections.ml:2123
+#: src/web/clients/admin/elections.ml:2136
 msgid "The election is not sealed."
 msgstr "Η ψηφοφορία δεν είναι σφραγισμένη."
 
@@ -1499,7 +1499,7 @@ msgstr "Η ψηφοφορία δεν είναι σφραγισμένη."
 msgid "The election result is already published!"
 msgstr "Το αποτέλεσμα της ψηφοφορίας έχει ήδη δημοσιευθεί!"
 
-#: src/web/clients/admin/elections.ml:608
+#: src/web/clients/admin/elections.ml:613
 msgid "The file is too large! It must be < %d KB."
 msgstr "Το αρχείο είναι πολύ μεγάλο! Πρέπει να είναι < %d KB."
 
@@ -1515,7 +1515,7 @@ msgstr "Το αποτύπωμα της ανάμειξής σας είναι:"
 msgid "The link to the election will be:"
 msgstr "Ο σύνδεσμος της ψηφοφορίας θα είναι:"
 
-#: src/web/clients/admin/questions.ml:267
+#: src/web/clients/admin/questions.ml:268
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "Το ελάχιστο της ερώτησης #%d είναι μεγαλύτερο από το μέγιστό της· η "
@@ -1552,11 +1552,11 @@ msgstr "Ο διακομιστής συμμετέχει πάντα ως μέλο�
 msgid "The shuffle has been successfully applied!"
 msgstr "Η ανάμειξη εφαρμόστηκε επιτυχώς!"
 
-#: src/web/clients/admin/elections.ml:2218
+#: src/web/clients/admin/elections.ml:2231
 msgid "The tally for this election has started."
 msgstr "Η καταμέτρηση για αυτή την ψηφοφορία έχει ξεκινήσει."
 
-#: src/web/clients/admin/elections.ml:1591
+#: src/web/clients/admin/elections.ml:1604
 msgid "The voter list is empty!"
 msgstr "Ο κατάλογος ψηφοφόρων είναι κενός!"
 
@@ -1566,11 +1566,11 @@ msgstr ""
 "Υποβλήθηκε αίτημα αλλαγής του κωδικού πρόσβασης του λογαριασμού σας στον "
 "διακομιστή Belenios μας."
 
-#: src/web/clients/admin/elections.ml:770 src/web/clients/admin/elections.ml:740
+#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
 msgid "There is an error in the voter list! (%s)"
 msgstr "Υπάρχει σφάλμα στον κατάλογο ψηφοφόρων! (%s)"
 
-#: src/web/clients/admin/elections.ml:745
+#: src/web/clients/admin/elections.ml:758
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "Υπάρχει μη αναμενόμενο συντακτικό σφάλμα στον κατάλογο ψηφοφόρων!"
 
@@ -1588,7 +1588,7 @@ msgstr "Δεν υπάρχει εφορευτική επιτροπή αυτή τ�
 msgid "This account does not exist"
 msgstr "Αυτός ο λογαριασμός δεν υπάρχει"
 
-#: src/web/clients/admin/elections.ml:1506
+#: src/web/clients/admin/elections.ml:1519
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr ""
 "Αυτά τα στοιχεία επικοινωνίας θα προστεθούν στα μηνύματα που αποστέλλονται "
@@ -1598,45 +1598,45 @@ msgstr ""
 msgid "This e-mail address is invalid!"
 msgstr "Αυτή η διεύθυνση ηλεκτρονικού ταχυδρομείου δεν είναι έγκυρη!"
 
-#: src/web/clients/admin/elections.ml:2226
+#: src/web/clients/admin/elections.ml:2239
 msgid "This election has been tallied"
 msgstr "Η καταμέτρηση αυτής της ψηφοφορίας έχει ολοκληρωθεί"
 
-#: src/web/clients/admin/elections.ml:2212
+#: src/web/clients/admin/elections.ml:2225
 msgid "This election is a draft."
 msgstr "Αυτή η ψηφοφορία είναι πρόχειρη."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is archived"
 msgstr "Αυτή η ψηφοφορία έχει αρχειοθετηθεί"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "This election is in shuffling phase."
 msgstr "Αυτή η ψηφοφορία βρίσκεται στο στάδιο της ανάμειξης."
 
-#: src/web/clients/admin/elections.ml:2214
+#: src/web/clients/admin/elections.ml:2227
 msgid "This election is running."
 msgstr "Αυτή η ψηφοφορία βρίσκεται σε εξέλιξη."
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "This election is sealed."
 msgstr "Αυτή η ψηφοφορία είναι σφραγισμένη."
 
-#: src/web/clients/admin/elections.ml:2186
+#: src/web/clients/admin/elections.ml:2199
 msgid "This election will be automatically archived after %s."
 msgstr "Αυτή η ψηφοφορία θα αρχειοθετηθεί αυτόματα μετά τις %s."
 
-#: src/web/clients/admin/elections.ml:2200
+#: src/web/clients/admin/elections.ml:2213
 msgid "This election will be automatically deleted after %s."
 msgstr "Αυτή η ψηφοφορία θα διαγραφεί αυτόματα μετά τις %s."
 
-#: src/web/clients/admin/elections.ml:1454
+#: src/web/clients/admin/elections.ml:1467
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "Πρόκειται για κατάλογο γλωσσών διαχωρισμένων με κενά, οι οποίες θα "
 "χρησιμοποιούνται στα μηνύματα που αποστέλλει ο διακομιστής."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1443
 msgid "This is the language of election title, description and questions."
 msgstr ""
 "Αυτή είναι η γλώσσα του τίτλου, της περιγραφής και των ερωτήσεων της "
@@ -1648,7 +1648,7 @@ msgstr ""
 "Αυτός ο κατάλογος πρέπει να είναι εκείνος που έχει εγκριθεί από την "
 "εφορευτική επιτροπή."
 
-#: src/web/clients/admin/elections.ml:1511
+#: src/web/clients/admin/elections.ml:1524
 msgid "This name will be published on the election result page."
 msgstr "Αυτό το όνομα θα δημοσιευθεί στη σελίδα αποτελεσμάτων της ψηφοφορίας."
 
@@ -1664,7 +1664,7 @@ msgstr "Λειτουργία κατωφλίου"
 msgid "Title"
 msgstr "Τίτλος"
 
-#: src/web/clients/admin/elections.ml:690 src/web/clients/admin/elections.ml:673
+#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
 msgid "Title:"
 msgstr "Τίτλος:"
 
@@ -1685,17 +1685,17 @@ msgstr "Για επιβεβαίωση, χρησιμοποιήστε τον πα�
 msgid "To use this site, you must accept our "
 msgstr "Για να χρησιμοποιήσετε αυτόν τον ιστότοπο, πρέπει να αποδεχτείτε τους "
 
-#: src/web/clients/admin/cache.ml:285
+#: src/web/clients/admin/cache.ml:298
 msgid "Too many errors while synchronizing with the server! State is probably inconsistent. You should reload the page now."
 msgstr ""
 "Πάρα πολλά σφάλματα κατά τον συγχρονισμό με τον διακομιστή! Η κατάσταση "
 "είναι πιθανώς ασυνεπής. Πρέπει να ανανεώσετε τη σελίδα τώρα."
 
-#: src/web/clients/admin/questions.ml:1001
+#: src/web/clients/admin/questions.ml:1007
 msgid "Total complexity:"
 msgstr "Συνολική πολυπλοκότητα:"
 
-#: src/web/clients/admin/elections.ml:984
+#: src/web/clients/admin/elections.ml:997
 msgid "Total weight:"
 msgstr "Συνολικό βάρος:"
 
@@ -1743,7 +1743,7 @@ msgstr "Δημόσιο όνομα μέλους της εφορευτικής ε�
 msgid "Trustee's public name "
 msgstr "Δημόσιο όνομα μέλους της εφορευτικής επιτροπής "
 
-#: src/web/clients/admin/questions.ml:894
+#: src/web/clients/admin/questions.ml:900
 msgid "Type of answer:"
 msgstr "Τύπος απάντησης:"
 
@@ -1760,15 +1760,15 @@ msgstr "Άγνωστη κατάσταση!"
 msgid "Unknown uuid"
 msgstr "Άγνωστο UUID"
 
-#: src/web/clients/admin/elections.ml:2122
+#: src/web/clients/admin/elections.ml:2135
 msgid "Unseal"
 msgstr "Αποσφράγιση"
 
-#: src/web/clients/admin/elections.ml:907
+#: src/web/clients/admin/elections.ml:920
 msgid "Upload voter file"
 msgstr "Μεταφόρτωση αρχείου ψηφοφόρων"
 
-#: src/web/clients/admin/elections.ml:1685
+#: src/web/clients/admin/elections.ml:1698
 msgid "Use an external server"
 msgstr "Χρήση εξωτερικού διακομιστή"
 
@@ -1784,24 +1784,24 @@ msgstr "Επικύρωση επιτροπής"
 msgid "Variation kind"
 msgstr "Είδος μεταβολής"
 
-#: src/web/clients/admin/elections.ml:1180
+#: src/web/clients/admin/elections.ml:1193
 msgid "View voter list"
 msgstr "Προβολή καταλόγου ψηφοφόρων"
 
-#: src/web/clients/admin/elections.ml:1143 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
 msgid "Voter list"
 msgstr "Κατάλογος ψηφοφόρων"
 
-#: src/web/clients/admin/elections.ml:1049
+#: src/web/clients/admin/elections.ml:1062
 msgid "Voter list (not editable):"
 msgstr "Κατάλογος ψηφοφόρων (δεν επιδέχεται επεξεργασία):"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1050
+#. src/web/clients/admin/elections.ml:1063
 msgid "Voter list:"
 msgstr "Κατάλογος ψηφοφόρων:"
 
-#: src/web/clients/admin/elections.ml:1173
+#: src/web/clients/admin/elections.ml:1186
 msgid "Voter list (not editable):"
 msgstr "Κατάλογος ψηφοφόρων (δεν επιδέχεται επεξεργασία):"
 
@@ -1809,12 +1809,12 @@ msgstr "Κατάλογος ψηφοφόρων (δεν επιδέχεται επ
 msgid "Voter's authentication"
 msgstr "Ταυτοποίηση ψηφοφόρου"
 
-#: src/web/clients/admin/elections.ml:2009
-#. src/web/clients/admin/elections.ml:1901
+#: src/web/clients/admin/elections.ml:2022
+#. src/web/clients/admin/elections.ml:1914
 msgid "Voter's authentication:"
 msgstr "Ταυτοποίηση ψηφοφόρου:"
 
-#: src/web/clients/admin/elections.ml:1138
+#: src/web/clients/admin/elections.ml:1151
 msgid "Voting records"
 msgstr "Αρχείο συμμετοχής"
 
@@ -1829,7 +1829,7 @@ msgstr ""
 msgid "Waiting for the other trustees..."
 msgstr "Αναμονή για τα υπόλοιπα μέλη της εφορευτικής επιτροπής..."
 
-#: src/web/clients/admin/elections.ml:870
+#: src/web/clients/admin/elections.ml:883
 msgid "Warning, this action is irreversible"
 msgstr "Προσοχή, αυτή η ενέργεια είναι μη αναστρέψιμη"
 
@@ -1839,7 +1839,7 @@ msgstr ""
 "Προσοχή, αυτή η ενέργεια θα διαγράψει τον τρέχοντα κατάλογο μελών της "
 "εφορευτικής επιτροπής"
 
-#: src/web/clients/admin/elections.ml:1055
+#: src/web/clients/admin/elections.ml:1068
 msgid "Warning:"
 msgstr "Προειδοποίηση:"
 
@@ -1851,17 +1851,17 @@ msgstr ""
 "Προσοχή: αυτός ο κωδικός ισχύει για 15 λεπτά και οι προηγούμενοι κωδικοί που "
 "στάλθηκαν σε αυτή τη διεύθυνση δεν ισχύουν πλέον."
 
-#: src/web/clients/admin/elections.ml:2071
+#: src/web/clients/admin/elections.ml:2084
 msgid "Warning: this is irreversible!"
 msgstr "Προσοχή: αυτή η ενέργεια είναι μη αναστρέψιμη!"
 
-#: src/web/clients/admin/elections.ml:1733
-#. src/web/clients/admin/elections.ml:1668
-#. src/web/clients/admin/elections.ml:1602
+#: src/web/clients/admin/elections.ml:1746
+#. src/web/clients/admin/elections.ml:1681
+#. src/web/clients/admin/elections.ml:1615
 msgid "Warning: this will freeze the voter list!"
 msgstr "Προσοχή: αυτή η ενέργεια θα οριστικοποιήσει τον κατάλογο ψηφοφόρων!"
 
-#: src/web/clients/admin/elections.ml:800
+#: src/web/clients/admin/elections.ml:813
 msgid "Weight"
 msgstr "Βάρος"
 
@@ -1975,7 +1975,7 @@ msgid "You will use it to send credentials to voters."
 msgstr ""
 "Θα το χρησιμοποιήσετε για την αποστολή διαπιστευτηρίων στους ψηφοφόρους."
 
-#: src/web/clients/admin/elections.ml:1064
+#: src/web/clients/admin/elections.ml:1077
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "Δεν θα μπορείτε να αλλάξετε τις διευθύνσεις ηλεκτρονικού ταχυδρομείου μετά "
@@ -2048,7 +2048,7 @@ msgstr "ως ψηφοφόρος για την ψηφοφορία %s."
 msgid "as an administrator."
 msgstr "ως διαχειριστής."
 
-#: src/web/clients/admin/elections.ml:762
+#: src/web/clients/admin/elections.ml:775
 msgid "bad voter: %s"
 msgstr "μη έγκυρος ψηφοφόρος: %s"
 
@@ -2064,11 +2064,11 @@ msgstr "επικοινωνήστε μαζί μας"
 msgid "done"
 msgstr "ολοκληρώθηκε"
 
-#: src/web/clients/admin/elections.ml:760
+#: src/web/clients/admin/elections.ml:773
 msgid "duplicate voter: %s"
 msgstr "διπλότυπος ψηφοφόρος: %s"
 
-#: src/web/clients/admin/elections.ml:844
+#: src/web/clients/admin/elections.ml:857
 msgid "empty list"
 msgstr "κενός κατάλογος"
 
@@ -2077,15 +2077,15 @@ msgstr "κενός κατάλογος"
 msgid "failed"
 msgstr "απέτυχε"
 
-#: src/web/clients/admin/elections.ml:1122
+#: src/web/clients/admin/elections.ml:1135
 msgid "from a file: "
 msgstr "από αρχείο: "
 
-#: src/web/clients/admin/elections.ml:885
+#: src/web/clients/admin/elections.ml:898
 msgid "from another election"
 msgstr "από άλλη ψηφοφορία"
 
-#: src/web/clients/admin/elections.ml:738
+#: src/web/clients/admin/elections.ml:751
 msgid "invalid identity: %s"
 msgstr "μη έγκυρα στοιχεία ταυτότητας: %s"
 
@@ -2142,7 +2142,7 @@ msgstr "ο κωδικός πρόσβασης είναι πολύ αδύναμο�
 msgid "the password starts or ends with a space"
 msgstr "ο κωδικός πρόσβασης αρχίζει ή τελειώνει με κενό"
 
-#: src/web/clients/admin/elections.ml:1821
+#: src/web/clients/admin/elections.ml:1834
 msgid "the private parts of the credentials"
 msgstr "τα ιδιωτικά μέρη των διαπιστευτηρίων"
 
@@ -2171,15 +2171,15 @@ msgstr "υπάρχει σφάλμα στη βάση δεδομένων"
 msgid "to access:"
 msgstr "για πρόσβαση:"
 
-#: src/web/clients/admin/elections.ml:765
+#: src/web/clients/admin/elections.ml:778
 msgid "total weight too big: %s/%s"
 msgstr "υπερβολικά μεγάλο συνολικό βάρος: %s/%s"
 
-#: src/web/clients/admin/elections.ml:861
+#: src/web/clients/admin/elections.ml:874
 msgid "typical use"
 msgstr "τυπική χρήση"
 
-#: src/web/clients/admin/elections.ml:801
+#: src/web/clients/admin/elections.ml:814
 msgid "voted?"
 msgstr "ψήφισε;"
 
@@ -2187,11 +2187,11 @@ msgstr "ψήφισε;"
 msgid "voter list"
 msgstr "κατάλογος ψηφοφόρων"
 
-#: src/web/clients/admin/elections.ml:863
+#: src/web/clients/admin/elections.ml:876
 msgid "when a login is needed, e.g. CAS"
 msgstr "όταν απαιτείται σύνδεση, π.χ. CAS"
 
-#: src/web/clients/admin/elections.ml:865
+#: src/web/clients/admin/elections.ml:878
 msgid "when some voters have several votes"
 msgstr "όταν ορισμένοι ψηφοφόροι διαθέτουν περισσότερες από μία ψήφους"
 
@@ -2199,7 +2199,7 @@ msgstr "όταν ορισμένοι ψηφοφόροι διαθέτουν περ
 msgid "yes"
 msgstr "ναι"
 
-#: src/web/clients/admin/elections.ml:1058
+#: src/web/clients/admin/elections.ml:1071
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr ""
 "πρέπει να βεβαιωθείτε ότι οι διευθύνσεις ηλεκτρονικού ταχυδρομείου είναι "
