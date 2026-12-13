@@ -30,6 +30,40 @@ let nb_voters =
   | n -> n
   | exception _ -> 1000
 
+let server_url = "http://127.0.0.1:8001/"
+let server_timeout = 60.
+
+let is_server_ready () =
+  Lwt.catch
+    (fun () ->
+      let url = Uri.of_string (server_url ^ "api/configuration") in
+      let* response, body = Cohttp_lwt_unix.Client.get url in
+      let* () = Cohttp_lwt.Body.drain_body body in
+      Lwt.return (Cohttp.Code.code_of_status response.status = 200))
+    (function Unix.Unix_error _ -> Lwt.return_false | e -> Lwt.reraise e)
+
+let wait_for_server (server : Lwt_process.process_none) =
+  let deadline = Unix.gettimeofday () +. server_timeout in
+  let rec loop () =
+    let* () = Lwt_unix.sleep 1. in
+    match server#state with
+    | Exited status ->
+        let r = match status with WEXITED r -> r | _ -> 127 in
+        let* () = Lwt_io.eprintlf "Starting server exited with %d" r in
+        exit 1
+    | Running ->
+        let* ready = is_server_ready () in
+        if ready then Lwt.return_unit
+        else if Unix.gettimeofday () > deadline then (
+          let* () =
+            Lwt_io.eprintlf "Server not ready after %.0f s" server_timeout
+          in
+          server#terminate;
+          exit 1)
+        else loop ()
+  in
+  loop ()
+
 let main () =
   let@ () = Common.wrap_main in
   let@ () = fun cont -> Lwt_main.run @@ cont () in
@@ -44,15 +78,7 @@ let main () =
           "BELENIOS_SENDMAIL=tests/sendmail_fake.sh demo/run-server.sh";
         |] )
   in
-  let* () = Lwt_unix.sleep 1. in
-  let* () =
-    match server#state with
-    | Running -> Lwt.return_unit
-    | Exited status ->
-        let r = match status with WEXITED r -> r | _ -> 127 in
-        let* () = Lwt_io.eprintlf "Starting server exited with %d" r in
-        exit 1
-  in
+  let* () = wait_for_server server in
   let* uuid =
     Lwt_process.pread
       ( self,
@@ -60,7 +86,7 @@ let main () =
           self;
           "setup";
           "--admin-login=admin";
-          "--url=http://127.0.0.1:8001/";
+          "--url=" ^ server_url;
           Printf.sprintf "--voters=%d" nb_voters;
           "--validate";
         |] )
@@ -77,7 +103,7 @@ let main () =
           self;
           "vote";
           credentials;
-          "--url=http://127.0.0.1:8001/";
+          "--url=" ^ server_url;
           uuid_flag;
           Printf.sprintf "--requests=%d" nb_voters;
           "--concurrency=10";
