@@ -1219,7 +1219,7 @@ msgid "Send passwords to voters"
 msgstr ""
 
 #: src/web/clients/admin/elections.ml:665
-msgid "Set a logo (.png, max. 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
 msgstr ""
 
 #: src/web/clients/admin/elections.ml:574 src/web/clients/admin/admin.ml:60
@@ -1371,7 +1371,7 @@ msgid "The election result is already published!"
 msgstr ""
 
 #: src/web/clients/admin/elections.ml:648
-msgid "The file is too large! It must be < 10 KB."
+msgid "The file is too large! It must be < %d KB."
 msgstr ""
 
 #: src/web/clients/trustee/decrypt.ml:153

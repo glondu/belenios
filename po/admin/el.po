@@ -1330,8 +1330,8 @@ msgid "Send link"
 msgstr "Αποστολή συνδέσμου"
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "Ορισμός λογοτύπου (.png, έως 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "Ορισμός λογοτύπου (.png, έως %d KB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1500,8 +1500,8 @@ msgid "The election result is already published!"
 msgstr "Το αποτέλεσμα της ψηφοφορίας έχει ήδη δημοσιευθεί!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "Το αρχείο είναι πολύ μεγάλο! Πρέπει να είναι < 10 KB."
+msgid "The file is too large! It must be < %d KB."
+msgstr "Το αρχείο είναι πολύ μεγάλο! Πρέπει να είναι < %d KB."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "

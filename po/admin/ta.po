@@ -1298,8 +1298,8 @@ msgid "Send link"
 msgstr ""
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "லோகோவை அமைக்கவும் (.png, அதிகபட்சம் 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "லோகோவை அமைக்கவும் (.png, அதிகபட்சம் %d KB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1466,8 +1466,8 @@ msgid "The election result is already published!"
 msgstr "தேர்தல் முடிவு ஏற்கனவே வெளியானது!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "கோப்பு மிகவும் பெரியது! இது <10 KB ஆக இருக்க வேண்டும்."
+msgid "The file is too large! It must be < %d KB."
+msgstr "கோப்பு மிகவும் பெரியது! இது <%d KB ஆக இருக்க வேண்டும்."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "

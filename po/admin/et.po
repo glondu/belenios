@@ -1317,8 +1317,8 @@ msgid "Send link"
 msgstr "Saada link"
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "Määra logo (.png, maks. 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "Määra logo (.png, maks. %d KB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1487,8 +1487,8 @@ msgid "The election result is already published!"
 msgstr "Valimistulemused on juba avaldatud!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "Fail on liiga suur! Selle suurus peab olema alla 10 KB."
+msgid "The file is too large! It must be < %d KB."
+msgstr "Fail on liiga suur! Selle suurus peab olema alla %d KB."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "

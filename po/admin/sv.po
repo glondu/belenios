@@ -1315,8 +1315,8 @@ msgid "Send link"
 msgstr "Skicka länken"
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "Ange en logotyp (.png, högst 10 kB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "Ange en logotyp (.png, högst %d kB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1484,8 +1484,8 @@ msgid "The election result is already published!"
 msgstr "Valresultatet har redan publicerats!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "Filen är för stor! Den får vara högst 10 kB."
+msgid "The file is too large! It must be < %d KB."
+msgstr "Filen är för stor! Den får vara högst %d kB."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "

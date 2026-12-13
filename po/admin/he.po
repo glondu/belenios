@@ -1292,8 +1292,8 @@ msgid "Send link"
 msgstr "שליחת הקישור"
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "הגדרת לוגו (.png, עד 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "הגדרת לוגו (.png, עד %d KB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1458,8 +1458,8 @@ msgid "The election result is already published!"
 msgstr "תוצאות הבחירות כבר פורסמו!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "הקובץ גדול מדי! עליו להיות קטן מ-10 קילובייט."
+msgid "The file is too large! It must be < %d KB."
+msgstr "הקובץ גדול מדי! עליו להיות קטן מ-%d קילובייט."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "

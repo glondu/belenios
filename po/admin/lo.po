@@ -1294,8 +1294,8 @@ msgid "Send link"
 msgstr "ສົ່ງລິ້ງ"
 
 #: src/web/clients/admin/elections.ml:621
-msgid "Set a logo (.png, max. 10 KB): "
-msgstr "ຕັ້ງຄ່າໂລໂກ້ (.png, ສູງສຸດ 10 KB): "
+msgid "Set a logo (.png, max. %d KB): "
+msgstr "ຕັ້ງຄ່າໂລໂກ້ (.png, ສູງສຸດ %d KB): "
 
 #: src/web/clients/admin/elections.ml:1708
 msgid "Set credential authority info"
@@ -1463,8 +1463,8 @@ msgid "The election result is already published!"
 msgstr "ຜົນການເລືອກຕັ້ງຖືກເຜີຍແຜ່ແລ້ວ!"
 
 #: src/web/clients/admin/elections.ml:608
-msgid "The file is too large! It must be < 10 KB."
-msgstr "ໄຟລ໌ໃຫຍ່ເກີນໄປ! ມັນຕ້ອງມີຂະໜາດໜ້ອຍກວ່າ 10 KB."
+msgid "The file is too large! It must be < %d KB."
+msgstr "ໄຟລ໌ໃຫຍ່ເກີນໄປ! ມັນຕ້ອງມີຂະໜາດໜ້ອຍກວ່າ %d KB."
 
 #: src/web/clients/trustee/decrypt.ml:119
 msgid "The fingerprint of the encrypted tally is "
