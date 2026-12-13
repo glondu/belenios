@@ -492,6 +492,46 @@ let handle_trustee ~token method_ body s (metadata : metadata)
       | _ -> method_not_allowed)
   | _ -> precondition_failed
 
+let handle_logo ~token method_ body s (metadata : metadata) =
+  let set_logo logo =
+    match metadata.sealed with
+    | Some true -> forbidden
+    | _ ->
+        let@ x, set = Storage.E.update s Metadata in
+        let* () =
+          match Lopt.get_value x with
+          | Some x -> set Value { x with logo }
+          | None -> assert false
+        in
+        ok
+  in
+  match method_ with
+  | `GET ->
+      let@ () = handle_generic_error in
+      let@ logo cont =
+        match metadata.logo with None -> not_found | Some x -> cont x
+      in
+      let@ content cont =
+        match Base64.decode logo with
+        | Ok x -> cont (String x)
+        | Error _ -> not_found
+      in
+      return_generic { mime = "image/png"; content }
+  | `PUT ->
+      let@ _ = with_administrator token metadata in
+      let@ () = handle_generic_error in
+      let@ logo = body.run Fun.id in
+      if String.length logo <= 10240 then
+        match Base64.encode logo with
+        | Ok x -> set_logo (Some x)
+        | Error _ -> bad_request
+      else request_entity_too_large
+  | `DELETE ->
+      let@ _ = with_administrator token metadata in
+      let@ () = handle_generic_error in
+      set_logo None
+  | _ -> method_not_allowed
+
 let dispatch_election ~token endpoint method_ body s (election : Election.t)
     (metadata : metadata) =
   let module W = (val election) in
@@ -676,45 +716,6 @@ let dispatch_election ~token endpoint method_ body s (election : Election.t)
           | Some x ->
               return_generic { mime = "application/zip"; content = Stream x }
           | None -> not_found)
-      | _ -> method_not_allowed)
-  | [ "logo" ] -> (
-      let set_logo logo =
-        match metadata.sealed with
-        | Some true -> forbidden
-        | _ ->
-            let@ x, set = Storage.E.update s Metadata in
-            let* () =
-              match Lopt.get_value x with
-              | Some x -> set Value { x with logo }
-              | None -> assert false
-            in
-            ok
-      in
-      match method_ with
-      | `GET ->
-          let@ () = handle_generic_error in
-          let@ logo cont =
-            match metadata.logo with None -> not_found | Some x -> cont x
-          in
-          let@ content cont =
-            match Base64.decode logo with
-            | Ok x -> cont (String x)
-            | Error _ -> not_found
-          in
-          return_generic { mime = "image/png"; content }
-      | `PUT ->
-          let@ _ = with_administrator token metadata in
-          let@ () = handle_generic_error in
-          let@ logo = body.run Fun.id in
-          if String.length logo <= 10240 then
-            match Base64.encode logo with
-            | Ok x -> set_logo (Some x)
-            | Error _ -> bad_request
-          else request_entity_too_large
-      | `DELETE ->
-          let@ _ = with_administrator token metadata in
-          let@ () = handle_generic_error in
-          set_logo None
       | _ -> method_not_allowed)
   | _ -> not_found
 
@@ -947,6 +948,11 @@ let dispatch ~token ~ifmatch endpoint method_ body =
             | Some x -> cont x
           in
           handle_trustee ~token method_ body s metadata election)
+  | [ uuid; "logo" ] ->
+      let@ uuid = Option.unwrap bad_request (Option.wrap Uuid.of_string uuid) in
+      let@ s = Storage.E.with_transaction uuid in
+      let* metadata = Web_persist.get_election_metadata s in
+      handle_logo ~token method_ body s metadata
   | uuid :: endpoint ->
       let@ uuid = Option.unwrap bad_request (Option.wrap Uuid.of_string uuid) in
       let@ s = Storage.E.with_transaction uuid in
