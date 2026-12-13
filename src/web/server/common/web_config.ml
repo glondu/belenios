@@ -43,6 +43,7 @@ let admin_home = ref None
 let success_snippet = ref None
 let source_file = ref "belenios.tar.gz"
 let logo = ref None
+let max_election_logo_size_kb = ref 10
 let favicon = ref None
 let sealing = ref None
 let maxmailsatonce = ref 1000

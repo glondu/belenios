@@ -133,6 +133,7 @@ type configuration = {
   languages : languages;
   election_sealing : bool;
   grace_period : bool;
+  max_election_logo_size_kb : int;
 }
 [@@deriving desc]
 

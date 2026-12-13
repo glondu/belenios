@@ -186,6 +186,7 @@ let get_configuration () =
     languages = Language.available;
     election_sealing = !Web_config.election_sealing;
     grace_period = !Web_config.grace_period;
+    max_election_logo_size_kb = !Web_config.max_election_logo_size_kb;
   }
 
 let get_account (a : account) (u : user) =

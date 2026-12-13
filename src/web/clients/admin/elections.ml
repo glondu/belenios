@@ -582,6 +582,9 @@ let title_content () =
         ~a:[ a_id "election_description_textarea" ]
         ~onchange ~cols:50 ~rows:5 draft.questions.description
     in
+    let* { max_election_logo_size_kb; _ } =
+      Cache.get_until_success Cache.config
+    in
     let div_logo =
       let uuid = get_current_uuid () in
       let src = !/((Api.election_logo uuid).path) in
@@ -605,7 +608,10 @@ let title_content () =
             match y.code with
             | 200 -> set_logo ()
             | 413 ->
-                alert @@ s_ "The file is too large! It must be < 10 KB.";
+                alert
+                @@ Printf.sprintf
+                     (f_ "The file is too large! It must be < %d KB.")
+                     max_election_logo_size_kb;
                 upload_logo ()
             | _ -> upload_logo ()
           in
@@ -618,7 +624,14 @@ let title_content () =
           (fun x -> Dom.appendChild logo_dom (Tyxml_js.To_dom.of_node x))
           [
             div [ txt @@ s_ "No logo set." ];
-            div [ txt @@ s_ "Set a logo (.png, max. 10 KB): "; file_elt ];
+            div
+              [
+                txt
+                @@ Printf.sprintf
+                     (f_ "Set a logo (.png, max. %d KB): ")
+                     max_election_logo_size_kb;
+                file_elt;
+              ];
           ]
       and onerror _ =
         upload_logo ();

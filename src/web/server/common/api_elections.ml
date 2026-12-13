@@ -521,7 +521,7 @@ let handle_logo ~token method_ body s (metadata : metadata) =
       let@ _ = with_administrator token metadata in
       let@ () = handle_generic_error in
       let@ logo = body.run Fun.id in
-      if String.length logo <= 10240 then
+      if String.length logo <= !Web_config.max_election_logo_size_kb * 1024 then
         match Base64.encode logo with
         | Ok x -> set_logo (Some x)
         | Error _ -> bad_request

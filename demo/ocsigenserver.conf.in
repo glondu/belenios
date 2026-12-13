@@ -84,6 +84,8 @@
         <source file="_SHAREDIR_/belenios.tar.gz"/>
         <extra-css file="_VARDIR_/extra.css"/>
         <logo file="_SHAREDIR_/static/placeholder.png" mime-type="image/png"/>
+        <!-- Maximum size of the logos set by administrators on their elections -->
+        <max-election-logo-size kb="10"/>
         <favicon file="_VARDIR_/favicon.ico" mime-type="image/png"/>
         <sealing file="demo/sealing.txt" mime-type="text/plain"/>
         <default-group group="Ed25519"/>

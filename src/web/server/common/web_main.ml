@@ -106,6 +106,8 @@ module Make () = struct
         Web_config.extra_css := file
     | Element ("logo", [ ("file", file); ("mime-type", mime_type) ], []) ->
         Web_config.logo := Some (file, mime_type)
+    | Element ("max-election-logo-size", [ ("kb", limit) ], []) ->
+        Web_config.max_election_logo_size_kb := int_of_string limit
     | Element ("favicon", [ ("file", file); ("mime-type", mime_type) ], []) ->
         Web_config.favicon := Some (file, mime_type)
     | Element ("sealing", [ ("file", file); ("mime-type", mime_type) ], []) ->

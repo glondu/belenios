@@ -43,6 +43,7 @@ val admin_home : string option ref
 val success_snippet : string option ref
 val source_file : string ref
 val logo : (string * string) option ref
+val max_election_logo_size_kb : int ref
 val favicon : (string * string) option ref
 val sealing : (string * string) option ref
 val maxmailsatonce : int ref
