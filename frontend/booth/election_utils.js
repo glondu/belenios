@@ -27,7 +27,7 @@ const detectQuestionType = (question) => {
       } else if (questionSubType == "PreferentialVoting") {
         if (!question.extra.hasOwnProperty("method")) {
           preciseErrorText = `This booth does not know how to render questions of type "${questionSubType}" and which have no "method" attribute.`;
-          throw preciseErrorText;
+          throw new Error(preciseErrorText);
         }
         const questionMethod = question.extra.method;
         if (questionMethod == "Schulze") {
@@ -36,10 +36,10 @@ const detectQuestionType = (question) => {
           return QuestionTypeEnum.PREFERENTIAL_VOTING_WITHOUT_EQUALITY;
         } else {
           preciseErrorText = `This booth does not know how to render questions of type "${questionSubType}" and which "method" attribute is "${questionMethod}".`;
-          throw preciseErrorText;
+          throw new Error(preciseErrorText);
         }
       } else {
-        throw preciseErrorText;
+        throw new Error(preciseErrorText);
       }
     } else {
       return QuestionTypeEnum.GENERIC;

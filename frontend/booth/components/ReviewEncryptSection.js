@@ -7,10 +7,9 @@ import LoadingSpinner from "./LoadingSpinner.js";
 
 function TranslatableReviewEncryptSection({
   electionObject = null,
-  electionModule = null,
   uncryptedBallot = [],
-  cryptedBallot = null,
-  smartBallotTracker = null,
+  cryptedBallot = null, // { ballot, tracker }
+  trackerAsDownload = null, // { filename, contents }
   onClickPrevious = null,
   onClickNext = null,
   draft = null,
@@ -25,13 +24,6 @@ function TranslatableReviewEncryptSection({
   const encryptedBallotId = "ballot";
   const encryptedBallotName = "encrypted_vote";
 
-  let tracker = {};
-  if (smartBallotTracker) {
-    tracker = belenios.formatTracker(
-      electionModule.current,
-      smartBallotTracker,
-    );
-  }
   const contentWhenBallotIsBeingEncrypted = e(
     "div",
     null,
@@ -70,7 +62,7 @@ function TranslatableReviewEncryptSection({
             id: smartBallotTrackerId,
             onClick: setBrowserSelectionToSmartBallotTracker,
           },
-          smartBallotTracker,
+          cryptedBallot?.tracker,
         ),
       ),
       e(
@@ -80,8 +72,8 @@ function TranslatableReviewEncryptSection({
         e(WhiteNiceButton, {
           tagName: "a",
           label: t("download_tracker_label"),
-          href: tracker.contents,
-          download: tracker.filename,
+          href: trackerAsDownload?.contents,
+          download: trackerAsDownload?.filename,
           style: {
             marginLeft: "5px",
           },
@@ -159,7 +151,7 @@ function TranslatableReviewEncryptSection({
       readOnly: "readonly",
       cols: "80",
       rows: "1",
-      value: cryptedBallot ? cryptedBallot : undefined,
+      value: cryptedBallot?.ballot,
     }),
   );
   return e(

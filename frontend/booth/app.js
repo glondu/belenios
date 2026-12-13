@@ -111,7 +111,7 @@ const alertError = (error) => alert("Error: " + error.message);
 function TranslatableVoteApp({
   uuid = null,
   votingCredential = null,
-  authState = null,
+  authState,
   draft,
   lang,
   t,
@@ -123,7 +123,7 @@ function TranslatableVoteApp({
   const [electionObject, setElectionObject] = React.useState(undefined);
   const [electionFingerprint, setElectionFingerprint] = React.useState("");
   const [credential, setCredential] = React.useState(votingCredential);
-  const electionModule = React.useRef(null);
+  const engine = React.useRef(null); // set when the election is loaded
   const [firstLoad, setFirstLoad] = React.useState(true);
   const [electionLoadingStatus, setElectionLoadingStatus] = React.useState(0); // 0: not yet loaded. 1: loaded with success. 2: loaded with error.
   const [electionLoadingErrorMessage, setElectionLoadingErrorMessage] =
@@ -132,38 +132,30 @@ function TranslatableVoteApp({
     React.useState(null);
   const [cryptedBallotBeforeReview, setCryptedBallotBeforeReview] =
     React.useState(null);
-  const [smartBallotTracker, setSmartBallotTracker] = React.useState(null);
   const [confirmation, setConfirmation] = React.useState(false);
 
   React.useEffect(() => {
     if (confirmation) {
       const container = document.getElementById("authentication-done");
       if (container) {
-        belenios.renderConfirmation(container, authState).catch(alertError);
+        engine.current
+          .renderConfirmation(container, authState)
+          .catch(alertError);
       }
     }
   }, [confirmation]);
 
-  const processElectionData = (inputElectionData) => {
-    const onfailure = (error) => {
-      setElectionLoadingErrorMessage(error);
-      setElectionLoadingStatus(2);
-    };
-    const onsuccess = () => {
-      setElectionData(inputElectionData);
-      try {
-        let election = new Election(inputElectionData);
-        setElectionObject(election);
-      } catch (error) {
-        onfailure(error);
-        return;
-      }
-      setElectionFingerprint(belenios.getFingerprint());
-      setElectionLoadingStatus(1);
-    };
-    belenios
-      .init({ root: relativeServerRootFolder, stateful: true })
-      .then(onsuccess, (error) => onfailure(error.message));
+  const processElection = async (rawElection) => {
+    await belenios.init({ root: relativeServerRootFolder });
+    const newEngine = belenios.createEngine();
+    newEngine.setElection(rawElection);
+    const inputElectionData = JSON.parse(rawElection);
+    const election = new Election(inputElectionData);
+    engine.current = newEngine;
+    setElectionData(inputElectionData);
+    setElectionObject(election);
+    setElectionFingerprint(newEngine.getFingerprint());
+    setElectionLoadingStatus(1);
   };
 
   const loadElectionDataFromUuid = (uuid, draft) => {
@@ -179,14 +171,11 @@ function TranslatableVoteApp({
             "Error: Could not load this election. Maybe no election exists with this identifier.",
           ); // TODO: should we localize this?
         } else {
-          return response.text().then((json) => {
-            belenios.setElection(json);
-            processElectionData(JSON.parse(json));
-          });
+          return response.text().then(processElection);
         }
       })
       .catch((error) => {
-        onfailure(`Error: Could not load this election (${error}).`);
+        onfailure(`Error: Could not load this election (${error.message}).`);
       });
   };
 
@@ -198,9 +187,8 @@ function TranslatableVoteApp({
 
   const changeCredential = (credential) => {
     setFirstLoad(false);
-    belenios.checkCredential(credential).then(
-      (voter) => {
-        electionModule.current = voter;
+    engine.current.setCredential(credential).then(
+      () => {
         setCredential(credential);
         setCurrentStep(2);
       },
@@ -218,15 +206,11 @@ function TranslatableVoteApp({
 
   if (!uuid && electionLoadingStatus == 0) {
     const onClickLoadFromParameters = (election_params) => {
-      let inputElectionData = null;
-      try {
-        inputElectionData = JSON.parse(election_params);
-        belenios.setElection(election_params);
-      } catch (e) {
-        alert(`Election parameters seem to be invalid. Parsing error: ${e}`);
-        return;
-      }
-      processElectionData(inputElectionData);
+      processElection(election_params).catch((error) => {
+        alert(
+          `Election parameters seem to be invalid. Parsing error: ${error.message}`,
+        );
+      });
     };
 
     const onClickLoadFromUuid = (uuid) => {
@@ -309,26 +293,16 @@ function TranslatableVoteApp({
               voterSelectedAnswersAsUncryptedBallot,
             );
             setCryptedBallotBeforeReview(null);
-            setSmartBallotTracker(null);
             setCurrentStep(3);
             setTimeout(function () {
-              belenios
-                .encryptBallot(
-                  electionModule.current,
-                  voterSelectedAnswersAsUncryptedBallot,
-                )
-                .then(
-                  ({ ballot, tracker }) => {
-                    setCryptedBallotBeforeReview(ballot);
-                    setSmartBallotTracker(tracker);
-                  },
-                  (error) => {
-                    alertError(error);
-                    // go back to the questions instead of waiting forever
-                    setUncryptedBallotBeforeReview(null);
-                    setCurrentStep(2);
-                  },
-                );
+              engine.current
+                .encryptBallot(voterSelectedAnswersAsUncryptedBallot)
+                .then(setCryptedBallotBeforeReview, (error) => {
+                  alertError(error);
+                  // go back to the questions instead of waiting forever
+                  setUncryptedBallotBeforeReview(null);
+                  setCurrentStep(2);
+                });
             }, 50);
           },
         }),
@@ -338,23 +312,20 @@ function TranslatableVoteApp({
         setCurrentStep(2);
         setUncryptedBallotBeforeReview(null);
         setCryptedBallotBeforeReview(null);
-        setSmartBallotTracker(null);
       };
       const onClickNext = () => {
         setCurrentStep(4);
-        belenios.submitBallot().then(
-          (redirected) => {
-            if (!redirected) {
-              setCurrentStep(5);
-              setConfirmation(true);
-            }
-          },
-          (error) => {
+        // if it succeeds, the voter is redirected to the authentication page
+        engine.current.submitBallot().catch((error) => {
+          if (error.code === "BALLOT_REJECTED") {
+            // the reason is shown by renderConfirmation
+            setCurrentStep(5);
+          } else {
             alertError(error);
-            // go back to the review instead of waiting forever
+            // go back to the review, so that the voter can try again
             setCurrentStep(3);
-          },
-        );
+          }
+        });
       };
       return e(
         VotePage,
@@ -367,10 +338,9 @@ function TranslatableVoteApp({
           lang,
           dir,
           electionObject,
-          electionModule,
           uncryptedBallot: uncryptedBallotBeforeReview,
           cryptedBallot: cryptedBallotBeforeReview,
-          smartBallotTracker,
+          trackerAsDownload: engine.current.getTrackerAsDownload(),
           onClickPrevious,
           onClickNext,
           draft,
