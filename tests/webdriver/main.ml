@@ -247,6 +247,26 @@ let scenario admin logo questions nvoters trustees registrar auth =
   close_in Config.emails;
   Lwt.return_unit
 
+(* Commands are run in the background: wait until they are ready before
+   using them. *)
+let wait_for_url ~what url =
+  let url = Uri.of_string url in
+  let@ () = Webdriver.poll ~timeout:60. ~what in
+  Lwt.catch
+    (fun () ->
+      let* response, body = Cohttp_lwt_unix.Client.get url in
+      let* () = Cohttp_lwt.Body.drain_body body in
+      match Cohttp.Code.code_of_status response.status with
+      | 200 -> Lwt.return_some ()
+      | _ -> Lwt.return_none)
+    (function Unix.Unix_error _ -> Lwt.return_none | e -> Lwt.reraise e)
+
+let wait_for_server () =
+  wait_for_url ~what:"the server" (Config.belenios ^ "/api/configuration")
+
+let wait_for_webdriver () =
+  wait_for_url ~what:"the webdriver" (Config.webdriver ^ "/status")
+
 let with_cmd cmd f =
   Printf.printf "Running: %s\n%!" cmd;
   let p =
@@ -289,6 +309,7 @@ let rec main = function
   | "tmpdir" :: dir :: xs ->
       Printf.printf "Setting tmpdir to %s\n%!" dir;
       Config.tmpdir := Some dir;
+      let* () = wait_for_server () in
       let* () = monitor `Make_reference in
       main xs
   | "run" :: cmd :: xs -> with_cmd cmd (fun () -> main xs)
@@ -303,6 +324,8 @@ let rec main = function
       let trustees = trustees_of_string trustees in
       let registrar = registrar_of_string registrar in
       let auth = auth_of_string auth in
+      let* () = wait_for_server () in
+      let* () = wait_for_webdriver () in
       let* () =
         try_scenario Config.retries (fun () ->
             scenario admin logo questions nvoters trustees registrar auth)

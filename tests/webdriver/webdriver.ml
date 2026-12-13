@@ -56,8 +56,8 @@ exception Error of string * int * string
 let settle_timeout = 30.
 let poll_interval = 0.1
 
-let poll ~what f =
-  let deadline = Unix.gettimeofday () +. settle_timeout in
+let poll ?(timeout = settle_timeout) ~what f =
+  let deadline = Unix.gettimeofday () +. timeout in
   let rec loop () =
     let* x = f () in
     match x with
