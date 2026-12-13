@@ -36,6 +36,7 @@ class webdriver : session -> object
   method click : element -> unit Lwt.t
   method clear : element -> unit Lwt.t
   method send_keys : element -> string -> unit Lwt.t
+  method send_file : element -> string -> unit Lwt.t
   method get_windows : window list Lwt.t
   method switch_to_window : window -> unit Lwt.t
   method maximize_window : unit Lwt.t
@@ -60,6 +61,7 @@ class helpers : session -> object
   method click_on : selector:string -> unit Lwt.t
   method click_on_last_button : unit Lwt.t
   method scrollIntoView : string -> unit Lwt.t
+  method wait_for_image : selector:string -> unit Lwt.t
 end
 
 val with_session :

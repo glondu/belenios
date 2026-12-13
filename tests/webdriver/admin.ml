@@ -51,6 +51,7 @@ type external_registrar = { server : string; operator : string }
 type registrar = { name : string; ext : external_registrar option }
 
 type config = {
+  logo : string option;
   questions : question list;
   voters : string list;
   trustees : trustees;
@@ -157,6 +158,16 @@ module Make (Config : CONFIG) = struct
     let* () = session#click_on ~selector:"#tab_title" in
     let* () = session#fill_with ~selector:"#election_name_textarea" name in
     session#fill_with ~selector:"#election_description_textarea" description
+
+  let set_logo (session : Webdriver.helpers) logo =
+    Printf.printf "    Setting logo...\n%!";
+    let* () = session#click_on ~selector:"#tab_title" in
+    let* () =
+      let@ e = session#with_single_element ~selector:"input[type=file]" () in
+      let* () = session#send_file e (Filename.concat (Sys.getcwd ()) logo) in
+      session#implicit_wait
+    in
+    session#wait_for_image ~selector:"img[alt='election logo']"
 
   let force_fill_with (session : Webdriver.helpers) ~selector text =
     let* () =
@@ -615,6 +626,11 @@ module Make (Config : CONFIG) = struct
       let* () =
         set_name_and_description session ~name:"Test election"
           ~description:"Automatic test election"
+      in
+      let* () =
+        match config.logo with
+        | None -> Lwt.return_unit
+        | Some logo -> set_logo session logo
       in
       let* () = set_questions session in
       let* () = set_voters session config.voters in

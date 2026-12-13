@@ -48,6 +48,7 @@ type external_registrar = { server : string; operator : string }
 type registrar = { name : string; ext : external_registrar option }
 
 type config = {
+  logo : string option;  (** path to an image *)
   questions : question list;
   voters : string list;
   trustees : trustees;

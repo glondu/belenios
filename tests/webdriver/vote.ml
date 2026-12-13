@@ -209,11 +209,19 @@ module Make (Config : CONFIG) = struct
                  "Lists questions need at least 2 lists, and 2 candidates in \
                   the second one")
 
+  let check_logo (session : Webdriver.helpers) =
+    match config.logo with
+    | None -> Lwt.return_unit
+    | Some _ -> session#wait_for_image ~selector:"#election_logo img"
+
   let submit_ballot (session : Webdriver.helpers) ~credential =
     let url = Printf.sprintf "%s/election#%s" belenios election_id in
     let* () = session#navigate_to url in
+    let* () = check_logo session in
     let* () = session#click_on ~selector:"#start" in
     let* () = session#fill_with ~selector:"#credential" credential in
+    (* now in the booth, which is another page *)
+    let* () = check_logo session in
     let* () = session#click_on ~selector:".input-credential-section__button" in
     let* () =
       Lwt_list.iteri_s (fun i q -> answer_question session i q) config.questions

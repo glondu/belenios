@@ -108,6 +108,12 @@ let questions_of_string = function
       ]
   | _ -> invalid_arg "questions_of_string"
 
+(* One scenario with a logo is enough. Any image that fits the limits
+   will do. *)
+let logo_of_string = function
+  | "two" -> Some "src/web/static/avatar.png"
+  | _ -> None
+
 let is_simple = function Admin.Select _ -> true | _ -> false
 
 let trustees : Admin.trustee list =
@@ -188,12 +194,12 @@ let monitor x =
       | WEXITED 0 -> Lwt.return_unit
       | _ -> failwith "monitoring failed")
 
-let scenario admin questions nvoters trustees registrar auth =
+let scenario admin logo questions nvoters trustees registrar auth =
   let voters = make_voters nvoters in
   let module Config = struct
     include Config
 
-    let config = Admin.{ questions; voters; trustees; registrar; auth }
+    let config = Admin.{ logo; questions; voters; trustees; registrar; auth }
     let admin = admin
     let emails = open_in_gen [ Open_creat ] 0o644 email_file
   end in
@@ -291,6 +297,7 @@ let rec main = function
       Printf.printf "Running: scenario %s %s %s %s %s %s\n%!" admin questions
         nvoters trustees registrar auth;
       let admin = admin_of_string admin in
+      let logo = logo_of_string questions in
       let questions = questions_of_string questions in
       let nvoters = int_of_string nvoters in
       let trustees = trustees_of_string trustees in
@@ -298,7 +305,7 @@ let rec main = function
       let auth = auth_of_string auth in
       let* () =
         try_scenario Config.retries (fun () ->
-            scenario admin questions nvoters trustees registrar auth)
+            scenario admin logo questions nvoters trustees registrar auth)
       in
       main xs
   | [] -> Lwt.return_unit

@@ -144,6 +144,19 @@ class webdriver { implicit_timeout; prefix; session } =
     let* _ = handle_reply action x in
     Lwt.return_unit
   in
+  let send_text elementId text =
+    let body =
+      `Assoc [ ("text", `String text) ]
+      |> Yojson.Safe.to_string |> Cohttp_lwt.Body.of_string
+    in
+    let url =
+      Printf.sprintf "%s/session/%s/element/%s/value" prefix session elementId
+      |> Uri.of_string
+    in
+    let* x = Cohttp_lwt_unix.Client.post ~chunked ~headers ~body url in
+    let* _ = handle_reply "send_keys" x in
+    Lwt.return_unit
+  in
   let alert_present () =
     let url =
       Printf.sprintf "%s/session/%s/alert/text" prefix session |> Uri.of_string
@@ -266,17 +279,11 @@ class webdriver { implicit_timeout; prefix; session } =
     method clear = element_action "clear"
 
     method send_keys elementId text =
-      let body =
-        `Assoc [ ("text", `String (encode_for_send_keys text)) ]
-        |> Yojson.Safe.to_string |> Cohttp_lwt.Body.of_string
-      in
-      let url =
-        Printf.sprintf "%s/session/%s/element/%s/value" prefix session elementId
-        |> Uri.of_string
-      in
-      let* x = Cohttp_lwt_unix.Client.post ~chunked ~headers ~body url in
-      let* _ = handle_reply "send_keys" x in
-      Lwt.return_unit
+      send_text elementId (encode_for_send_keys text)
+
+    (* Select a file in a file input. The path must be absolute, and sent
+       as is. *)
+    method send_file elementId path = send_text elementId path
 
     method get_windows =
       let url =
@@ -406,6 +413,19 @@ return true;|}
       match x with
       | Some (`Bool true) -> Lwt.return_unit
       | _ -> Printf.ksprintf failwith "could not scroll #%s into view" id
+
+    (* Wait until there is an image and it has been successfully loaded *)
+    method wait_for_image ~selector =
+      let script =
+        {|const target = document.querySelector(arguments[0]);
+return !!target && target.complete && target.naturalWidth > 0;|}
+      in
+      let args = [ `String selector ] in
+      poll ~what:(Printf.sprintf "image %s" selector) (fun () ->
+          let* x = self#execute ~script ~args in
+          match x with
+          | Some (`Bool true) -> Lwt.return_some ()
+          | _ -> Lwt.return_none)
   end
 
 let with_session ?(implicit_timeout = 500) ~headless ~url () f =
