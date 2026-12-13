@@ -20,8 +20,8 @@
  (name belenios-platform-js)
  (synopsis "JavaScript implementation of the Belenios platform")
  (depends
-  (js_of_ocaml (>= 4.0.0))
-  (js_of_ocaml-ppx (>= 4.0.0))))
+  (js_of_ocaml (>= 6.5.0))
+  (js_of_ocaml-ppx (>= 6.5.0))))
 
 (package
  (name belenios-platform)
@@ -50,7 +50,7 @@
   (belenios-lib (= :version))
   (lwt (>= 5.6.1))
   (calendar (>= 2.04))
-  (eliom (>= 10.0.0))
+  (eliom (>= 13.0.0))
   (ocamlnet (>= 4.1.9-1))))
 
 (package
