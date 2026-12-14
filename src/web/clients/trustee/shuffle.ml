@@ -119,7 +119,7 @@ let shuffle uuid ~token =
       div
         [
           txt @@ s_ "Please wait… ";
-          img ~src:"encrypting.gif" ~alt:(s_ "Please wait…") ();
+          img ~src:!!"static/encrypting.gif" ~alt:(s_ "Please wait…") ();
         ]
       |> Tyxml_js.To_dom.of_div
     in
