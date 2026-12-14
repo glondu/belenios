@@ -417,8 +417,8 @@ function TranslatableAllQuestionsWithPagination(props) {
             question_index: current_question_index,
             alert_id: "shouldSelectMoreCandidates",
             candidates_indexes: undefined,
-            alert_text: t("alert_question_constraint_no_less_than_min", {
-              count: current_question_data.min,
+            alert_text: t("alert_too_few_answers_minimum_is_x", {
+              min: current_question_data.min,
             }),
           });
           user_vote_to_question_is_valid = false;
@@ -429,8 +429,8 @@ function TranslatableAllQuestionsWithPagination(props) {
             question_index: current_question_index,
             alert_id: "shouldSelectLessCandidates",
             candidates_indexes: all_selected_answers_indexes,
-            alert_text: t("alert_question_constraint_no_more_than_max", {
-              count: current_question_data.max,
+            alert_text: t("alert_too_many_answers_maximum_is_x", {
+              max: current_question_data.max,
             }),
           });
           user_vote_to_question_is_valid = false;
@@ -449,8 +449,8 @@ function TranslatableAllQuestionsWithPagination(props) {
           question_index: current_question_index,
           alert_id: "shouldSelectMoreCandidates",
           candidates_indexes: undefined,
-          alert_text: t("alert_question_constraint_no_less_than_min", {
-            count: 1,
+          alert_text: t("alert_too_few_answers_minimum_is_x", {
+            min: 1,
           }),
         });
         user_vote_to_question_is_valid = false;

@@ -80,11 +80,13 @@ function TranslatableQuestionWithVotableAnswers({
       classic_question_subtype = "radio";
     }
     if (minimumAnswers === maximumAnswers) {
-      description = t("ask_to_select_x_answers", { count: minimumAnswers });
+      description = t("number_of_answers_to_select_is_x", {
+        number: minimumAnswers,
+      });
     } else {
-      description = t("ask_to_select_between_x_and_y_answers", {
+      description = t("number_of_answers_to_select_is_between_x_and_y", {
         min: minimumAnswers,
-        count: maximumAnswers,
+        max: maximumAnswers,
       });
     }
     rendered_answers = e(TranslatableClassicVoteCandidatesList, {
