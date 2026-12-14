@@ -8,7 +8,7 @@ set -eo pipefail
 export BELENIOS_USE_URANDOM=1
 
 ROOT="$(realpath "$(dirname "$0")/../..")"
-JSLIB="$ROOT/_build/default/src/web/static/belenios_jslib.js"
+JSLIB="$ROOT/_build/default/src/web/clients/jslib/belenios_jslib.bc.js"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 

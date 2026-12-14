@@ -7,6 +7,7 @@
 
 (install
  (files
+  (credauth.bc.js as static/credauth.js)
   (credauth.html as apps/credauth.html))
  (section share)
  (package belenios-server))

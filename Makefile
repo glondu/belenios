@@ -48,7 +48,7 @@ check:
 	dune runtest
 	$(MAKE) build-debug-tool
 	$(MAKE) -C tests/tool check
-	dune build src/web/static/belenios_jslib.js
+	dune build src/web/clients/jslib/belenios_jslib.bc.js
 	tests/jslib/check.sh
 	dune build tests/serialization/roundtrip.exe
 	tests/serialization/check-archives.sh tests/tool/data/*/*.bel

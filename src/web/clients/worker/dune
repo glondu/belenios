@@ -4,3 +4,9 @@
  (libraries belenios-platform-js belenios-lib belenios_worker_messages)
  (preprocess
   (pps ppx_desc js_of_ocaml-ppx)))
+
+(install
+ (files
+  (belenios_worker.bc.js as static/belenios_worker.js))
+ (section share)
+ (package belenios-server))

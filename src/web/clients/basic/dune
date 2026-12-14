@@ -7,6 +7,7 @@
 
 (install
  (files
+  (admin_basic.bc.js as static/admin_basic.js)
   (admin_basic.html as static/admin_basic.html))
  (section share)
  (package belenios-server))

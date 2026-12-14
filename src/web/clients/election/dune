@@ -7,6 +7,7 @@
 
 (install
  (files
+  (main.bc.js as static/election.js)
   (election.html as apps/election.html))
  (section share)
  (package belenios-server))

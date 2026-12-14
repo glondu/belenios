@@ -7,6 +7,7 @@
 
 (install
  (files
+  (trustee.bc.js as static/trustee.js)
   (trustee.html as apps/trustee.html))
  (section share)
  (package belenios-server))

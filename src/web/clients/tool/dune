@@ -1,6 +1,8 @@
 (install
  (files
-  (belenios-tool.html as static/belenios-tool.html))
+  (belenios-tool.html as static/belenios-tool.html)
+  (tool_js.bc.js as static/tool_js.js)
+  (tool_js_fingerprint.bc.js as static/tool_js_fingerprint.js))
  (section share)
  (package belenios-server))
 

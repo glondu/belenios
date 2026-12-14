@@ -4,3 +4,9 @@
  (libraries belenios_js)
  (preprocess
   (pps ppx_desc js_of_ocaml-ppx)))
+
+(install
+ (files
+  (belenios_jslib.bc.js as static/belenios_jslib.js))
+ (section share)
+ (package belenios-server))
