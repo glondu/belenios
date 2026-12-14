@@ -81,8 +81,8 @@ let make_progress current =
       (Input_credential, s_ "Input credential");
       (Answer_questions, s_ "Answer to questions");
       (Review_and_encrypt, s_ "Review and encrypt");
-      (Authenticate, s_ "Authenticate");
-      (Confirm, s_ "Confirm");
+      (Authenticate, s_ "Authentication");
+      (Confirm, s_ "Confirmation");
     ]
   in
   let last = List.length steps - 1 in
