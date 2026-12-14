@@ -57,7 +57,7 @@ msgstr " ont été compté(s)."
 
 #: src/web/server/common/pages_common.ml:551
 msgid " in the following box: "
-msgstr " dans la boîte suivante : "
+msgstr " dans la boîte suivante : "
 
 #: src/web/common/pages_common.ml:253
 msgid " is rejected, because "
@@ -75,7 +75,7 @@ msgstr "%d bulletin(s) non valide(s)"
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
 "%d des %d autorités de déchiffrement suivantes [clés publiques] sont "
-"nécessaires pour déchiffrer le résultat :"
+"nécessaires pour déchiffrer le résultat :"
 
 #: src/web/clients/election/home.ml:376 src/web/clients/election/home.ml:345
 msgid "%d valid (non-blank) ballot(s)"
@@ -156,7 +156,7 @@ msgstr ""
 
 #: src/web/clients/election/advanced.ml:108
 msgid "Alternatively, you can also upload a file containing your ballot:"
-msgstr "Vous pouvez également téléverser un fichier contenant votre bulletin :"
+msgstr "Vous pouvez également téléverser un fichier contenant votre bulletin :"
 
 #: src/web/server/common/mails_voter.ml:283
 msgid "Alternatively, you can follow the link:"
@@ -210,11 +210,11 @@ msgstr "Retour à la page d'accueil de l'élection"
 
 #: src/web/server/common/pages_common.ml:527
 msgid "Bad e-mail address!"
-msgstr "Mauvaise adresse courriel !"
+msgstr "Mauvaise adresse courriel !"
 
 #: src/web/server/common/pages_common.ml:526
 msgid "Bad security code!"
-msgstr "Mauvais code de sécurité !"
+msgstr "Mauvais code de sécurité !"
 
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
@@ -226,7 +226,7 @@ msgstr "Vote blanc"
 
 #: src/web/clients/election/advanced.ml:145
 msgid "Booths available on this server:"
-msgstr "Isoloirs disponibles sur ce serveur :"
+msgstr "Isoloirs disponibles sur ce serveur :"
 
 #: src/web/clients/common/secondary_ui.ml:73
 msgid "By using this site, you accept our "
@@ -250,7 +250,7 @@ msgstr "Calculer l'empreinte"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:35
 msgid "Computed fingerprint:"
-msgstr "Empreinte calculée :"
+msgstr "Empreinte calculée :"
 
 #: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
@@ -258,7 +258,7 @@ msgstr "Confirmer"
 
 #: src/web/clients/jslib/belenios_jslib.ml:147
 msgid "Could not get server configuration!"
-msgstr "N'a pas pu récupérer la configuration du serveur !"
+msgstr "N'a pas pu récupérer la configuration du serveur !"
 
 #: src/web/clients/election/home.ml:224
 msgid "Credentials authority"
@@ -313,7 +313,7 @@ msgstr "Erreur lors du chargement des bulletins !"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:83
 msgid "Expected fingerprint:"
-msgstr "Empreinte attendue :"
+msgstr "Empreinte attendue :"
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
@@ -321,7 +321,7 @@ msgstr "ÉCHEC !"
 
 #: src/web/clients/election/advanced.ml:112
 msgid "File:"
-msgstr "Fichier :"
+msgstr "Fichier :"
 
 #: src/web/clients/election/home.ml:288
 msgid "Final fingerprint"
@@ -382,7 +382,7 @@ msgstr "résultat JSON"
 
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
-msgstr "Langue :"
+msgstr "Langue :"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -458,7 +458,7 @@ msgstr ""
 #: src/web/clients/election/advanced.ml:69
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr ""
-"Veuillez coller votre bulletin chiffré au format JSON dans la zone suivante :"
+"Veuillez coller votre bulletin chiffré au format JSON dans la zone suivante :"
 
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
@@ -571,7 +571,7 @@ msgstr "Les vainqueurs au sens de Schulze sont :"
 
 #: src/web/clients/election/home.ml:499
 msgid "The Single Transferable Vote winners are:"
-msgstr "Les gagnants selon la méthode Single Transferable Vote sont :"
+msgstr "Les gagnants selon la méthode Single Transferable Vote sont :"
 
 #: src/web/clients/election/home.ml:710
 msgid "The election is being prepared. Please come back later."
@@ -587,11 +587,11 @@ msgstr "L'élection va fermer à %s (temps restant : %s)."
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:47
 msgid "The fingerprints differ!"
-msgstr "Les empreintes diffèrent !"
+msgstr "Les empreintes diffèrent !"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:46
 msgid "The fingerprints match!"
-msgstr "Les empreintes correspondent !"
+msgstr "Les empreintes correspondent !"
 
 #: src/web/clients/election/home.ml:583
 msgid "The raw results can be viewed in the "
@@ -643,13 +643,13 @@ msgstr "Pour obtenir plus d'informations, veuillez contacter :"
 
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
-msgstr "Nombre total de voix pour les bulletins acceptés :"
+msgstr "Nombre total de voix pour les bulletins acceptés :"
 
 #: src/web/clients/election/home.ml:262
 msgid "Trustees shuffled the ballots in the following order:"
 msgstr ""
 "Les autorités de confiance suivantes ont successivement procédé au mélange "
-"des bulletins :"
+"des bulletins :"
 
 #: src/web/clients/election/home.ml:627
 msgid "Unsupported question type"
@@ -680,7 +680,7 @@ msgstr "Attention :"
 #: src/web/server/common/mails_voter.ml:292
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
-"Attention : ce code est valable pendant 15 minutes, et les codes précédents "
+"Attention : ce code est valable pendant 15 minutes, et les codes précédents "
 "envoyés à cette adresse ne sont plus valables."
 
 #: src/web/server/common/mails_voter.ml:104
@@ -720,7 +720,7 @@ msgstr "Vous êtes enregistré(e) en tant qu'électeur(trice) pour l'élection"
 
 #: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
-msgstr "Vous n'avez pas le droit d'accéder à cette page !"
+msgstr "Vous n'avez pas le droit d'accéder à cette page !"
 
 #: src/web/server/common/pages_common.ml:439
 msgid "You can "
@@ -794,7 +794,7 @@ msgstr "Votre vote pour l'élection %s"
 
 #: src/web/server/common/pages_voter.ml:68
 msgid "Your vote was not recorded!"
-msgstr "Votre vote n'a pas été enregistré !"
+msgstr "Votre vote n'a pas été enregistré !"
 
 #: src/web/server/common/mails_voter.ml:219 src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
