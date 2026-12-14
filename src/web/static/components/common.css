@@ -18,11 +18,6 @@
   cursor: pointer;
 }
 
-.draggable,
-.draggable:hover {
-  cursor: move;
-}
-
 :root {
   --font-light: #f8fafc;
   --font-dark: #0f172a;

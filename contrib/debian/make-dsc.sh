@@ -80,9 +80,6 @@ cat > debian/rules <<EOF
 	dh \$@ --with ocaml
 
 override_dh_auto_build:
-	if [ -d /var/cache/belenios-npm ]; then \
-	  export BELENIOS_NPM_OFFLINE_CACHE=/var/cache/belenios-npm; \
-	fi; \
 	TMP="\$\$(mktemp --tmpdir --directory tmp.belenios.XXXXXXXXXX)"; \
 	trap "rm -rf \$\$TMP" EXIT; \
 	HOME="\$\$TMP" BELENIOS_BUILD="$VERSION" \$(MAKE) build-release-server

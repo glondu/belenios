@@ -8,6 +8,6 @@
 (install
  (files
   (main.bc.js as static/booth.js)
-  (booth.html as apps/booth.html))
+  (vote.html as apps/vote.html))
  (section share)
  (package belenios-server))

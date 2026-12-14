@@ -19,7 +19,7 @@ TARGET="$1"; shift
 export SOURCE_DATE_EPOCH="$(git log -1 --pretty=format:%ct)"
 
 BELENIOS_RUNDEPS="netbase ca-certificates zip libgd-securityimage-perl cracklib-runtime"
-BELENIOS_DEVDEPS="$BELENIOS_RUNDEPS libsodium-dev git jq npm"
+BELENIOS_DEVDEPS="$BELENIOS_RUNDEPS libsodium-dev git jq"
 
 if [ "$(git status --porcelain | grep -v '^?? ' | wc -l)" -ne 0 ]; then
     echo "git tree is not clean"

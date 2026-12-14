@@ -6,7 +6,7 @@
      changes the way some types are serialized to JSON, making the new
      version not backward-compatible
    + Drop support for Eliom < 13 stack and js_of_ocaml < 6.5
-   + Update Node stack
+   + Node packages are no longer needed to build Belenios
  * Cryptographic changes:
    + Bump crypto version to 2
    + Systematically use RFC9380's `hash_to_field` to avoid a bias in
@@ -51,6 +51,11 @@
      - Do not lose clicks and focus when leaving a modified field in
        the question editor
    + Voting booth:
+     - Rewrite it in OCaml, instead of JavaScript with React; its
+       translations are now in the `voter` gettext domain
+     - Candidates can no longer be dragged and dropped in preferential
+       voting; the "Move to" menu is available instead
+     - Keep the answers when going back from the review
      - Many fixes to the preferential voting UIs
    + API for third-party booths (`belenios_jslib.js`):
      - Redesign it and use promises instead of callbacks; existing

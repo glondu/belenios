@@ -104,6 +104,7 @@ mmdebstrap --variant=essential \
   --hook-dir=/usr/share/mmdebstrap/hooks/file-mirror-automount \
   --include="passwd systemd systemd-resolved dbus msmtp-mta logrotate" \
   --include="$BELENIOS_SERVER_DEB" \
+  --customize-hook='mkdir -p "$1"/usr/share/'$PROJECT_PKG'/sbom' \
   --customize-hook='copy-in "'"$BELENIOS_SERVER_BUILDINFO"'" /usr/share/'$PROJECT_PKG'/sbom' \
   --customize-hook='copy-in "'"$TMP"'/postinst.sh" /tmp' \
   --customize-hook='chroot "$1" /tmp/postinst.sh' \

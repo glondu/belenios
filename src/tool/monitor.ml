@@ -740,23 +740,6 @@ let check_static_files ~hashref ~beleniospath ~url ~outputref ~sighashref =
                    SMap.add f None accu)
                  accu langs
                |> Lwt.return
-           | "/static/frontend/translations/*.json" ->
-               let* langs =
-                 Lwt_unix.files_of_directory
-                   (beleniospath // "frontend" // "translations")
-                 |> Lwt_stream.to_list
-               in
-               let langs =
-                 List.filter (fun x -> String.ends_with ~suffix:".json" x) langs
-               in
-               List.fold_left
-                 (fun accu x ->
-                   let f =
-                     Printf.sprintf "/static/frontend/translations/%s" x
-                   in
-                   SMap.add f None accu)
-                 accu langs
-               |> Lwt.return
            | f when String.contains f '*' ->
                Printf.ksprintf failwith "Wildcard not supported in %s" f
            | f -> SMap.add f descr accu |> Lwt.return)

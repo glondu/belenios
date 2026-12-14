@@ -1,3 +1,0 @@
-(executable
- (name checki18next)
- (libraries unix re yojson))
