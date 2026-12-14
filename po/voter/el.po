@@ -93,6 +93,10 @@ msgstr "(διαθέσιμο στον "
 msgid "), or any compatible booth."
 msgstr "), ή οποιοδήποτε συμβατό παραβάν ψηφοφορίας."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Προσθήκη επιπέδου προτίμησης εδώ"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", ή "
@@ -122,6 +126,10 @@ msgstr "Ένας κωδικός επαλήθευσης έχει σταλεί σ�
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "Σχετικά με αυτή την ψηφοφορία"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Πάνω από τη θέση %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -164,6 +172,10 @@ msgstr ""
 msgid "Alternatively, you can follow the link:"
 msgstr "Εναλλακτικά, μπορείτε να ακολουθήσετε τον σύνδεσμο:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Απάντηση στις ερωτήσεις"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "Τα δεδομένα ελέγχου δεν είναι διαθέσιμα."
@@ -172,7 +184,7 @@ msgstr "Τα δεδομένα ελέγχου δεν είναι διαθέσιμ�
 msgid "Audit data: "
 msgstr "Δεδομένα ελέγχου: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -217,11 +229,23 @@ msgstr "Μη έγκυρη διεύθυνση ηλεκτρονικού ταχυδ
 msgid "Bad security code!"
 msgstr "Λανθασμένος κωδικός ασφαλείας!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Παραβάν ψηφοφορίας Belenios"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Κάτω από τη θέση %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "Με εκτίμηση,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Λευκή ψήφος"
 
@@ -253,11 +277,11 @@ msgstr "Υπολογισμός αποτυπώματος"
 msgid "Computed fingerprint:"
 msgstr "Υπολογισμένο αποτύπωμα:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Επιβεβαίωση"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "Δεν ήταν δυνατή η ανάκτηση των ρυθμίσεων του διακομιστή!"
 
@@ -274,15 +298,31 @@ msgstr "Αποτύπωμα διαπιστευτηρίων"
 msgid "Dear %s,"
 msgstr "Αγαπητέ/ή %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Διαγραφή αυτού του επιπέδου προτίμησης"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Λήψη"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "Διεύθυνση ηλεκτρονικού ταχυδρομείου:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "UUID ψηφοφορίας: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "Αποτύπωμα ψηφοφορίας"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Αποτύπωμα ψηφοφορίας: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -296,13 +336,18 @@ msgstr "Αναγνωριστικό ψηφοφορίας"
 msgid "Election public URL"
 msgstr "Δημόσια διεύθυνση URL της ψηφοφορίας"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Διακομιστής ψηφοφορίας"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Κρυπτογραφημένο ψηφοδέλτιο σε μορφή JSON"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Κρυπτογραφημένο ψηφοδέλτιο:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -336,7 +381,7 @@ msgstr "Αποτύπωμα της κρυπτογραφημένης καταμέ�
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Απαγορεύεται η πρόσβαση"
 
@@ -364,6 +409,14 @@ msgstr ""
 "εκλογή ή τον αποκλεισμό τους, ακολουθούμε τη σειρά με την οποία εμφανίζονται "
 "στον κατάλογο υποψηφίων της ψηφοφορίας."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Εισαγωγή διαπιστευτηρίου"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Μη έγκυρο διαπιστευτήριο!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -385,6 +438,22 @@ msgstr "Αποτέλεσμα JSON"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Γλώσσα:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Φορτώστε μια ψηφοφορία από αυτόν τον διακομιστή εισάγοντας το UUID της:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Φορτώστε οποιαδήποτε ψηφοφορία εισάγοντας τις παραμέτρους της:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Φόρτωση μέσω UUID"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Φόρτωση μέσω παραμέτρων"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -415,13 +484,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Ίσως τα cookies είναι αποκλεισμένα."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Μετακίνηση σε"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Επόμενο"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Δεν βρέθηκε"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Χωρίς κατάταξη"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Αριθμός αποδεκτών ψηφοδελτίων: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "Αριθμός απαντήσεων προς επιλογή: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "Αριθμός απαντήσεων προς επιλογή: από %d έως %d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -443,10 +535,22 @@ msgstr "Κωδικός πρόσβασης:"
 msgid "Please enter "
 msgstr "Παρακαλούμε εισαγάγετε "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr ""
 "Εισαγάγετε τον κωδικό επαλήθευσης που λάβατε μέσω ηλεκτρονικού ταχυδρομείου:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Παρακαλούμε εισαγάγετε το διαπιστευτήριό σας:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Βαθμολογήστε κάθε υποψήφιο πριν προχωρήσετε στο επόμενο βήμα."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -464,13 +568,45 @@ msgstr ""
 "Επικολλήστε το κρυπτογραφημένο ψηφοδέλτιό σας σε μορφή JSON στο ακόλουθο "
 "πεδίο:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Κατατάξτε τους υποψηφίους κατά σειρά προτίμησης. Όσοι υποψήφιοι μείνουν χωρίς κατάταξη θεωρούνται εξίσου λιγότερο προτιμώμενοι από όλους τους καταταγμένους."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Αποθηκεύστε το για να ελέγξετε αργότερα ότι η ψήφος σας έχει ληφθεί υπόψη."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Επιλέξτε έναν βαθμό για τον υποψήφιο %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Επιλέξτε μια λίστα υποψηφίων και αποεπιλέξτε όσους υποψηφίους δεν επιθυμείτε να συμπεριλάβετε."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Παρακαλούμε επιλέξτε μια επιλογή"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Ψηφίστε εδώ χρησιμοποιώντας τον προσωπικό σας σύνδεσμο:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Παρακαλούμε περιμένετε όσο το ψηφοδέλτιό σας κρυπτογραφείται…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Με την υποστήριξη του "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Προτίμηση %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Προηγούμενο"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -485,6 +621,15 @@ msgstr "Επεξεργασία ψηφοδελτίου"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Δημόσια σελίδα της ψηφοφορίας:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Ερώτηση %d από %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Με κατάταξη"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -506,6 +651,10 @@ msgstr "Περιορισμένη λειτουργία"
 msgid "Results will be published on the election page"
 msgstr "Τα αποτελέσματα θα δημοσιευθούν στη σελίδα της ψηφοφορίας"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Έλεγχος και κρυπτογράφηση"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "Αποτύπωμα αρχείου καταγραφής σφράγισης"
@@ -514,7 +663,7 @@ msgstr "Αποτύπωμα αρχείου καταγραφής σφράγιση�
 msgid "See accepted ballots"
 msgstr "Δείτε τα αποδεκτά ψηφοδέλτια"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "Η συνεδρία έληξε"
 
@@ -539,6 +688,10 @@ msgstr "Προδιαγραφή"
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Έναρξη"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Βήμα %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -647,6 +800,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "Για περισσότερες πληροφορίες, παρακαλούμε επικοινωνήστε με:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "Έχετε επιλέξει πολύ λίγες απαντήσεις. Ελάχιστος αριθμός: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "Έχετε επιλέξει πάρα πολλές απαντήσεις. Μέγιστος αριθμός: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "Συνολικό βάρος αποδεκτών ψηφοδελτίων:"
@@ -726,7 +887,7 @@ msgstr "Πραγματοποιείτε ταυτοποίηση ως διαχει�
 msgid "You are listed as a voter for the election"
 msgstr "Είστε εγγεγραμμένος ως ψηφοφόρος για την ψηφοφορία"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "Δεν επιτρέπεται η πρόσβασή σας σε αυτή τη σελίδα!"
 
@@ -756,9 +917,17 @@ msgstr ""
 "Μπορείτε να δημιουργήσετε ένα κρυπτογραφημένο ψηφοδέλτιο χρησιμοποιώντας το "
 "εργαλείο γραμμής εντολών "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Μπορείτε να διαγράψετε ένα επίπεδο προτίμησης μόνο εάν είναι κενό. Μετακινήστε πρώτα τους υποψηφίους που περιέχει σε άλλα επίπεδα προτίμησης."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "Δεν μπορείτε να πραγματοποιήσετε ταυτοποίηση αυτή τη στιγμή."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Δεν μπορείτε να επιλέξετε ταυτόχρονα λευκή ψήφο και άλλη απάντηση."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -768,6 +937,14 @@ msgstr "Δεν μπορείτε να συνδεθείτε τώρα. Δοκιμά
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "Το ψηφοδέλτιό σας για "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Το ψηφοδέλτιό σας έχει κρυπτογραφηθεί, αλλά δεν έχει ακόμη υποβληθεί!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Το ψηφοδέλτιό σας δεν βρίσκεται ακόμη στην κάλπη και έχει το ακόλουθο περιεχόμενο:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -790,6 +967,10 @@ msgstr "Το έξυπνο αναγνωριστικό παρακολούθηση�
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "Το έξυπνο αναγνωριστικό παρακολούθησης του ψηφοδελτίου σας είναι "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Το έξυπνο αναγνωριστικό παρακολούθησης του ψηφοδελτίου σας είναι:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

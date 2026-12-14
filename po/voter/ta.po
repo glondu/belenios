@@ -92,6 +92,10 @@ msgstr "(கிடைக்கிறது "
 msgid "), or any compatible booth."
 msgstr "), அல்லது ஏதேனும் இணக்கமான சாவடி."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ இங்கே விருப்பத்தேர்வு நிலையைச் சேர்க்கவும்"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", அல்லது "
@@ -119,6 +123,10 @@ msgstr "சரிபார்ப்புக் குறியீடு %sக�
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "இந்த தேர்தல் பற்றி"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "மேலே உள்ள நிலை %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -157,6 +165,10 @@ msgstr "மாற்றாக, உங்கள் வாக்குச்சீ
 msgid "Alternatively, you can follow the link:"
 msgstr "மாற்றாக, நீங்கள் இணைப்பைப் பின்தொடரலாம்:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "கேள்விகளுக்கு பதில்"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "தணிக்கை தரவு கிடைக்கவில்லை."
@@ -165,7 +177,7 @@ msgstr "தணிக்கை தரவு கிடைக்கவில்ல�
 msgid "Audit data: "
 msgstr "தணிக்கை தரவு: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -210,11 +222,23 @@ msgstr "மோசமான மின்னஞ்சல் முகவரி!"
 msgid "Bad security code!"
 msgstr "மோசமான பாதுகாப்பு குறியீடு!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "பூத்தின் பெலெனியோச்"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "நிலைக்கு கீழே %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "வாழ்த்துக்கள்,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "வெற்று வாக்கு"
 
@@ -247,11 +271,11 @@ msgstr "கைரேகை கணக்கிடுங்கள்"
 msgid "Computed fingerprint:"
 msgstr "கணக்கிடப்பட்ட கைரேகை:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "உறுதிப்படுத்தவும்"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "சர்வர் உள்ளமைவைப் பெற முடியவில்லை!"
 
@@ -268,15 +292,31 @@ msgstr "நற்சான்றிதழ்கள் கைரேகை"
 msgid "Dear %s,"
 msgstr "அன்புள்ள %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "இந்த விருப்பத்தேர்வு நிலையை நீக்கவும்"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "பதிவிறக்கம்"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "மின்னஞ்சல் முகவரி:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "தேர்தல் uuid: %s}"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "தேர்தல் கைரேகை"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "தேர்தல் கைரேகை: %s}"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -290,13 +330,18 @@ msgstr "தேர்தல் அடையாளங்காட்டி"
 msgid "Election public URL"
 msgstr "தேர்தல் பொது முகவரி"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "தேர்தல் சேவையகம்"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "சாதொபொகு வடிவத்தில் மறைகுறியாக்கப்பட்ட வாக்குச்சீட்டு"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "மறைகுறியாக்கப்பட்ட வாக்குச்சீட்டு:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -330,7 +375,7 @@ msgstr "மறைகுறியாக்கப்பட்ட எண்ணி�
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "தடைசெய்யப்பட்டுள்ளது"
 
@@ -357,6 +402,14 @@ msgstr ""
 "எங்கள் செயல்பாட்டில், பல வேட்பாளர்கள் தேர்ந்தெடுக்கப்படவோ அல்லது அகற்றவோ தயாராக இருக்கும்போது ஒரே எண்ணிக்கையிலான "
 "வாக்குகள் இருக்கும்போது, தேர்தலில் வேட்பாளர்கள் பட்டியலிடப்பட்ட உத்தரவைப் பின்பற்றுகிறோம்."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "உள்ளீட்டு நற்சான்றிதழ்"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "தவறான நற்சான்றிதழ்!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -377,6 +430,22 @@ msgstr "சாதொபொகு முடிவு"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "மொழி:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "இந்த சேவையகத்தில் ஒரு தேர்தலை அதன் UUID கொடுப்பதன் மூலம் ஏற்றவும்:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "எந்தவொரு தேர்தலையும் அதன் அளவுருக்களைக் கொடுத்து ஏற்றவும்:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "UUID இலிருந்து ஏற்றவும்"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "அளவுருக்களிலிருந்து ஏற்றவும்"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -406,13 +475,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "ஒருவேளை குக்கீகள் தடுக்கப்பட்டிருக்கலாம்."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "செல்லுங்கள்"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "அடுத்தது"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "கண்டுபிடிக்கப்படவில்லை"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "தரவரிசைப்படுத்தப்படவில்லை"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளின் எண்ணிக்கை: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr ""
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -434,9 +526,21 @@ msgstr "கடவுச்சொல்:"
 msgid "Please enter "
 msgstr "தயவுசெய்து உள்ளிடவும் "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "மின்னஞ்சல் மூலம் பெறப்பட்ட சரிபார்ப்புக் குறியீட்டை உள்ளிடவும்:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "உங்கள் நற்சான்றிதழை உள்ளிடவும்:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "அடுத்த கட்டத்திற்குச் செல்வதற்கு முன் ஒவ்வொரு வேட்பாளரையும் தரப்படுத்தவும்."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -452,13 +556,45 @@ msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr ""
 "உங்கள் மறைகுறியாக்கப்பட்ட வாக்குச்சீட்டை சாதொபொகு வடிவத்தில் பின்வரும் பெட்டியில் ஒட்டவும்:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "விருப்பப்படி வேட்பாளர்களை தரவரிசைப்படுத்தவும். அவிழ்க்கப்படாத வேட்பாளர்கள், ஏதேனும் இருந்தால், (சமமாக) குறைவாக விரும்பப்படுகிறார்கள்."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "உங்கள் வாக்கு கணக்கில் எடுத்துக்கொள்ளப்பட்டுள்ளதா என்பதை பின்னர் சரிபார்க்கவும்."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "வேட்பாளருக்கான தரத்தைத் தேர்ந்தெடுக்கவும் %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "தயவுசெய்து வேட்பாளர்களின் பட்டியலைத் தேர்ந்தெடுத்து, நீங்கள் சேர்க்க விரும்பாத எந்த வேட்பாளர்களையும் தேர்வு செய்யவும்."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "உங்கள் தனிப்பட்ட இணைப்பைப் பயன்படுத்தி இங்கே வாக்களிக்கவும்:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "உங்கள் வாக்குச்சீட்டு குறியாக்கம் செய்யப்படும்போது காத்திருங்கள்…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "மூலம் இயக்கப்படுகிறது "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "விருப்பம் %d}"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "முந்தைய"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -473,6 +609,15 @@ msgstr "வாக்குச்சீட்டை செயலாக்கு�
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "தேர்தலின் பொது பக்கம்:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "%dவது கேள்வி %d இல்"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "தரவரிசை"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -494,6 +639,10 @@ msgstr "தடைசெய்யப்பட்ட பயன்முறை"
 msgid "Results will be published on the election page"
 msgstr "முடிவுகள் தேர்தல் பக்கத்தில் வெளியிடப்படும்"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "மதிப்பாய்வு மற்றும் குறியாக்கம்"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "சீல் பதிவு கைரேகை"
@@ -502,7 +651,7 @@ msgstr "சீல் பதிவு கைரேகை"
 msgid "See accepted ballots"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளைப் பார்க்கவும்"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "அமர்வு காலாவதியானது"
 
@@ -526,6 +675,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "தொடங்கு"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "படி %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -632,6 +785,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "மேலும் தகவலைப் பெற, தயவுசெய்து தொடர்பு கொள்ளவும்:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr ""
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளின் மொத்த எடை:"
@@ -707,7 +868,7 @@ msgstr "நீங்கள் ஒரு நிர்வாகியாக அங
 msgid "You are listed as a voter for the election"
 msgstr "நீங்கள் தேர்தலுக்கான வாக்காளராக பட்டியலிடப்பட்டுள்ளீர்கள்"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "இந்த பக்கத்தை அணுக உங்களுக்கு இசைவு இல்லை!"
 
@@ -736,9 +897,17 @@ msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 "கட்டளை-வரி கருவியைப் பயன்படுத்தி மறைகுறியாக்கப்பட்ட வாக்குச்சீட்டை உருவாக்கலாம் "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "முன்னுரிமை காலியாக இருந்தால் மட்டுமே நீங்கள் ஒரு அளவை நீக்க முடியும். தயவுசெய்து முதலில் அதில் உள்ள வேட்பாளர்களை மற்ற விருப்பத்தேர்வு நிலைகளுக்கு நகர்த்தவும்."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "நீங்கள் இப்போது அங்கீகரிக்க முடியாது."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "நீங்கள் வெற்று வாக்குகளையும் மற்றொரு பதிலையும் சரிபார்க்க முடியாது."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -748,6 +917,14 @@ msgstr "நீங்கள் இப்போது உள்நுழைய ம
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "உங்கள் வாக்குச்சீட்டு "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "உங்கள் வாக்குச்சீட்டு குறியாக்கம் செய்யப்பட்டுள்ளது, ஆனால் இன்னும் நடிக்கவில்லை!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "உங்கள் வாக்குச்சீட்டு இன்னும் வாக்குப் பெட்டியில் இல்லை, மேலும் பின்வரும் உள்ளடக்கத்தைக் கொண்டுள்ளது:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -769,6 +946,10 @@ msgstr "உங்கள் அறிவுள்ள வாக்கு டிர
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "உங்கள் அறிவுள்ள வாக்கு டிராக்கர் "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "உங்கள் அறிவுள்ள வாக்கு டிராக்கர்:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

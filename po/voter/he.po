@@ -94,6 +94,10 @@ msgstr "(זמין בקישור "
 msgid "), or any compatible booth."
 msgstr "), או בכל תא הצבעה תואם."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ הוספת דרגת העדפה כאן"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", או "
@@ -117,6 +121,10 @@ msgstr "קוד אימות נשלח אל %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "אודות בחירות אלה"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "מעל מיקום %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -155,6 +163,10 @@ msgstr "לחלופין, תוכלו גם להעלות קובץ המכיל את פ
 msgid "Alternatively, you can follow the link:"
 msgstr "לחלופין, תוכלו ללחוץ על הקישור:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "מענה על השאלות"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "נתוני הביקורת אינם זמינים."
@@ -163,7 +175,7 @@ msgstr "נתוני הביקורת אינם זמינים."
 msgid "Audit data: "
 msgstr "נתוני ביקורת: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -208,11 +220,23 @@ msgstr "כתובת דואל שגויה!"
 msgid "Bad security code!"
 msgstr "קוד אבטחה שגוי!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "תא ההצבעה של Belenios"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "מתחת למיקום %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "בברכה,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "הצבעה ריקה"
 
@@ -244,11 +268,11 @@ msgstr "חישוב טביעת אצבע"
 msgid "Computed fingerprint:"
 msgstr "טביעת האצבע שחושבה:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "אישור"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "לא הצלחתי לקבל את תצורת השרת!"
 
@@ -265,15 +289,31 @@ msgstr "טביעת אצבע של קודי ההצבעה"
 msgid "Dear %s,"
 msgstr "שלום %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "מחיקת דרגת העדפה זו"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "הורדה"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "כתובת דואל:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "מזהה הבחירות: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "טביעת אצבע של הבחירות"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "טביעת אצבע של הבחירות: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -287,13 +327,18 @@ msgstr "מזהה הבחירות"
 msgid "Election public URL"
 msgstr "כתובת ציבורית של הבחירות"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "שרת הבחירות"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "פתק הצבעה מוצפן בתבנית JSON"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "פתק הצבעה מוצפן:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -327,7 +372,7 @@ msgstr "טביעת אצבע של ספירת הקולות המוצפנת"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "הגישה אסורה"
 
@@ -354,6 +399,14 @@ msgstr ""
 "במימוש שלנו, כאשר למספר מועמדים יש אותו מספר קולות בעת בחירתם או הדחתם, אנו "
 "פועלים לפי הסדר שבו הופיעו המועמדים בבחירות."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "הזנת קוד הצבעה"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "קוד הצבעה שגוי!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr "הוא מכיל את כל פתקי ההצבעה שהוגשו, גלויים ובסדר אקראי."
@@ -374,6 +427,22 @@ msgstr "תוצאה בתבנית JSON"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "שפה:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "טעינת בחירות שנשמרו על שרת זה באמצעות המזהה (UUID) שלהן:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "טעינת בחירות כלשהן באמצעות הפרמטרים שלהן:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "טעינה לפי מזהה"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "טעינה לפי פרמטרים"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -404,13 +473,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "ייתכן שהדפדפן שלך חוסם עוגיות."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "העברה אל"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "הבא"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "לא נמצא"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "לא מדורג"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "מספר פתקי ההצבעה שהתקבלו: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "מספר התשובות שיש לבחור: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "מספר התשובות שיש לבחור: בין %d ל-%d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -432,9 +524,21 @@ msgstr "סיסמה:"
 msgid "Please enter "
 msgstr "אנא הזינו "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "אנא הזינו את קוד האימות שהתקבל בדואל:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "אנא הזינו את קוד ההצבעה שלכם:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "אנא דרגו כל מועמד לפני המעבר לשלב הבא."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -448,13 +552,45 @@ msgstr "אנא הדביקו בתיבת הטקסט שלהלן את הנתונים
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr "אנא הדביקו את פתק ההצבעה המוצפן שלכם בתבנית JSON בתיבה הבאה:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "אנא דרגו את המועמדים לפי סדר העדפה. מועמדים שלא דורגו, אם ישנם, ישוייכו לדרגת ההעדפה הנמוכה ביותר."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "אנא שמרו אותו כדי לוודא מאוחר יותר שהצבעתכם נלקחה בחשבון."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "אנא בחרו דירוג עבור המועמד %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "אנא בחרו רשימת מועמדים, ובטלו את הסימון של מועמדים שאינכם רוצים לכלול."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "אנא בחרו אפשרות"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "אנא הצביעו כאן באמצעות הקישור האישי שלכם:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "אנא המתינו להצפנת פתק ההצבעה שלכם…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "מופעל על ידי "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "העדפה %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "הקודם"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -469,6 +605,15 @@ msgstr "מעבד את פתק ההצבעה"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "העמוד הציבורי של הבחירות:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "שאלה %d מתוך %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "מדורג"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -490,6 +635,10 @@ msgstr "מצב מוגבל"
 msgid "Results will be published on the election page"
 msgstr "התוצאות יפורסמו בעמוד הבחירות"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "סקירה והצפנה"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "טביעת אצבע של לוג נעילת הבחירות"
@@ -498,7 +647,7 @@ msgstr "טביעת אצבע של לוג נעילת הבחירות"
 msgid "See accepted ballots"
 msgstr "הצגת פתקי ההצבעה שהתקבלו"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "פג תוקף ההתחברות"
 
@@ -521,6 +670,10 @@ msgstr "מפרט"
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "התחלה"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "שלב %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -622,6 +775,14 @@ msgstr "כדי להצביע תזדקקו גם לסיסמה, שנשלחה בדו�
 msgid "To get more information, please contact:"
 msgstr "לקבלת מידע נוסף, אנא פנו אל:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "נבחרו פחות מדי תשובות. מינימום: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "נבחרו יותר מדי תשובות. מקסימום: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "המשקל הכולל של פתקי ההצבעה שהתקבלו:"
@@ -693,7 +854,7 @@ msgstr "אתם מבצעים אימות כמנהלי בחירות."
 msgid "You are listed as a voter for the election"
 msgstr "אתם מופיעים כבוחרים בבחירות"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "אינכם רשאים לגשת לעמוד זה!"
 
@@ -721,9 +882,17 @@ msgstr "תוכלו לוודא את הימצאותו בתיבת הקלפי, הז�
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr "תוכלו ליצור פתק הצבעה מוצפן באמצעות כלי שורת הפקודה "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "ניתן למחוק דרגת העדפה רק אם היא ריקה. אנא העבירו תחילה את המועמדים שבה לדרגות העדפה אחרות."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "לא ניתן לבצע אימות כעת."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "לא ניתן לסמן הצבעה ריקה יחד עם תשובה אחרת."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -733,6 +902,14 @@ msgstr "לא ניתן להתחבר כעת. אנא נסו מאוחר יותר."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "פתק ההצבעה שלכם עבור "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "פתק ההצבעה שלכם הוצפן, אך טרם נשלח!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "פתק ההצבעה שלכם עדיין אינו בתיבת הקלפי, וזהו תוכנו:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -753,6 +930,10 @@ msgstr "עוקב פתק-ההצבעה החכם שלכם הוא"
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "עוקב פתק-ההצבעה החכם שלכם הוא "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "עוקב פתק-ההצבעה החכם שלכם הוא:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

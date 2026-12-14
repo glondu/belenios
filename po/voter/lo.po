@@ -91,6 +91,10 @@ msgstr "(ມີໃຫ້ໃນ "
 msgid "), or any compatible booth."
 msgstr "), ຫຼື ຄູຫາໃດໆທີ່ເຂົ້າກັນໄດ້."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ ເພີ່ມລໍາດັບຄວາມມັກຢູ່ບ່ອນນີ້"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", ຫຼື "
@@ -116,6 +120,10 @@ msgstr "ລະຫັດຢືນຢັນໄດ້ຖືກສົ່ງໄປຫ
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "ກ່ຽວກັບການເລືອກຕັ້ງນີ້"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "ເທິງຕໍາແໜ່ງ %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -155,6 +163,10 @@ msgstr "ຫຼືອີກວິທີໜຶ່ງ, ທ່ານສາມາດ�
 msgid "Alternatively, you can follow the link:"
 msgstr "ຫຼືອີກວິທີໜຶ່ງ, ທ່ານສາມາດກົດເຂົ້າລິ້ງນີ້:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "ຕອບຄໍາຖາມ"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "ບໍ່ມີຂໍ້ມູນການກວດສອບ."
@@ -163,7 +175,7 @@ msgstr "ບໍ່ມີຂໍ້ມູນການກວດສອບ."
 msgid "Audit data: "
 msgstr "ຂໍ້ມູນການກວດສອບ: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -207,11 +219,23 @@ msgstr "ທີ່ຢູ່ອີເມວບໍ່ຖືກຕ້ອງ!"
 msgid "Bad security code!"
 msgstr "ລະຫັດຄວາມປອດໄພບໍ່ຖືກຕ້ອງ!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "ຫ້ອງປ່ອນບັດ Belenios"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "ລຸ່ມຕໍາແໜ່ງ %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "ດ້ວຍຄວາມເຄົາລົບ,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "ບັດເປົ່າ"
 
@@ -243,11 +267,11 @@ msgstr "ຄິດໄລ່ລາຍນິ້ວມື (fingerprint)"
 msgid "Computed fingerprint:"
 msgstr "ລາຍນິ້ວມືທີ່ຄິດໄລ່ໄດ້:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "ຢືນຢັນ"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "ບໍ່ສາມາດດຶງຂໍ້ມູນການຕັ້ງຄ່າເຊີເວີໄດ້!"
 
@@ -264,15 +288,31 @@ msgstr "ລາຍນິ້ວມືຂອງໃບຢັ້ງຢືນ"
 msgid "Dear %s,"
 msgstr "ຮຽນ %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "ລຶບລໍາດັບຄວາມມັກນີ້"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "ດາວໂຫລດ"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "ທີ່ຢູ່ອີເມວ:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "UUID ຂອງການເລືອກຕັ້ງ: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "ລາຍນິ້ວມືຂອງການເລືອກຕັ້ງ"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "ລາຍນິ້ວມືຂອງການເລືອກຕັ້ງ: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -286,13 +326,18 @@ msgstr "ລະຫັດກຳນົດການເລືອກຕັ້ງ"
 msgid "Election public URL"
 msgstr "URL ສາທາລະນະຂອງການເລືອກຕັ້ງ"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "ເຊີເວີການເລືອກຕັ້ງ"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "ບັດທີ່ຖືກເຂົ້າລະຫັດໃນຮູບແບບ JSON"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "ບັດປ່ອນບັດທີ່ຖືກເຂົ້າລະຫັດ:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -326,7 +371,7 @@ msgstr "ລາຍນິ້ວມືຂອງການນັບຄະແນນທ
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "ຖືກຫ້າມ"
 
@@ -353,6 +398,14 @@ msgstr ""
 "ໃນການດຳເນີນການຂອງພວກເຮົາ, ເມື່ອມີຜູ້ສະໝັກຫຼາຍຄົນໄດ້ຄະແນນເທົ່າກັນໃນຂະນະທີ່ພ້ອມຈະຖືກເລືອກ ຫຼື ຖືກຄັດອອ"
 "ກ, ພວກເຮົາຈະປະຕິບັດຕາມລຳດັບທີ່ຜູ້ສະໝັກຖືກລະບຸໄວ້ໃນການເລືອກຕັ້ງ."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "ປ້ອນຂໍ້ມູນປະຈໍາຕົວ"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "ຂໍ້ມູນປະຈໍາຕົວບໍ່ຖືກຕ້ອງ!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr "ມັນປະກອບດ້ວຍບັດທັງໝົດທີ່ຖືກສົ່ງເຂົ້າມາແບບເປີດເຜີຍ, ໂດຍການສຸ່ມລຳດັບ."
@@ -372,6 +425,22 @@ msgstr "ຜົນລັດ JSON"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "ພາສາ:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "ໂຫລດການເລືອກຕັ້ງໃນເຊີເວີນີ້ໂດຍການລະບຸ UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "ໂຫລດການເລືອກຕັ້ງໃດໜຶ່ງໂດຍການລະບຸພາຣາມີເຕີ:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "ໂຫລດຈາກ UUID"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "ໂຫລດຈາກພາຣາມີເຕີ"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -401,13 +470,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "ອາດເປັນຍ້ອນຄຸກກີ້ (cookies) ຖືກບລັອກ."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "ຍ້າຍໄປທີ່"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "ຖັດໄປ"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "ບໍ່ພົບ"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "ບໍ່ໄດ້ຈັດລໍາດັບ"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "ຈຳນວນບັດທີ່ຖືກຍອມຮັບ: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr ""
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -429,9 +521,21 @@ msgstr "ລະຫັດຜ່ານ:"
 msgid "Please enter "
 msgstr "ກະລຸນາປ້ອນ "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "ກະລຸນາປ້ອນລະຫັດຢືນຢັນທີ່ໄດ້ຮັບຜ່ານອີເມວ:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "ກະລຸນາປ້ອນຂໍ້ມູນປະຈໍາຕົວຂອງທ່ານ:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "ກະລຸນາໃຫ້ຄະແນນຜູ້ສະໝັກແຕ່ລະຄົນກ່ອນທີ່ຈະໄປຂັ້ນຕອນຖັດໄປ."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -445,13 +549,45 @@ msgstr "ກະລຸນາວາງຂໍ້ມູນທີ່ທ່ານຕ້
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr "ກະລຸນາວາງບັດທີ່ຖືກເຂົ້າລະຫັດຂອງທ່ານໃນຮູບແບບ JSON ໃນຊ່ອງຕໍ່ໄປນີ້:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "ກະລຸນາຈັດລໍາດັບຜູ້ສະໝັກຕາມຄວາມມັກ. ຜູ້ສະໝັກທີ່ບໍ່ໄດ້ຈັດລໍາດັບ (ຖ້າມີ) ຈະຖືກຖືວ່າເປັນຜູ້ທີ່ໄດ້ຮັບຄວາມມັກໜ້ອຍທີ່ສຸດ (ໃນລະດັບເທົ່າກັນ)."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "ກະລຸນາບັນທຶກໄວ້ເພື່ອໃຊ້ກວດສອບພາຍຫຼັງວ່າບັດຂອງທ່ານໄດ້ຖືກນັບເຂົ້າໃນລະບົບແລ້ວ."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "ກະລຸນາເລືອກລະດັບໃຫ້ກັບຜູ້ສະໝັກ %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "ກະລຸນາເລືອກລາຍຊື່ຜູ້ສະໝັກ ແລະ ຍົກເລີກການເລືອກຜູ້ສະໝັກຄົນໃດກໍຕາມທີ່ທ່ານບໍ່ຕ້ອງການລວມເອົາ."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "ກະລຸນາເລືອກລາຍການ"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "ກະລຸນາລົງຄະແນນສຽງທີ່ນີ້ໂດຍໃຊ້ລິ້ງສ່ວນຕົວຂອງທ່ານ:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "ກະລຸນາລໍຖ້າໃນຂະນະທີ່ບັດປ່ອນບັດຂອງທ່ານກໍາລັງຖືກເຂົ້າລະຫັດ…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "ຂັບເຄື່ອນໂດຍ "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "ລໍາດັບຄວາມມັກ %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "ກ່ອນໜ້າ"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -466,6 +602,15 @@ msgstr "ກຳລັງປະມວນຜົນບັດ"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "ໜ້າສາທາລະນະຂອງການເລືອກຕັ້ງ:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "ຄໍາຖາມທີ %d ຈາກ %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "ຈັດລໍາດັບແລ້ວ"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -487,6 +632,10 @@ msgstr "ໂໝດຈຳກັດ"
 msgid "Results will be published on the election page"
 msgstr "ຜົນການເລືອກຕັ້ງຈະຖືກເຜີຍແຜ່ໃນໜ້າການເລືອກຕັ້ງ"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "ກວດຄືນ ແລະ ເຂົ້າລະຫັດ"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "ລາຍນິ້ວມືຂອງບັນທຶກການປິດຜນຶກ"
@@ -495,7 +644,7 @@ msgstr "ລາຍນິ້ວມືຂອງບັນທຶກການປິດ
 msgid "See accepted ballots"
 msgstr "ເບິ່ງບັດທີ່ຖືກຍອມຮັບ"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "ເຊດຊັນໝົດອາຍຸ"
 
@@ -518,6 +667,10 @@ msgstr "ຂໍ້ມູນຈຳເພາະ"
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "ເລີ່ມຕົ້ນ"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "ຂັ້ນຕອນ %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -622,6 +775,14 @@ msgstr "ເພື່ອລົງຄະແນນສຽງ, ທ່ານຍັງ�
 msgid "To get more information, please contact:"
 msgstr "ເພື່ອຂໍຂໍ້ມູນເພີ່ມເຕີມ, ກະລຸນາຕິດຕໍ່:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr ""
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "ນ້ຳໜັກລວມຂອງບັດທີ່ຖືກຍອມຮັບ:"
@@ -694,7 +855,7 @@ msgstr "ທ່ານກຳລັງຢືນຢັນຕົວຕົນໃນນ
 msgid "You are listed as a voter for the election"
 msgstr "ທ່ານມີລາຍຊື່ເປັນຜູ້ມີສິດເລືອກຕັ້ງສຳລັບການເລືອກຕັ້ງ"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງໜ້ານີ້!"
 
@@ -723,9 +884,17 @@ msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 "ທ່ານສາມາດສ້າງບັດທີ່ຖືກເຂົ້າລະຫັດໄດ້ໂດຍການໃຊ້ເຄື່ອງມືຄຳສັ່ງ (command-line) "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "ທ່ານສາມາດລຶບລໍາດັບຄວາມມັກໄດ້ກໍຕໍ່ເມື່ອມັນວ່າງຢູ່ເທົ່ານັ້ນ. ກະລຸນາຍ້າຍຜູ້ສະໝັກທີ່ມີຢູ່ນັ້ນໄປໄວ້ລໍາດັບຄວາມມັກອື່ນກ່ອນ."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "ທ່ານບໍ່ສາມາດຢືນຢັນຕົວຕົນໄດ້ໃນເວລານີ້."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "ທ່ານບໍ່ສາມາດເລືອກບັດວ່າງພ້ອມກັບຄໍາຕອບອື່ນໄດ້."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -735,6 +904,14 @@ msgstr "ທ່ານບໍ່ສາມາດເຂົ້າສູ່ລະບົ
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "ບັດຂອງທ່ານສຳລັບ "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "ບັດປ່ອນບັດຂອງທ່ານຖືກເຂົ້າລະຫັດແລ້ວ, ແຕ່ຍັງບໍ່ທັນໄດ້ສົ່ງບັດ!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "ບັດປ່ອນບັດຂອງທ່ານຍັງບໍ່ທັນຢູ່ໃນຫີບປ່ອນບັດ, ແລະ ມີເນື້ອໃນດັ່ງນີ້:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -756,6 +933,10 @@ msgstr "ລະຫັດຕິດຕາມບັດອັດສະລິຍະຂ
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "ລະຫັດຕິດຕາມບັດອັດສະລິຍະຂອງທ່ານແມ່ນ "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "ລະຫັດຕິດຕາມບັດປ່ອນບັດ (Smart Tracker) ຂອງທ່ານແມ່ນ:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

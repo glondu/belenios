@@ -94,6 +94,10 @@ msgstr "((pasiekiamas čia: "
 msgid "), or any compatible booth."
 msgstr "), arba bet kurioje suderinamoje kabinoje."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Čia pridėkite pasirinkimo lygį"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", arba "
@@ -123,6 +127,10 @@ msgstr "Patikrinimo kodas buvo išsiųstas %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "Apie šį balsavimą"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Aukščiau pozicijos %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -162,6 +170,10 @@ msgstr ""
 msgid "Alternatively, you can follow the link:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Atsakykite į klausimus"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr ""
@@ -170,11 +182,11 @@ msgstr ""
 msgid "Audit data: "
 msgstr ""
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
-msgstr ""
+msgstr "Autentifikuoti"
 
 #: src/web/server/common/pages_common.ml:252
 msgid "Authenticate with %s"
@@ -213,13 +225,25 @@ msgstr ""
 msgid "Bad security code!"
 msgstr ""
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Belenios balsavimo kabina"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Žemiau pozicijos %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr ""
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
-msgstr ""
+msgstr "Tuščias balsas"
 
 #: src/web/clients/election/advanced.ml:145
 msgid "Booths available on this server:"
@@ -249,11 +273,11 @@ msgstr ""
 msgid "Computed fingerprint:"
 msgstr ""
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
-msgstr ""
+msgstr "Patvirtinti"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -270,15 +294,31 @@ msgstr ""
 msgid "Dear %s,"
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Ištrinti šį pasirinkimo lygį"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Atsisiųsti"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "Balsavimo UUID: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr ""
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Unikali balsavimo žymė: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -292,13 +332,18 @@ msgstr ""
 msgid "Election public URL"
 msgstr ""
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
-msgstr ""
+msgstr "Balsavimų serveris"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr ""
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Šifruotas biuletenis:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -332,7 +377,7 @@ msgstr ""
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr ""
 
@@ -357,6 +402,14 @@ msgstr ""
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Įveskite kredencialus"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Neteisingi kredencialai!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -376,6 +429,22 @@ msgstr ""
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr ""
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Įkelkite rinkimus šiame serveryje, nurodydami jo UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Įkelkite bet kokį balsavimą nurodydami jo parametrus:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Įkelti pagal UUID"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Įkelti pagal parametrus"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -404,12 +473,35 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Perkelti į"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Kitas"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr ""
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Neįvertinta"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
 msgstr ""
 
 #: src/web/clients/election/home.ml:112
@@ -432,9 +524,21 @@ msgstr ""
 msgid "Please enter "
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr ""
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Prašome įvesti savo kredencialus:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Įvertinkite kiekvieną kandidatą prieš pereidami prie kito žingsnio."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -448,13 +552,45 @@ msgstr ""
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Kandidatus reitinguokite pagal pirmumą. Nereitinguoti kandidatai, jei tokių yra, laikomi (lygiaverčiai) mažiau pageidaujamais."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Išsaugokite jį, kad vėliau patikrintumėte, ar į jūsų balsą buvo atsižvelgta."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Prašome pasirinkti kandidato %d balą."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Pasirinkite kandidatų sąrašą ir atžymėkite tuos kandidatus, kurių nenorite įtraukti."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Pasirinkite variantą"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr ""
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Palaukite, kol jūsų balsavimo biuletenis bus šifruojamas…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr ""
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Pasitinkimas %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Ankstesnis"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -469,6 +605,15 @@ msgstr ""
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr ""
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Klausimas %d iš %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Reitinguotas"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -490,6 +635,10 @@ msgstr ""
 msgid "Results will be published on the election page"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Peržiūrėti ir užšifruoti"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr ""
@@ -498,7 +647,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr ""
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr ""
 
@@ -521,6 +670,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr ""
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Žingsnis %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -621,6 +774,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr ""
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr ""
@@ -691,7 +852,7 @@ msgstr ""
 msgid "You are listed as a voter for the election"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr ""
 
@@ -719,9 +880,17 @@ msgstr ""
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Galite ištrinti pasirinkimo lygį, tik jei jis tuščias. Pirmiausia perkelkite jame esančius kandidatus į kitus pasirinkimo lygius."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr ""
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Jūs negalite palikti tuščio balso ir kito atsakymo."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -731,6 +900,14 @@ msgstr ""
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr ""
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Jūsų balsavimo biuletenis buvo užšifruotas, bet dar neatiduotas!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Jūsų balsavimo biuletenio dar nėra balsadėžėje, o jo turinys yra toks:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -751,6 +928,10 @@ msgstr ""
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr ""
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Jūsų išmaniojo balsavimo biuletenio sekimo kodas yra:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

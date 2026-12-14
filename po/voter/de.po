@@ -93,6 +93,10 @@ msgstr "(verfügbar im "
 msgid "), or any compatible booth."
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Präferenzrang hier einfügen"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", oder "
@@ -122,6 +126,10 @@ msgstr "Ein Verifizierungscode wurde an %s gesendet."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "Informationen zu dieser Wahl"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Über Position %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -164,6 +172,10 @@ msgstr ""
 msgid "Alternatively, you can follow the link:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Fragen beantworten"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "Prüfdaten nicht verfügbar."
@@ -172,7 +184,7 @@ msgstr "Prüfdaten nicht verfügbar."
 msgid "Audit data: "
 msgstr "Auditdaten: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -217,11 +229,23 @@ msgstr "Falsche E-Mail-Adresse!"
 msgid "Bad security code!"
 msgstr "Ungültiger Sicherheitscode!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Belenios Wahlkabine"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Unter Position %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "Mit freundlichen Grüßen,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Enthaltung"
 
@@ -253,11 +277,11 @@ msgstr "Fingerabdruck berechnen"
 msgid "Computed fingerprint:"
 msgstr "Berechneter Fingerabdruck:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
-msgstr ""
+msgstr "Bestätigen"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -274,15 +298,31 @@ msgstr ""
 msgid "Dear %s,"
 msgstr "Hallo %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Diesen Präferenzrang löschen"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Herunterladen"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "E-Mail-Adresse:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "Wahl UUID: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr ""
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Wahl Fingerabdruck: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -296,13 +336,18 @@ msgstr ""
 msgid "Election public URL"
 msgstr ""
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Wahlserver"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Verschlüsselter Stimmzettel im JSON-Format"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Verschlüsselter Wahlzettel:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -336,7 +381,7 @@ msgstr ""
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Verboten"
 
@@ -365,6 +410,14 @@ msgstr ""
 "auszuscheiden, der Reihenfolge, in der die Kandidaten bei der Wahl "
 "aufgeführt wurden."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Wahl-Berechtigungsnachweis (\"Credentials\") eingeben"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Falscher Wahl-Berechtigungsnachweis (\"Credentials\")!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -386,6 +439,22 @@ msgstr "JSON-Ergebnis"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Sprache:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Laden einer Wahl auf diesem Server durch Angabe der UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Laden einer Wahl auf diesem Server durch Angabe ihrer Parameter:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Aus UUID laden"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Aus Parametern laden"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -416,13 +485,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Vielleicht sind Cookies blockiert."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Verschieben nach"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Weiter"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Nicht gefunden"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Nicht eingeordnet"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Anzahl angenommener Stimmzettel: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "Anzahl der auszuwählenden Antworten: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "Anzahl der auszuwählenden Antworten: zwischen %d und %d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -444,9 +536,21 @@ msgstr "Passwort:"
 msgid "Please enter "
 msgstr "Bitte geben Sie "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Bitte geben Sie den per E-Mail erhaltenen Bestätigungscode ein:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Bitte geben Sie Ihren Wahl-Berechtigungsnachweis (\"Credentials\") ein:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Bitte bewerten Sie alle Kandidaten bevor Sie mit dem nächsten Schritt fortfahren."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -464,13 +568,45 @@ msgstr ""
 "Bitte fügen Sie Ihren verschlüsselten Stimmzettel im JSON-Format in das "
 "folgende Feld ein:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Bitte ordnen Sie die Kandidaten nach Präferenz. Bitte bewerten Sie die Kandidaten nach Präferenz. Kandidaten ohne Präferenz (sofern vorhanden) gelten als weniger bevorzugt."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Bitte speichern Sie die Wahlzettel-Nachverfolgungsnummer, um später verifizieren zu können, dass ihr Stimmzettel gezählt wurde."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Bitte wählen Sie eine Bewertung für Kandidat %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Bitte treffen Sie eine Auswahl an Kandidaten und entfernen Sie die Auswahl bei denen, die Sie nicht berücksichtigen möchten."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Hier klicken um die Bewertung zu setzen"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Bitte geben Sie hier Ihre Stimme über Ihren persönlichen Link ab:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Bitte warten, Ihr Wahlzettel wird verschlüsselt…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Betrieben mit "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Präferenz %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Zurück"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -485,6 +621,15 @@ msgstr "Stimmzettel wird verarbeitet"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Öffentliche Seite der Wahl:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Frage %d von %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Mit Rangfolge"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -506,6 +651,10 @@ msgstr "Eingeschränkter Modus"
 msgid "Results will be published on the election page"
 msgstr "Das Ergebnis wird auf der Website der Abstimmung veröffentlicht"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Überprüfen und verschlüsseln"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr ""
@@ -514,7 +663,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr "Angenommene Stimmen anzeigen"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr ""
 
@@ -539,6 +688,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Start"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Schritt %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -647,6 +800,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "Für mehr Informationen wenden Sie sich bitte an:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "Es sind zu wenige Antworten ausgewählt. Minimum: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "Es sind zu viele Antworten ausgewählt. Maximum: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "Gesamtgewichtung der angenommenen Stimmzettel:"
@@ -724,7 +885,7 @@ msgstr ""
 msgid "You are listed as a voter for the election"
 msgstr "Sie sind für die folgende Abstimmung als Wähler eingetragen"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "Sie sind nicht berechtigt, auf diese Seite zuzugreifen!"
 
@@ -754,9 +915,17 @@ msgstr ""
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Sie können einen Präferenzrang nur löschen wenn er leer ist. Bitte bewegen Sie die enthaltenen Kandidaten zuerst auf andere Präferenzränge."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "Sie können sich im Moment nicht authentifizieren."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Es kann nicht \"Enthaltung\" und gleichzeitig eine Antwort ausgewählt werden."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -766,6 +935,14 @@ msgstr "Sie können sich jetzt nicht anmelden. Bitte versuchen Sie es später."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "Ihr Stimmzettel für "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Ihr Wahlzettel wurde verschlüsselt, aber noch nicht abgegeben!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Ihr Wahlzettel ist noch nicht in der Wahlurne und hat den folgenden Inhalt:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -788,6 +965,10 @@ msgstr "Ihre Stimmenprüfungsnummer ist"
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "Ihre Stimmenprüfungsnummer ist "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Ihre Stimmzettel-Nachverfolgungsnummer ist:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

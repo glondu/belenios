@@ -93,6 +93,10 @@ msgstr "(k dispozici v "
 msgid "), or any compatible booth."
 msgstr "), nebo jakékoli kompatibilní volební kabiny."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Zde přidej úroveň preference"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", nebo "
@@ -122,6 +126,10 @@ msgstr "Ověřovací kód byl odeslán na adresu %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "O těchto volbách"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Nad pozicí %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -162,6 +170,10 @@ msgstr "Alternativně můžete také nahrát soubor obsahující váš hlasovac�
 msgid "Alternatively, you can follow the link:"
 msgstr "Případně můžete sledovat odkaz:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Odpověz na otázky"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "Data auditu nejsou k dispozici."
@@ -170,7 +182,7 @@ msgstr "Data auditu nejsou k dispozici."
 msgid "Audit data: "
 msgstr "Audit dat: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -215,11 +227,23 @@ msgstr "Špatná e-mailová adresa!"
 msgid "Bad security code!"
 msgstr "Špatný bezpečnostní kód!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Hlasovací místnost Belenios"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Pod pozicí %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "S pozdravem"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Prázdný volební lístek"
 
@@ -251,11 +275,11 @@ msgstr "Spočítat jedinečný otisk"
 msgid "Computed fingerprint:"
 msgstr "Vypočítaný jedinečný otisk:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Potvrdit"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "Nepodařilo se získat konfiguraci serveru!"
 
@@ -272,15 +296,31 @@ msgstr "Ověření otisku prstu"
 msgid "Dear %s,"
 msgstr "Milý/Milá %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Smazat tuto úroveň preference"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Stáhnout"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "E-mailová adresa:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "Číslo UUID volby: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "Volební otisk prstu"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Jedinečný otisk volby: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -294,13 +334,18 @@ msgstr "Identifikátor voleb"
 msgid "Election public URL"
 msgstr "Veřejná URL adresa volby"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Volební server"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Šifrovaný hlasovací lístek ve formátu JSON"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Zašifrovaný hlasovací lístek:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -334,7 +379,7 @@ msgstr "Otisk šifrovaného záznamu"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Zapovězeno"
 
@@ -362,6 +407,14 @@ msgstr ""
 "v okamžiku, kdy mají být zvoleni nebo vyřazeni, řídíme pořadím, v jakém byli "
 "kandidáti uvedeni ve vyhlášení volby."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Vložit přístupový kód"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Neplatný přístupový kód!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -383,6 +436,22 @@ msgstr "Výsledky ve formátu JSON"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Jazyk:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Nahraj volbu z tohoto serveru pomocí jejího UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Nahraj jakoukoliv volbu dle jejích parametrů:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Nahraj podle UUID"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Nahraj podle parametrů"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -413,13 +482,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Možná jsou blokované soubory cookie."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Přesunout do"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Další"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Nenalezeno"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Pořadí nepřiřazeno"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Počet odevzdaných lístků: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "Počet odpovědí k výběru: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "Počet odpovědí k výběru: od %d do %d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -442,9 +534,21 @@ msgstr "Heslo:"
 msgid "Please enter "
 msgstr "Prosím zadej "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Prosím zadej ověřovací kód, který ti příšel e-mailem:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Zadej svůj přistupový kód:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Oznámkuj všechny kandidáty/ky před dalším krokem."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -462,13 +566,45 @@ msgstr ""
 "Vložte prosím svůj zašifrovaný hlasovací lístek ve formátu JSON do "
 "následujícího pole:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Seřaď kandidáty/ky dle preference. Kandidáti s nepřiřazeným pořadím, pokud takoví jsou, jsou považování za (stejně) méně preferované."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Ulož jej, abys později mohl(a) ověřit , že tvůj hlas byl započten."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Vyber známku por kandidáta/ku %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Vyberte seznam kandidátů a zrušte výběr kandidátů, které nechcete zahrnout."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Vyber jednu z možností"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Hlasujte prosím zde pomocí svého osobního odkazu:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Prosím čekej, tvůj volební lístek je šifrován…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Provozuje "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Úroveň preference %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Předchozí"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -483,6 +619,15 @@ msgstr "Zpracování hlasovacích lístků"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Veřejná stránka voleb:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Otázka %d z %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Pořadí přiřazeno"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -504,6 +649,10 @@ msgstr "Omezený režim"
 msgid "Results will be published on the election page"
 msgstr "Výsledky budou zveřejněny na stránce volby"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Ověřit a zašifrovat"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "Pečetění otisku protokolu"
@@ -512,7 +661,7 @@ msgstr "Pečetění otisku protokolu"
 msgid "See accepted ballots"
 msgstr "Podívej se na odevzdané volební lístky"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "Relace vypršela"
 
@@ -537,6 +686,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Start"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Krok %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -643,6 +796,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "Pro více informací prosím kontaktuj:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "Je vybráno příliš málo odpovědí. Minimum: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "Je vybráno příliš mnoho odpovědí. Maximum: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "Celková váha odevzdaných volebních lístků:"
@@ -719,7 +880,7 @@ msgstr "Ověřujete se jako správce."
 msgid "You are listed as a voter for the election"
 msgstr "Jsi zaregistrován(a) pro volbu"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "Nemáš povolen přístup na tuto stránku!"
 
@@ -750,9 +911,17 @@ msgstr ""
 "Šifrovaný hlasovací lístek můžete vytvořit pomocí nástroje příkazového "
 "řádku. "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Úroveň preference lze smazat jen, když je prázdná. Nejprve přesuň kandidáty z této úrovně na jinou úroveň preference."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "V tuto chvíli se nemůžete přihlásit."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Nelze odevzdat zároveň prázdný volební lístek a další odpověď."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -762,6 +931,14 @@ msgstr "Nyní se nemůžeš přihlásit. Zkus to prosím později."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "Váš hlasovací lístek pro "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Tvůj hlasovací lístek byl zašifrován, ale ještě nebyl odevzdán!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Tvůj hlasovací lístek ještě není ve volební urně a má následující obsah:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -784,6 +961,10 @@ msgstr "Tvůj kód pro kontrolu chytré volby je"
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "Váš inteligentní sledovač hlasování je "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Tvůj kód pro kontrolu chytré volby je:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

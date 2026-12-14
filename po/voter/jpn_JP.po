@@ -91,6 +91,10 @@ msgstr ""
 msgid "), or any compatible booth."
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "「＋」ここに優先ランクを追加"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr "、または "
@@ -114,6 +118,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr ""
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "%dより上に"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -152,6 +160,10 @@ msgstr ""
 msgid "Alternatively, you can follow the link:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "質問の解答"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr ""
@@ -160,11 +172,11 @@ msgstr ""
 msgid "Audit data: "
 msgstr ""
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
-msgstr ""
+msgstr "認証"
 
 #: src/web/server/common/pages_common.ml:252
 msgid "Authenticate with %s"
@@ -203,11 +215,23 @@ msgstr ""
 msgid "Bad security code!"
 msgstr ""
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "ベレニオス記載台"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "%dより下に"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "よろしくお願いします。"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "白紙投票"
 
@@ -239,11 +263,11 @@ msgstr ""
 msgid "Computed fingerprint:"
 msgstr ""
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
-msgstr ""
+msgstr "確認"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -260,15 +284,31 @@ msgstr ""
 msgid "Dear %s,"
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "この候補ランクを削除"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "ダウンロード"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "選挙のUUID：%s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr ""
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "選挙詳細設定記録ID：%s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -282,13 +322,18 @@ msgstr ""
 msgid "Election public URL"
 msgstr ""
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
-msgstr ""
+msgstr "選挙サーバー"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr ""
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "暗号化された投票："
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -322,7 +367,7 @@ msgstr ""
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr ""
 
@@ -347,6 +392,14 @@ msgstr ""
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "認証情報を入力"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "無効な認証情報です！"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -366,6 +419,22 @@ msgstr ""
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr ""
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "UUIDをもとにこのサーバーに選挙を起動する："
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "選挙の情報をもとに選挙を選んで起動する："
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "UUID（ユニバーサル・ユニークID）から起動する"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "選挙情報から起動する"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -394,13 +463,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "移動先"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "次へ"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr ""
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "ランク付されていない"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr ""
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "選択する候補の数：%d。"
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "選択する候補の数：%d以上%d以下。"
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -422,9 +514,21 @@ msgstr ""
 msgid "Please enter "
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr ""
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "認証情報を入力してください："
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "次の手順に進む前に各候補者をランク付してください。"
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -438,13 +542,45 @@ msgstr ""
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "候補を優先順に並べてください。順位が付けられていない候補は全部同じく最下位と扱われます。"
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "後で投票が正しく行われたことを確認するために大事に保管してください。"
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "%d候補のグレードを選んでください。"
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "候補のリストを選んでから、票を外したい候補から選択を取り外してください。"
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "適切な選択をしてください"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr ""
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "投票が暗号化されるまで少々お待ち願います。"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr ""
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "第%d優先"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "戻る"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -459,6 +595,15 @@ msgstr ""
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr ""
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "質問%d／%d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "順位付け済み"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -480,6 +625,10 @@ msgstr ""
 msgid "Results will be published on the election page"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "確認と暗号化"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr ""
@@ -488,7 +637,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr ""
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr ""
 
@@ -511,6 +660,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr ""
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "手順その%d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -611,6 +764,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr ""
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "選択された候補が少なすぎます。最小数：%d。"
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "選択された候補が多すぎます。最大数：%d。"
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr ""
@@ -681,7 +842,7 @@ msgstr ""
 msgid "You are listed as a voter for the election"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr ""
 
@@ -709,9 +870,17 @@ msgstr ""
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "優先ランクは空の場合のみ削除可能です。削除する前にまず候補を違う優先ランクに移動してください。"
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr ""
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "白紙投票と別の解答は確認できません。"
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -721,6 +890,14 @@ msgstr ""
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr ""
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "投票は暗号されましたが、まだ送信されてません！"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "投票がまだ投票箱に送信されていませんが、以下の内容となっています："
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -741,6 +918,10 @@ msgstr ""
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr ""
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "あなたのスマート投票追跡番号："
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

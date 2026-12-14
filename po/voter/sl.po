@@ -94,6 +94,10 @@ msgstr "(na voljo v "
 msgid "), or any compatible booth."
 msgstr "), ali drugem kompatibilnem volišču."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", ali "
@@ -117,6 +121,10 @@ msgstr "Potrditvena koda je bila poslana %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "O teh volitvah"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr ""
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -157,6 +165,10 @@ msgstr "Alternativno lahko naložite datoteko z vašo glasovnico:"
 msgid "Alternatively, you can follow the link:"
 msgstr ""
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr ""
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr ""
@@ -165,7 +177,7 @@ msgstr ""
 msgid "Audit data: "
 msgstr ""
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -210,11 +222,23 @@ msgstr "Neveljaven e-poštni naslov!"
 msgid "Bad security code!"
 msgstr "Neveljavna varnostna koda!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr ""
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr ""
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "S spoštovanjem,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Prazen glas"
 
@@ -246,11 +270,11 @@ msgstr "Izračunaj zgoščeno vrednost"
 msgid "Computed fingerprint:"
 msgstr "Zgoščena vrednost:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
-msgstr ""
+msgstr "Potrdi"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr ""
 
@@ -267,14 +291,30 @@ msgstr ""
 msgid "Dear %s,"
 msgstr "Spoštovani %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr ""
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Prenos"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "E-poštni naslov:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr ""
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
+msgstr ""
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
 msgstr ""
 
 #: src/web/clients/election/main.ml:36
@@ -289,13 +329,18 @@ msgstr "Identifikator volitev"
 msgid "Election public URL"
 msgstr ""
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Strežnik za volitve"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Šifrirana glasovnica v formatu JSON"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Šifrirana glasovnica:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -329,7 +374,7 @@ msgstr "Zgoščena vrednost šifriranega rezultata"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Ni dovoljeno"
 
@@ -356,6 +401,14 @@ msgstr ""
 "V naši implementaciji se v primeru enakega števila glasov upošteva vrstni "
 "red kandidatov na glasovnici."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr ""
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Neveljavni prijavni podatki!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr "Vsebuje vse oddane glasovnice v čistopisu in v naključnem vrstnem redu."
@@ -375,6 +428,22 @@ msgstr "Rezultat v obliki JSON"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Jezik:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr ""
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr ""
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr ""
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr ""
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -403,13 +472,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Morda so blokirani piškotki."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr ""
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Naprej"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Ni najdeno"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr ""
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Število sprejetih glasovnic: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "Število odgovorov, ki jih je treba izbrati: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "Število odgovorov, ki jih je treba izbrati: med %d in %d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -431,9 +523,21 @@ msgstr "Geslo:"
 msgid "Please enter "
 msgstr "Vnesite "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Vnesite potrditveno kodo, ki ste jo prejeli po e-pošti:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Vnesite prijavne podatke:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr ""
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -449,13 +553,45 @@ msgstr ""
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr "Prilepite vašo šifrirano glasovnico v obliki JSON v besedilno polje:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr ""
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr ""
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Izberite možnost"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Glasujte z vašo osebno povezavo:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr ""
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Volitve poganja "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr ""
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Nazaj"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -470,6 +606,15 @@ msgstr "Procesiranje glasovnice"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Javna stran volitev:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Vprašanje %d od %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr ""
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -491,6 +636,10 @@ msgstr "Omejen način"
 msgid "Results will be published on the election page"
 msgstr "Rezultati bodo objavljeni na strani volitev"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Pregled in šifriranje"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr ""
@@ -499,7 +648,7 @@ msgstr ""
 msgid "See accepted ballots"
 msgstr "Poglejte sprejete glasovnice"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr ""
 
@@ -522,6 +671,10 @@ msgstr ""
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Začetek"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Korak %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -624,6 +777,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "Za več informacij kontaktirajte:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "Izbranih je premalo odgovorov. Najmanj: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "Izbranih je preveč odgovorov. Največ: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr ""
@@ -696,7 +857,7 @@ msgstr ""
 msgid "You are listed as a voter for the election"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr ""
 
@@ -724,8 +885,16 @@ msgstr ""
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr ""
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
 msgstr ""
 
 #: src/web/server/common/pages_common.ml:571
@@ -736,6 +905,14 @@ msgstr "Trenutno se ne morete prijaviti. Prosimo poskusite kasneje."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr ""
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr ""
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Vaša glasovnica še ni oddana, njena vsebina je:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -755,6 +932,10 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
+msgstr ""
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
 msgstr ""
 
 #: src/web/server/common/mails_voter.ml:207

@@ -94,6 +94,10 @@ msgstr "(tillgänglig i "
 msgid "), or any compatible booth."
 msgstr "), eller i en annan kompatibel röstningsklient."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Lägg till en preferensnivå här"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", eller "
@@ -121,6 +125,10 @@ msgstr "En verifieringskod har skickats till %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "Om valet"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Ovanför position %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -161,6 +169,10 @@ msgstr "Alternativt kan du ladda upp en fil som innehåller din röstsedel:"
 msgid "Alternatively, you can follow the link:"
 msgstr "Alternativt kan du följa länken:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Besvara frågorna"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "Granskningsdata är inte tillgängliga."
@@ -169,7 +181,7 @@ msgstr "Granskningsdata är inte tillgängliga."
 msgid "Audit data: "
 msgstr "Granskningsdata: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -214,11 +226,23 @@ msgstr "Ogiltig e-postadress!"
 msgid "Bad security code!"
 msgstr "Ogiltig säkerhetskod!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Belenios – röstningssida"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Nedanför position %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "Med vänlig hälsning,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Blankröst"
 
@@ -250,11 +274,11 @@ msgstr "Beräkna fingeravtryck"
 msgid "Computed fingerprint:"
 msgstr "Beräknat fingeravtryck:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Bekräfta"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "Det gick inte att hämta serverkonfigurationen!"
 
@@ -271,15 +295,31 @@ msgstr "Röstningsuppgifternas fingeravtryck"
 msgid "Dear %s,"
 msgstr "Hej %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Ta bort den här preferensnivån"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Hämta"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "E-postadress:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "Valets UUID: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "Valets fingeravtryck"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Valets fingeravtryck: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -293,13 +333,18 @@ msgstr "Valets identifierare"
 msgid "Election public URL"
 msgstr "Valets offentliga URL"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Valserver"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Krypterad röstsedel i JSON-format"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Krypterad röstsedel:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -333,7 +378,7 @@ msgstr "Fingeravtryck för den krypterade sammanräkningen"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr "Fingeravtryck för den krypterade sammanräkningen efter blandning:"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Åtkomst nekad"
 
@@ -361,6 +406,14 @@ msgstr ""
 "avgöra vilken kandidat som väljs eller åker ut när flera kandidater har lika "
 "många röster."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Ange röstningsuppgift"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Ogiltig röstningsuppgift!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -381,6 +434,22 @@ msgstr "JSON-resultat"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Språk:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Läs in ett val på den här servern genom att ange dess UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Läs in ett val genom att ange dess parametrar:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Läs in med UUID"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Läs in med parametrar"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -411,13 +480,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Kanske är cookies blockerade."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Flytta till"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Nästa"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Hittades inte"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Inte rangordnad"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Antal godkända röstsedlar: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr "Antal svarsalternativ att välja: %d."
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr "Antal svarsalternativ att välja: mellan %d och %d."
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -439,9 +531,21 @@ msgstr "Lösenord:"
 msgid "Please enter "
 msgstr "Ange "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Ange verifieringskoden du fick via e-post:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Ange din röstningsuppgift:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Sätt betyg på varje kandidat innan du går vidare till nästa steg."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -456,13 +560,45 @@ msgstr ""
 msgid "Please paste your encrypted ballot in JSON format in the following box:"
 msgstr "Klistra in din krypterade röstsedel i JSON-format i följande ruta:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Rangordna kandidaterna efter preferens. Kandidater som inte rangordnats anses ha lika låg preferens."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Spara den så att du senare kan kontrollera att din röst har registrerats."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Du måste välja ett betyg för kandidaten %d."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Välj en kandidatlista och avmarkera de kandidater du inte vill ta med."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Välj ett alternativ"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Rösta här med din personliga länk:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Vänta medan din röstsedel krypteras…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Drivs av "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Preferensnivå %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Föregående"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -477,6 +613,15 @@ msgstr "Behandlar röstsedeln"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Valets offentliga sida:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Fråga %d av %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Rangordnad"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -498,6 +643,10 @@ msgstr "Begränsat läge"
 msgid "Results will be published on the election page"
 msgstr "Resultaten publiceras på valets sida"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Granska och kryptera"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "Fingeravtryck för förseglingsloggen"
@@ -506,7 +655,7 @@ msgstr "Fingeravtryck för förseglingsloggen"
 msgid "See accepted ballots"
 msgstr "Visa godkända röstsedlar"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "Sessionen har löpt ut"
 
@@ -531,6 +680,10 @@ msgstr "Specifikation"
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Starta"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Steg %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -639,6 +792,14 @@ msgstr ""
 msgid "To get more information, please contact:"
 msgstr "Kontakta följande adress för mer information:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr "För få svarsalternativ är valda. Minimum: %d."
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr "För många svarsalternativ är valda. Maximum: %d."
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "Sammanlagd vikt för godkända röstsedlar:"
@@ -713,7 +874,7 @@ msgstr "Du loggar in som valadministratör."
 msgid "You are listed as a voter for the election"
 msgstr "Du är upptagen som väljare i valet"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "Du har inte behörighet att komma åt den här sidan!"
 
@@ -741,9 +902,17 @@ msgstr "Du kan kontrollera om den finns i röstningsurnan på"
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr "Du kan skapa en krypterad röstsedel med kommandoradsverktyget "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Du kan bara ta bort en tom preferensnivå. Flytta först kandidaterna på den till andra preferensnivåer."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "Du kan inte autentisera just nu."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Du kan inte markera en blankröst och ett annat svar samtidigt."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -753,6 +922,14 @@ msgstr "Du kan inte logga in just nu. Försök igen senare."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "Din röst i "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Din röstsedel har krypterats, men ännu inte skickats in!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Din röstsedel finns ännu inte i valurnan och innehåller följande:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -774,6 +951,10 @@ msgstr "Din smarta röstsedelsspårare är"
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "Din smarta röstsedelsspårare är "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Din spårningskod för röstsedeln är:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"

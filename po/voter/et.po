@@ -93,6 +93,10 @@ msgstr "(saadaval "
 msgid "), or any compatible booth."
 msgstr "), või mis tahes ühilduv kabiin."
 
+#: src/web/clients/booth/answers.ml:541
+msgid "+ Add a preference level here"
+msgstr "+ Lisa siia eelistuse tase"
+
 #: src/web/server/common/pages_common.ml:345
 msgid ", or "
 msgstr ", või "
@@ -121,6 +125,10 @@ msgstr "Kinnituskood on saadetud aadressile %s."
 #: src/web/clients/election/home.ml:298
 msgid "About this election"
 msgstr "Selle valimise kohta"
+
+#: src/web/clients/booth/answers.ml:584
+msgid "Above position %d"
+msgstr "Eelmine positsioon %d"
 
 #: src/web/clients/election/ballots.ml:109
 msgid "Accepted ballots"
@@ -163,6 +171,10 @@ msgstr ""
 msgid "Alternatively, you can follow the link:"
 msgstr "Võid ka klõpsata järgmisel lingil:"
 
+#: src/web/clients/booth/page.ml:82
+msgid "Answer to questions"
+msgstr "Vastused küsimustele"
+
 #: src/web/clients/election/home.ml:819
 msgid "Audit data not available."
 msgstr "Auditiandmed puuduvad."
@@ -171,7 +183,7 @@ msgstr "Auditiandmed puuduvad."
 msgid "Audit data: "
 msgstr "Audiiti andmed: "
 
-#: src/web/server/common/pages_common.ml:511
+#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -216,11 +228,23 @@ msgstr "Vale e-posti aadress!"
 msgid "Bad security code!"
 msgstr "Vale turvakood!"
 
+#: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
+msgid "Belenios booth"
+msgstr "Belenios’i hääletusboks"
+
+#: src/web/clients/booth/answers.ml:592
+msgid "Below position %d"
+msgstr "Allpool asuv positsioon %d"
+
 #: src/web/server/common/mails_voter.ml:297
 msgid "Best regards,"
 msgstr "Parimate soovidega,"
 
-#: src/web/clients/election/home.ml:517
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
+#. src/web/clients/booth/recap.ml:40
+#. src/web/clients/booth/answers.ml:155
+#. src/web/clients/booth/answers.ml:59
+#. src/web/clients/election/home.ml:517
 msgid "Blank vote"
 msgstr "Tühi hääl"
 
@@ -252,11 +276,11 @@ msgstr "Arvuta sõrmejälg"
 msgid "Computed fingerprint:"
 msgstr "Arvutatud sõrmejälg:"
 
-#: src/web/server/common/pages_common.ml:486
+#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Kinnita"
 
-#: src/web/clients/jslib/belenios_jslib.ml:147
+#: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
 msgstr "Serveri konfiguratsiooni ei õnnestunud hankida!"
 
@@ -273,15 +297,31 @@ msgstr "Autentimisandmete sõrmejälg"
 msgid "Dear %s,"
 msgstr "Lugupeetud %s,"
 
+#: src/web/clients/booth/answers.ml:519
+msgid "Delete this preference level"
+msgstr "Kustuta see eelistustase"
+
+#: src/web/clients/booth/review.ml:91
+msgid "Download"
+msgstr "Lae alla"
+
 #: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
 msgid "E-mail address:"
 msgstr "E-posti aadress:"
 
+#: src/web/clients/booth/page.ml:136
+msgid "Election UUID: %s"
+msgstr "Valimiste UUID: %s"
+
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
 msgstr "Valimiste sõrmejälg"
+
+#: src/web/clients/booth/page.ml:143
+msgid "Election fingerprint: %s"
+msgstr "Valimiste sõrmejälg: %s"
 
 #: src/web/clients/election/main.ml:36
 msgid "Election home"
@@ -295,13 +335,18 @@ msgstr "Valimiste tunnus"
 msgid "Election public URL"
 msgstr "Valimiste avalik veebilink"
 
-#: src/web/common/pages_common.ml:143 src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
+#. src/web/common/pages_common.ml:134
 msgid "Election server"
 msgstr "Valimisserver"
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
 msgstr "Krüpteeritud hääletussedel JSON-vormingus"
+
+#: src/web/clients/booth/review.ml:135
+msgid "Encrypted ballot:"
+msgstr "Krüpteeritud hääletussedel:"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
@@ -335,7 +380,7 @@ msgstr "Krüpteeritud loenduse sõrmejälg"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:115
 msgid "Forbidden"
 msgstr "Keelatud"
 
@@ -363,6 +408,14 @@ msgstr ""
 "või väljalangemise hetkel võrdne häälte arv, järjekorda, milles kandidaadid "
 "valimistel loetleti."
 
+#: src/web/clients/booth/page.ml:81
+msgid "Input credential"
+msgstr "Sisestage autentimisandmed"
+
+#: src/web/clients/booth/main.ml:225
+msgid "Invalid credential!"
+msgstr "Kehtetu autentimisteave!"
+
 #: src/web/clients/election/home.ml:591
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
@@ -384,6 +437,22 @@ msgstr "JSON-tulemus"
 #: src/web/server/common/pages_common.ml:174 src/web/common/pages_common.ml:94
 msgid "Language:"
 msgstr "Keel:"
+
+#: src/web/clients/booth/main.ml:291
+msgid "Load an election on this server by giving its UUID:"
+msgstr "Laadige valimised sellele serverile, sisestades selle UUID:"
+
+#: src/web/clients/booth/main.ml:296
+msgid "Load any election by giving its parameters:"
+msgstr "Laadige mis tahes valimised, sisestades nende parameetrid:"
+
+#: src/web/clients/booth/main.ml:294
+msgid "Load from UUID"
+msgstr "Laadimine UUID-st"
+
+#: src/web/clients/booth/main.ml:299
+msgid "Load from parameters"
+msgstr "Laadimine parameetrite alusel"
 
 #: src/web/clients/election/ballots.ml:91
 msgid "Loading..."
@@ -414,13 +483,36 @@ msgstr ""
 msgid "Maybe cookies are blocked."
 msgstr "Võib-olla on küpsised blokeeritud."
 
+#: src/web/clients/booth/answers.ml:388
+msgid "Move to"
+msgstr "Mine"
+
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
+#. src/web/clients/booth/main.ml:212
+msgid "Next"
+msgstr "Järgmine"
+
 #: src/web/server/common/site_common.ml:37
 msgid "Not found"
 msgstr "Ei leitud"
 
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
+#. src/web/clients/booth/answers.ml:575
+#. src/web/clients/booth/answers.ml:481
+msgid "Not ranked"
+msgstr "Pingeritta ei kuulu"
+
 #: src/web/clients/election/home.ml:661
 msgid "Number of accepted ballots: "
 msgstr "Heakskiidetud hääletussedelite arv: "
+
+#: src/web/clients/booth/questions.ml:38
+msgid "Number of answers to select: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:41
+msgid "Number of answers to select: between %d and %d."
+msgstr ""
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
@@ -442,9 +534,21 @@ msgstr "Parool:"
 msgid "Please enter "
 msgstr "Palun sisestage "
 
+#: src/web/clients/booth/questions.ml:68
+msgid "Please enter non-negative integers."
+msgstr ""
+
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Palun sisestage e-kirjas saadud kinnituskood:"
+
+#: src/web/clients/booth/main.ml:211
+msgid "Please enter your credential:"
+msgstr "Palun sisestage oma autentimisandmed:"
+
+#: src/web/clients/booth/questions.ml:48
+msgid "Please grade each candidate before moving on to next step."
+msgstr "Palun hinnake iga kandidaati enne järgmise sammu juurde liikumist."
 
 #: src/web/server/common/pages_common.ml:274
 msgid "Please log in:"
@@ -462,13 +566,45 @@ msgstr ""
 "Palun kleepige oma krüpteeritud hääletussedel JSON-vormingus järgmisesse "
 "lahtrisse:"
 
+#: src/web/clients/booth/questions.ml:50
+msgid "Please rank candidates by preference. Unranked candidates, if any, are considered (equally) less preferred."
+msgstr "Palun järjestage kandidaadid eelistuse järgi. Järjestamata kandidaate, kui neid on, loetakse (võrdselt) vähem eelistatavateks."
+
+#: src/web/clients/booth/review.ml:80
+msgid "Please save it to check later that your vote has been taken into account."
+msgstr "Palun salvestage see, et saaksite hiljem kontrollida, kas teie hääl on arvesse võetud."
+
+#: src/web/clients/booth/questions.ml:66
+msgid "Please select a grade for candidate %d."
+msgstr "Palun valige kandidaadi %d hinne."
+
+#: src/web/clients/booth/questions.ml:44
+msgid "Please select a list of candidates and unselect any candidates you do not wish to include."
+msgstr "Palun valige kandidaatide nimekiri ja tühistage valik nende kandidaatide puhul, keda te nimekirja lisada ei soovi."
+
+#: src/web/clients/booth/answers.ml:263
+msgid "Please select an option"
+msgstr "Palun valige üks variant"
+
 #: src/web/server/common/mails_voter.ml:116
 msgid "Please vote here using your personal link:"
 msgstr "Palun hääletage siin, kasutades oma isiklikku linki:"
 
+#: src/web/clients/booth/review.ml:113
+msgid "Please wait while your ballot is being encrypted…"
+msgstr "Palun oodake, kuni teie hääletussedel krüpteeritakse…"
+
 #: src/web/common/pages_common.ml:65
 msgid "Powered by "
 msgstr "Toetab "
+
+#: src/web/clients/booth/recap.ml:157 src/web/clients/booth/answers.ml:479
+msgid "Preference %d"
+msgstr "Eelistus %d"
+
+#: src/web/clients/booth/review.ml:122 src/web/clients/booth/questions.ml:119
+msgid "Previous"
+msgstr "Eelmine"
 
 #: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
@@ -483,6 +619,15 @@ msgstr "Hääletussedelite töötlemine"
 #: src/web/server/common/mails_voter.ml:133
 msgid "Public page of the election:"
 msgstr "Valimiste avalik lehekülg:"
+
+#: src/web/clients/booth/questions.ml:164
+msgid "Question %d of %d"
+msgstr "Küsimus %d / %d"
+
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
+#. src/web/clients/booth/answers.ml:590
+msgid "Ranked"
+msgstr "Pingerida"
 
 #: src/web/clients/election/home.ml:465
 msgid "Raw events"
@@ -504,6 +649,10 @@ msgstr "Piiratud režiim"
 msgid "Results will be published on the election page"
 msgstr "Tulemused avaldatakse valimiste lehel"
 
+#: src/web/clients/booth/page.ml:83
+msgid "Review and encrypt"
+msgstr "Vaata üle ja krüpti"
+
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
 msgstr "Pitserilogi sõrmejälg"
@@ -512,7 +661,7 @@ msgstr "Pitserilogi sõrmejälg"
 msgid "See accepted ballots"
 msgstr "Vaata heakskiidetud hääletussedelid"
 
-#: src/web/clients/common/cast.ml:79
+#: src/web/clients/common/cast.ml:87
 msgid "Session expired"
 msgstr "Seanss on aegunud"
 
@@ -537,6 +686,10 @@ msgstr "Tehnilised andmed"
 #: src/web/clients/election/home.ml:786
 msgid "Start"
 msgstr "Alusta"
+
+#: src/web/clients/booth/page.ml:121
+msgid "Step %d"
+msgstr "Samm %d"
 
 #: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
@@ -643,6 +796,14 @@ msgstr "Hääletamiseks on vaja ka parooli, mis saadetakse teile eraldi e-kirjas
 msgid "To get more information, please contact:"
 msgstr "Lisateabe saamiseks võtke ühendust:"
 
+#: src/web/clients/booth/questions.ml:61
+msgid "Too few answers are selected. Minimum: %d."
+msgstr ""
+
+#: src/web/clients/booth/questions.ml:63
+msgid "Too many answers are selected. Maximum: %d."
+msgstr ""
+
 #: src/web/clients/election/home.ml:641
 msgid "Total weight of accepted ballots:"
 msgstr "Vastuvõetud hääletussedelite kogukaal:"
@@ -717,7 +878,7 @@ msgstr "Te logite sisse administraatorina."
 msgid "You are listed as a voter for the election"
 msgstr "Te olete valimiste valijate nimekirjas"
 
-#: src/web/server/common/site_common.ml:113
+#: src/web/server/common/site_common.ml:114
 msgid "You are not allowed to access this page!"
 msgstr "Teil ei ole lubatud sellele lehele siseneda!"
 
@@ -745,9 +906,17 @@ msgstr "Saate kontrollida, kas see on valimiskastis olemas, mis asub aadressil"
 msgid "You can create an encrypted ballot by using the command-line tool "
 msgstr "Krüpteeritud hääletussedeli saab luua käsurea tööriista abil "
 
+#: src/web/clients/booth/answers.ml:507
+msgid "You can delete a level of preference only if it is empty. Please first move the candidates it contains to other preference levels."
+msgstr "Eelistustaset saab kustutada ainult siis, kui see on tühi. Palun paigutage esmalt selles sisalduvad kandidaadid teistesse eelistustasemetesse."
+
 #: src/web/server/common/pages_common.ml:506
 msgid "You cannot authenticate right now."
 msgstr "Hetkel ei ole võimalik sisse logida."
+
+#: src/web/clients/booth/questions.ml:59
+msgid "You cannot check blank vote and another answer."
+msgstr "Sa ei saa märkida nii tühja vastust kui ka mõnda teist vastust."
 
 #: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
@@ -757,6 +926,14 @@ msgstr "Hetkel ei ole sisselogimine võimalik. Palun proovi hiljem uuesti."
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
 msgstr "Teie hääletussedel "
+
+#: src/web/clients/booth/review.ml:55
+msgid "Your ballot has been encrypted, but not cast yet!"
+msgstr "Teie hääletussedel on krüpteeritud, kuid veel ei ole hääletatud!"
+
+#: src/web/clients/booth/review.ml:142
+msgid "Your ballot is not yet in the ballot box, and has the following content:"
+msgstr "Teie hääletussedel ei ole veel valimiskastis ja selle sisu on järgmine:"
 
 #: src/web/server/common/mails_voter.ml:175
 msgid "Your credential for election %s"
@@ -778,6 +955,10 @@ msgstr "Teie nutikas hääletusjälgija on"
 #: src/web/common/pages_common.ml:239
 msgid "Your smart ballot tracker is "
 msgstr "Teie nutikas häältelugemise jälgija on "
+
+#: src/web/clients/booth/review.ml:58
+msgid "Your smart ballot tracker is:"
+msgstr "Teie nutikas hääletusjälgija on:"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"
