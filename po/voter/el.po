@@ -184,7 +184,7 @@ msgstr "Τα δεδομένα ελέγχου δεν είναι διαθέσιμ�
 msgid "Audit data: "
 msgstr "Δεδομένα ελέγχου: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -194,7 +194,7 @@ msgstr "Ταυτοποίηση"
 msgid "Authenticate with %s"
 msgstr "Ταυτοποίηση με %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "Ταυτοποίηση"
 
@@ -277,9 +277,13 @@ msgstr "Υπολογισμός αποτυπώματος"
 msgid "Computed fingerprint:"
 msgstr "Υπολογισμένο αποτύπωμα:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Επιβεβαίωση"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -381,7 +385,7 @@ msgstr "Αποτύπωμα της κρυπτογραφημένης καταμέ�
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "Απαγορεύεται η πρόσβαση"
 
@@ -887,7 +891,7 @@ msgstr "Πραγματοποιείτε ταυτοποίηση ως διαχει�
 msgid "You are listed as a voter for the election"
 msgstr "Είστε εγγεγραμμένος ως ψηφοφόρος για την ψηφοφορία"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "Δεν επιτρέπεται η πρόσβασή σας σε αυτή τη σελίδα!"
 

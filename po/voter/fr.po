@@ -182,7 +182,7 @@ msgstr "Données d'audit non disponibles."
 msgid "Audit data: "
 msgstr "Données d'audit : "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -192,7 +192,7 @@ msgstr "Authentification"
 msgid "Authenticate with %s"
 msgstr "Authentifier avec %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "Authentification"
 
@@ -276,9 +276,13 @@ msgstr "Calculer l'empreinte"
 msgid "Computed fingerprint:"
 msgstr "Empreinte calculée :"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Confirmer"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -380,7 +384,7 @@ msgstr "Empreinte du résultat chiffré"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr "Empreinte du résultat chiffré après les mélanges :"
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "Interdit"
 
@@ -879,7 +883,7 @@ msgstr "Vous êtes en train de vous authentifier en tant qu'administrateur."
 msgid "You are listed as a voter for the election"
 msgstr "Vous êtes enregistré(e) en tant qu'électeur(trice) pour l'élection"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "Vous n'avez pas le droit d'accéder à cette page !"
 

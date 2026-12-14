@@ -188,7 +188,7 @@ msgstr "Dane audytu nie są dostępne."
 msgid "Audit data: "
 msgstr "Dane audytu: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -198,7 +198,7 @@ msgstr "Uwierzytelnij"
 msgid "Authenticate with %s"
 msgstr "Uwierzytelnij się przy pomocy %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "Uwierzytelnienie"
 
@@ -281,9 +281,13 @@ msgstr "Oblicz cyfrowy skrót"
 msgid "Computed fingerprint:"
 msgstr "Obliczony cyfrowy skrót:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Potwierdź"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -385,7 +389,7 @@ msgstr "Cyfrowy skrót zaszyfrowanego wyniku głosowania"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "Zabronione"
 
@@ -883,7 +887,7 @@ msgstr "Uwierzytelniasz się jako administrator."
 msgid "You are listed as a voter for the election"
 msgstr "Jesteś na liście uprawnionych do głosowania w głosowaniu"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "Nie masz dostępu do tej strony!"
 

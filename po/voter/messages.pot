@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 08:59+0000\n"
+"POT-Creation-Date: 2026-12-14 14:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -174,7 +174,7 @@ msgstr ""
 msgid "Audit data: "
 msgstr ""
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -184,7 +184,7 @@ msgstr ""
 msgid "Authenticate with %s"
 msgstr ""
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr ""
 
@@ -265,8 +265,12 @@ msgstr ""
 msgid "Computed fingerprint:"
 msgstr ""
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
+msgstr ""
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
 msgstr ""
 
 #: src/web/clients/common/cast.ml:59
@@ -369,7 +373,7 @@ msgstr ""
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr ""
 
@@ -844,7 +848,7 @@ msgstr ""
 msgid "You are listed as a voter for the election"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr ""
 

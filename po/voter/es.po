@@ -182,7 +182,7 @@ msgstr "Los datos de auditoría no están disponibles."
 msgid "Audit data: "
 msgstr "Datos para auditoría: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -192,7 +192,7 @@ msgstr "Autenticar"
 msgid "Authenticate with %s"
 msgstr "Autenticar con %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "Autenticación"
 
@@ -275,9 +275,13 @@ msgstr "Procesar huella digital"
 msgid "Computed fingerprint:"
 msgstr "Procesar huella digital:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Confirmar"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -379,7 +383,7 @@ msgstr "Huella digital del recuento cifrado"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr "Huella digital del recuento cifrado tras las barajadas:"
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "Prohibido"
 
@@ -877,7 +881,7 @@ msgstr "Usted se está autenticando como administrador."
 msgid "You are listed as a voter for the election"
 msgstr "Usted está registrada/o como votante para la elección"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "¡Usted no tiene permisos para acceder a esta página!"
 

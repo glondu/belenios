@@ -177,7 +177,7 @@ msgstr "தணிக்கை தரவு கிடைக்கவில்ல�
 msgid "Audit data: "
 msgstr "தணிக்கை தரவு: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -187,7 +187,7 @@ msgstr "அங்கீகரிக்கவும்"
 msgid "Authenticate with %s"
 msgstr "%s உடன் அங்கீகரிக்கவும்"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "ஏற்பு"
 
@@ -271,9 +271,13 @@ msgstr "கைரேகை கணக்கிடுங்கள்"
 msgid "Computed fingerprint:"
 msgstr "கணக்கிடப்பட்ட கைரேகை:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "உறுதிப்படுத்தவும்"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -375,7 +379,7 @@ msgstr "மறைகுறியாக்கப்பட்ட எண்ணி�
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "தடைசெய்யப்பட்டுள்ளது"
 
@@ -868,7 +872,7 @@ msgstr "நீங்கள் ஒரு நிர்வாகியாக அங
 msgid "You are listed as a voter for the election"
 msgstr "நீங்கள் தேர்தலுக்கான வாக்காளராக பட்டியலிடப்பட்டுள்ளீர்கள்"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "இந்த பக்கத்தை அணுக உங்களுக்கு இசைவு இல்லை!"
 

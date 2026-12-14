@@ -175,7 +175,7 @@ msgstr "ບໍ່ມີຂໍ້ມູນການກວດສອບ."
 msgid "Audit data: "
 msgstr "ຂໍ້ມູນການກວດສອບ: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -185,7 +185,7 @@ msgstr "ຢືນຢັນຕົວຕົນ"
 msgid "Authenticate with %s"
 msgstr "ຢືນຢັນຕົວຕົນດ້ວຍ %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "ການຢືນຢັນຕົວຕົນ"
 
@@ -267,9 +267,13 @@ msgstr "ຄິດໄລ່ລາຍນິ້ວມື (fingerprint)"
 msgid "Computed fingerprint:"
 msgstr "ລາຍນິ້ວມືທີ່ຄິດໄລ່ໄດ້:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "ຢືນຢັນ"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -371,7 +375,7 @@ msgstr "ລາຍນິ້ວມືຂອງການນັບຄະແນນທ
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "ຖືກຫ້າມ"
 
@@ -855,7 +859,7 @@ msgstr "ທ່ານກຳລັງຢືນຢັນຕົວຕົນໃນນ
 msgid "You are listed as a voter for the election"
 msgstr "ທ່ານມີລາຍຊື່ເປັນຜູ້ມີສິດເລືອກຕັ້ງສຳລັບການເລືອກຕັ້ງ"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງໜ້ານີ້!"
 

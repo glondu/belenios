@@ -175,7 +175,7 @@ msgstr "נתוני הביקורת אינם זמינים."
 msgid "Audit data: "
 msgstr "נתוני ביקורת: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -185,7 +185,7 @@ msgstr "אימות"
 msgid "Authenticate with %s"
 msgstr "אימות באמצעות %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "אימות"
 
@@ -268,9 +268,13 @@ msgstr "חישוב טביעת אצבע"
 msgid "Computed fingerprint:"
 msgstr "טביעת האצבע שחושבה:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "אישור"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -372,7 +376,7 @@ msgstr "טביעת אצבע של ספירת הקולות המוצפנת"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "הגישה אסורה"
 
@@ -854,7 +858,7 @@ msgstr "אתם מבצעים אימות כמנהלי בחירות."
 msgid "You are listed as a voter for the election"
 msgstr "אתם מופיעים כבוחרים בבחירות"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "אינכם רשאים לגשת לעמוד זה!"
 

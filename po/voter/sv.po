@@ -181,7 +181,7 @@ msgstr "Granskningsdata är inte tillgängliga."
 msgid "Audit data: "
 msgstr "Granskningsdata: "
 
-#: src/web/clients/booth/page.ml:84 src/web/server/common/pages_common.ml:511
+#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
 msgid "Authenticate"
@@ -191,7 +191,7 @@ msgstr "Autentisera"
 msgid "Authenticate with %s"
 msgstr "Autentisera med %s"
 
-#: src/web/server/common/mails_voter.ml:304
+#: src/web/clients/booth/page.ml:84 src/web/server/common/mails_voter.ml:304
 msgid "Authentication"
 msgstr "Autentisering"
 
@@ -274,9 +274,13 @@ msgstr "Beräkna fingeravtryck"
 msgid "Computed fingerprint:"
 msgstr "Beräknat fingeravtryck:"
 
-#: src/web/clients/booth/page.ml:85 src/web/server/common/pages_common.ml:486
+#: src/web/server/common/pages_common.ml:486
 msgid "Confirm"
 msgstr "Bekräfta"
+
+#: src/web/clients/booth/page.ml:85
+msgid "Confirmation"
+msgstr ""
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -378,7 +382,7 @@ msgstr "Fingeravtryck för den krypterade sammanräkningen"
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr "Fingeravtryck för den krypterade sammanräkningen efter blandning:"
 
-#: src/web/server/common/site_common.ml:115
+#: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
 msgstr "Åtkomst nekad"
 
@@ -874,7 +878,7 @@ msgstr "Du loggar in som valadministratör."
 msgid "You are listed as a voter for the election"
 msgstr "Du är upptagen som väljare i valet"
 
-#: src/web/server/common/site_common.ml:114
+#: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
 msgstr "Du har inte behörighet att komma åt den här sidan!"
 
