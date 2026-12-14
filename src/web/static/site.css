@@ -1,17 +1,3 @@
-@import "../../../vendor/css/style.css";
-@import "../../../vendor/css/superfish.css";
-
-/* UI Components try to respect [BEM](http://getbem.com/naming/) for the naming of their CSS classes */
-@import "../../../frontend/booth/components/PageHeader.css";
-@import "../../../frontend/booth/components/Progress.css";
-@import "../../../frontend/booth/components/PageFooter.css";
-@import "../../../frontend/booth/components/NiceButton.css";
-@import "../../../frontend/booth/components/NiceInput.css";
-@import "../../../frontend/booth/components/common.css";
-
-@import "./common.css";
-@import "./NavMenu.css";
-
 #main {
   padding: 18px;
 }

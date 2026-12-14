@@ -1,5 +1,3 @@
-@import "common.css"; /* This component requires common `.clickable` */
-
 .candidate-with-checkbox {
   background-color: var(--candidate-background);
   border-radius: var(--radius-md);

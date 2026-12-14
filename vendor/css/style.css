@@ -1,4 +1,4 @@
-@import url('reset.css');@import url('styled-elements.css');.clear{clear:both;height:1px;}
+.clear{clear:both;height:1px;}
 .inv{display:none;}
 .alignleft{float:left;margin:5px 10px 5px 0px;}
 body{line-height:1;color:#282828;background:#E5E4E2;font-family:Arial, Helvetica, sans-serif;font-size:100%;}

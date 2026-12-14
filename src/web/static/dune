@@ -2,7 +2,66 @@
  (files
   (glob_files
    (*.png with_prefix static))
-  (glob_files
-   (*.css with_prefix static/css)))
+  (app2.css as static/css/app2.css)
+  (MainMenu.css as static/css/MainMenu.css)
+  (MainZone.css as static/css/MainZone.css)
+  (NavMenu.css as static/css/NavMenu.css)
+  (app.bundle.css as static/css/app.bundle.css)
+  (site.bundle.css as static/css/site.bundle.css))
  (section share)
  (package belenios-server))
+
+; In the following bundles, the order matters: for equally specific selectors,
+; the last rule wins.
+
+; The files in components/ try to respect BEM (https://getbem.com/naming/) for
+; the naming of their CSS classes.
+
+; Used by the voting booth and the administration interface
+
+(rule
+ (with-stdout-to
+  app.bundle.css
+  (cat
+   components/PageHeader.css
+   components/Progress.css
+   components/InputCredentialSection.css
+   components/common.css
+   components/CandidateWithCheckbox.css
+   components/ClassicVoteCandidatesList.css
+   components/QuestionWithVotableAnswers.css
+   components/PageFooter.css
+   components/NiceButton.css
+   components/VoteNavigation.css
+   components/NiceInput.css
+   components/LoadingSpinner.css
+   components/WholeVoteRecap.css
+   components/ReviewEncryptSection.css
+   components/MajorityJudgmentVoteBigCandidatesList.css
+   components/MajorityJudgmentVoteSmallCandidatesList.css
+   components/PreferentialVotingCandidatesList.css
+   components/PreferentialVotingWithoutEqualityColumn.css
+   components/CandidateList.css
+   components/ListsVoteCandidatesList.css
+   components/select-css.css
+   app.css)))
+
+; Used by the other pages
+
+(rule
+ (with-stdout-to
+  site.bundle.css
+  (cat
+   ../../../vendor/css/reset.css
+   ../../../vendor/css/styled-elements.css
+   ../../../vendor/css/style.css
+   ../../../vendor/css/superfish.css
+   components/PageHeader.css
+   components/Progress.css
+   components/PageFooter.css
+   components/NiceButton.css
+   components/NiceInput.css
+   components/common.css
+   common.css
+   NavMenu.css
+   site.css)))
