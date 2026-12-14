@@ -1,0 +1,13 @@
+(executable
+ (name main)
+ (modes js)
+ (libraries belenios_js booth_model)
+ (preprocess
+  (pps js_of_ocaml-ppx)))
+
+(install
+ (files
+  (main.bc.js as static/booth.js)
+  (booth.html as apps/booth.html))
+ (section share)
+ (package belenios-server))

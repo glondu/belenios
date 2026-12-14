@@ -115,6 +115,11 @@
   font-size: 12px;
 }
 
+/* without drag-and-drop handle */
+.preferential-voting__candidate-label:first-child {
+  padding-left: 8px;
+}
+
 .preferential-voting__candidate-select-destination {
   font-size: 11px;
   vertical-align: middle;

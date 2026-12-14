@@ -1,0 +1,3 @@
+(library
+ (name booth_model)
+ (libraries belenios-lib))

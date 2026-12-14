@@ -55,20 +55,6 @@ module Make (Config : CONFIG) = struct
       ~selector:
         (Printf.sprintf "%s option[value=\"%s\"]" (candidate_selector i j) value)
 
-  (* Move candidate j of question i one position down by keyboard
-     drag-and-drop *)
-  let drag_candidate_down (session : Webdriver.helpers) i j =
-    let@ e =
-      session#with_single_element ~selector:(candidate_selector i j) ()
-    in
-    let* () = session#send_keys e " " in
-    let* () = Lwt_unix.sleep 0.5 in
-    (* ArrowDown *)
-    let* () = session#send_keys e "\u{E015}" in
-    let* () = Lwt_unix.sleep 0.5 in
-    let* () = session#send_keys e " " in
-    Lwt_unix.sleep 1.
-
   let visible_question =
     ".question-with-votable-answers:not(.question-with-votable-answers--hidden)"
 
@@ -141,8 +127,8 @@ module Make (Config : CONFIG) = struct
           let* () = move 2 "ranked~0" in
           (* move above a candidate placed after: 0 2 1 *)
           let* () = move 2 "ranked~2" in
-          (* drag one position down: 2 0 1 *)
-          let* () = drag_candidate_down session i 0 in
+          (* move below the next candidate: 2 0 1 *)
+          let* () = move 0 "ranked~2" in
           session#click_on ~selector:".vote-navigation__next-button"
     | Admin.Majority_judgment { answers; _ } ->
         (* Give the worst, best and middle grades to the three answers
