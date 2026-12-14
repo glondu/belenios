@@ -38,12 +38,12 @@
     "review_ballot_for_questions": "投票がまだ投票箱に送信されていませんが、以下の内容となっています：",
     "question_x_of_y": "質問{{current_question}}／{{number_of_questions}}",
     "lists_question_description": "候補のリストを選んでから、票を外したい候補から選択を取り外してください。",
-    "alert_question_constraint_no_less_than_min_0": "この質問には{{count}}以上の候補を選ばなければなりません。",
-    "alert_question_constraint_no_more_than_max_0": "この質問には{{count}}未満の候補を選ばなければなりません。",
+    "alert_too_few_answers_minimum_is_x": "選択された候補が少なすぎます。最小数：{{min}}。",
+    "alert_too_many_answers_maximum_is_x": "選択された候補が多すぎます。最大数：{{max}}。",
     "preferential_voting_ranked": "順位付け済み",
     "preferential_voting_without_equality_move_candidate_above_position_x": "{{index}}より上に",
     "preferential_voting_without_equality_move_candidate_below_position_x": "{{index}}より下に",
-    "ask_to_select_x_answers_0": "候補を{{count}}つ選んでください。",
-    "ask_to_select_between_x_and_y_answers_0": "候補を{{min}}以上{{count}}以下を選んでください。",
+    "number_of_answers_to_select_is_x": "選択する候補の数：{{number}}。",
+    "number_of_answers_to_select_is_between_x_and_y": "選択する候補の数：{{min}}以上{{max}}以下。",
     "download_tracker_label": "ダウンロード"
 }
