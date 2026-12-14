@@ -25,6 +25,10 @@ open Belenios_web_api
 
 val post_ballot : uuid -> ballot:json -> (string, cast_error) result Lwt.t
 
+val get_configuration : unit -> configuration Lwt.t
+(** Get from the server the configuration needed by the functions below. Raises
+    [Failure] with a translated message if this is not possible. *)
+
 val confirmation :
   configuration ->
   Election.t ->

@@ -25,7 +25,6 @@ open Js_of_ocaml_lwt
 open Js_of_ocaml_tyxml
 open Belenios
 open Belenios_js.Common
-open Belenios_js.Session
 module Voting = Belenios_js.Voting
 
 class type renderingFunctions = object
@@ -137,14 +136,6 @@ let js_of_encrypted_ballot { Voting.ballot; tracker } : encryptedBallot Js.t =
     val ballot = Js.string ballot
     val tracker = Js.string tracker
   end
-
-let get_configuration () =
-  let* x = Api.(get configuration `Nobody) in
-  match x with
-  | Ok (x, _) -> Lwt.return x
-  | Error _ ->
-      let open (val !Belenios_js.I18n.gettext) in
-      failwith @@ s_ "Could not get server configuration!"
 
 let makeEngine (e : engine_) : engine Js.t =
   object%js
@@ -258,7 +249,7 @@ let makeEngine (e : engine_) : engine Js.t =
         | None, None -> failwith "there is no result to show"
       in
       container##.innerHTML := Js.string "";
-      let* configuration = get_configuration () in
+      let* configuration = Belenios_js.Cast.get_configuration () in
       let* content =
         match result with
         | `Rejected error ->

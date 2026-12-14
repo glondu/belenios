@@ -50,6 +50,14 @@ let post_ballot uuid ~ballot =
       | _ | (exception _) -> fail ())
   | _ -> fail ()
 
+let get_configuration () =
+  let* x = Api.(get configuration `Nobody) in
+  match x with
+  | Ok (x, _) -> Lwt.return x
+  | Error _ ->
+      let open (val !I18n.gettext) in
+      failwith @@ s_ "Could not get server configuration!"
+
 let confirmation configuration election result =
   let module B = struct
     module Xml = Tyxml_js.Xml
