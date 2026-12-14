@@ -107,6 +107,34 @@ scenarios-complex:
       scenario demo mj 1 none none email
       scenario demo lists 1 none none email
 
+# To be removed when the booth written in OCaml replaces the React one
+scenarios-ocaml-booth:
+  extends: .base
+  stage: test
+  script:
+    - source ~/env.sh
+    # Use the booth written in OCaml instead of the React one
+    - cp _run/usr/share/belenios-server/apps/booth.html _run/usr/share/belenios-server/apps/vote.html
+    # Run automated test scenarios with each type of question
+    - BELENIOS_HEADLESS=1
+      BELENIOS_SCENARIO_RETRIES=3
+      BELENIOS_WINDOW_WIDTH=800
+      BELENIOS_WINDOW_HEIGHT=600
+      PATH=$PWD/_run/usr/bin:$PATH
+      GIT_AUTHOR_NAME="Continuous Integration"
+      GIT_AUTHOR_EMAIL="ci@example.org"
+      GIT_COMMITTER_NAME="Continuous Integration"
+      GIT_COMMITTER_EMAIL="ci@example.org"
+      dune exec -- tests/webdriver/main.exe
+      run "BELENIOS_SENDMAIL=tests/sendmail_fake.sh exec demo/run-server.sh"
+      tmpdir /tmp
+      run "LC_ALL=C.UTF-8 exec geckodriver --port=4444"
+      scenario demo two 1 none none email
+      scenario demo schulze 1 none none email
+      scenario demo stv 1 none none email
+      scenario demo mj 1 none none email
+      scenario demo lists 1 none none email
+
 opam-bootstrap:
   stage: test
   image: ocaml/opam:debian-13-ocaml-5.4
