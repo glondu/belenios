@@ -67,10 +67,8 @@ let generate_threshold (type a b) (w : (a, b) group) context ~uuid ~token ~index
   let module T = Trustees.MakePedersen (C) in
   let seed, cert = T.step1 context in
   Common.seed := Some seed;
-  let fingerprint =
-    sha256_b64
-    @@ !+(cert_keys_d G.t_d (pedersen_context_d index_d)) cert.message
-  in
+  (* the same as in basic mode, and as published by the server *)
+  let fingerprint = G.to_string cert.message.verification |> sha256_b64 in
   let public_key = Desc.Json.to_json [%desc_of_group: _ pedersen_cert] cert in
   let mime_type = "application/json"
   and filename uuid =
