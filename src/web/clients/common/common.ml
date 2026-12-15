@@ -32,8 +32,6 @@ let document = Dom_html.document
 let ( let&& ) = Js.Opt.bind
 let ( let&&* ) x f = Js.Opt.case x (fun () -> Lwt.return_unit) f
 let ( let$ ) = Js.Opt.iter
-let ( let&$ ) x f = Option.iter f x
-let ( let&|&& ) x f = match x with None -> Js.null | Some x -> f x
 let return_unit = Js.some ()
 let alert s = Dom_html.window##alert (Js.string s)
 let confirm s = Dom_html.window##confirm (Js.string s) |> Js.to_bool
@@ -95,11 +93,6 @@ let get_checked id =
   | Some x -> x
   | None -> Printf.ksprintf failwith "<input> %s is missing" id
 
-let set_input id z =
-  Option.iter
-    (fun x -> x##.value := Js.string z)
-    (Dom_html.getElementById_coerce id Dom_html.CoerceTo.input)
-
 let get_select_opt id =
   Option.map
     (fun x -> Js.to_string x##.value)
@@ -110,52 +103,10 @@ let get_select id =
   | Some x -> x
   | None -> Printf.ksprintf failwith "<select> %s is missing" id
 
-let set_select id z =
-  Option.iter
-    (fun x -> x##.value := Js.string z)
-    (Dom_html.getElementById_coerce id Dom_html.CoerceTo.select)
-
-let set_element_display id x =
-  let$ e = document##getElementById (Js.string id) in
-  e##.style##.display := Js.string x
-
-let set_download id mime_type fn x =
-  let x = encode_data_uri ~mime_type x in
-  match Dom_html.getElementById_coerce id Dom_html.CoerceTo.a with
-  | None -> ()
-  | Some e ->
-      e##setAttribute (Js.string "download") (Js.string fn);
-      e##.href := Js.string x
-
-let get_content x =
-  Js.Opt.get
-    (let&& e = document##getElementById (Js.string x) in
-     let&& x = e##.textContent in
-     Js.some (Js.to_string x))
-    (fun () -> x)
-
 let set_content id x =
   let$ e = document##getElementById (Js.string id) in
   let t = document##createTextNode (Js.string x) in
   Dom.appendChild e t
-
-let append_with_br e x =
-  let rec loop = function
-    | [] -> ()
-    | x :: xs ->
-        Dom.appendChild e (Dom_html.createBr document);
-        Dom.appendChild e (document##createTextNode (Js.string x));
-        loop xs
-  in
-  match split_on_br x with
-  | [] -> ()
-  | x :: xs ->
-      Dom.appendChild e (document##createTextNode (Js.string x));
-      loop xs
-
-let set_content_with_br id x =
-  let$ e = document##getElementById (Js.string id) in
-  append_with_br e x
 
 let clear_content (e : #Dom.node Js.t) = e##.innerHTML := Js.string ""
 
@@ -164,43 +115,6 @@ let replace_contents container contents =
   List.iter
     (fun x -> Dom.appendChild container (Tyxml_js.To_dom.of_node x))
     contents
-
-let clear_content_by_id id =
-  let$ e = document##getElementById (Js.string id) in
-  clear_content e
-
-let run_handler handler () =
-  try handler ()
-  with e ->
-    let msg = "Unexpected error: " ^ Printexc.to_string e in
-    alert msg
-
-let extract_uuid_and_token x =
-  let n = String.length x in
-  let i = if n > 1 && x.[0] = '#' then 1 else 0 in
-  let& j = String.index_opt x '-' in
-  let uuid = String.sub x i (j - i) in
-  let token = String.sub x (j + 1) (n - j - 1) in
-  Some (uuid, token)
-
-let set_form_target id target uuid token =
-  let action =
-    [ ("uuid", uuid); ("token", token) ] |> Url.encode_arguments |> fun x ->
-    Printf.sprintf "%s?%s" target x
-  in
-  let$ form = document##getElementById (Js.string id) in
-  let$ form = Dom_html.CoerceTo.form form in
-  form##.action := Js.string action
-
-let redirect_if_admin target uuid token cont =
-  let* x = with_busy (fun () -> Http.get !!"api-token") in
-  if x.code = 200 then (
-    let url = Printf.sprintf "%s/%s/%s" target uuid token in
-    Dom_html.window##.location##replace (Js.string url);
-    Lwt.return_unit)
-  else (
-    set_element_display "initially_hidden_content" "block";
-    cont ())
 
 let lwt_handler f =
   let@ _ = Dom_html.handler in
@@ -312,28 +226,6 @@ let scrollIntoViewById id =
       end
   in
   Lwt.return_unit
-
-open Js
-
-class type window = object
-  inherit Dom_html.window
-  method opener : window t opt prop
-end
-
-class type messageEvent = object
-  inherit Dom_html.event
-  method origin : js_string t readonly_prop
-  method data : Js.Unsafe.any readonly_prop
-  method source : window t readonly_prop
-end
-
-module Event = struct
-  open Dom_html.Event
-
-  let message : messageEvent Js.t typ = make "message"
-end
-
-let coerce_window : Dom_html.window t -> window t = Js.Unsafe.coerce
 
 let make_login_target ~state =
   let params = Url.encode_arguments [ ("state", state) ] in

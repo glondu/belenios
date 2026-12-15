@@ -20,9 +20,7 @@
 (**************************************************************************)
 
 let belenios = "https://www.belenios.net/"
-let setup = "https://www.belenios.net/setup.html"
 let translation = "https://www.belenios.net/translation.html"
-let mixnet = "https://www.belenios.net/mixnet.html"
 
 let cred_instructions =
   "https://www.belenios.net/instructions.html#instructions-for-the-credential-authority"

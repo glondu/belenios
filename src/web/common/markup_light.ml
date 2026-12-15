@@ -36,11 +36,6 @@ and render_item p i = function
 
 exception Unsupported of string
 
-let rec attr_assoc attr = function
-  | [] -> None
-  | ((_, name), value) :: _ when name = attr -> Some value
-  | _ :: xs -> attr_assoc attr xs
-
 let rec markup_of_xml = function
   | Xml.PCData x -> Markup_types.Text x
   | Element ("br", [], []) -> Text " | "
