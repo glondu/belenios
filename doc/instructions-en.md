@@ -88,10 +88,14 @@ Instructions for the trustees
 
 During the setup of the election, each trustee is invited to generate
 a decryption key by following a link sent by the election
-administrator. The trustee must follow the link, and make sure the URL
-of the resulting page has one of the following forms (where PREFIX and
-UUID are as defined above, and TOKEN is a random-looking character
-string):
+administrator. The trustees form an electoral board, which has its own
+UUID, distinct from the UUID of the election. A board can act for
+several elections, each with its own UUID: they are listed on the page
+of the trustee, under `Elections associated to this electoral board`.
+The trustee must follow the link, and make sure the URL of the
+resulting page has one of the following forms (where PREFIX is as
+defined above, UUID is the UUID of the board, and TOKEN is a
+random-looking character string):
 
 - `PREFIX/trustee#UUID/TOKEN`
 
@@ -146,7 +150,8 @@ their private key to decrypt the result. It is expected that the trustee:
 Once the tally is finished, the results are published on the page of the
 election. It is expected that the trustee:
 
-- **destroys** their decryption key;
+- **destroys** their decryption key, once all the elections associated
+  to their board have been tallied;
 - checks that the following data
 are present on this page, each time associated to their name:
   - their `public key`;
