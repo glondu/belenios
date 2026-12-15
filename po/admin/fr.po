@@ -204,7 +204,7 @@ msgstr ""
 
 #: src/web/clients/admin/questions.ml:58
 msgid "Answer %d"
-msgstr ""
+msgstr "Réponse %d"
 
 #: src/web/clients/basic/admin_basic.ml:213
 msgid "Archived elections"
@@ -256,11 +256,11 @@ msgstr "Dates automatiques"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Average"
-msgstr ""
+msgstr "Moyen"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Bad"
-msgstr ""
+msgstr "Mauvais"
 
 #: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
@@ -297,7 +297,7 @@ msgstr "Annuler"
 
 #: src/web/clients/admin/questions.ml:64 src/web/clients/admin/questions.ml:63
 msgid "Candidate %d"
-msgstr ""
+msgstr "Candidat %d"
 
 #: src/web/server/common/mails_admin.ml:124
 msgid "Change e-mail address"
@@ -737,7 +737,7 @@ msgstr "Revenir à l'élection"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Good"
-msgstr ""
+msgstr "Bien"
 
 #: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
@@ -860,7 +860,7 @@ msgstr "Lien vers l'interface du membre du bureau"
 
 #: src/web/clients/admin/questions.ml:62
 msgid "List %d"
-msgstr ""
+msgstr "Liste %d"
 
 #: src/web/clients/admin/questions.ml:717
 msgid "List name:"
@@ -1211,7 +1211,7 @@ msgstr "La question n°%d a trop de choix, il sera impossible de voter !"
 
 #: src/web/clients/admin/questions.ml:57
 msgid "Question?"
-msgstr ""
+msgstr "Question ?"
 
 #: src/web/clients/admin/elections.ml:147
 msgid "Questions"
@@ -1860,7 +1860,7 @@ msgstr "Attention :"
 
 #: src/web/clients/admin/elections.ml:1933
 msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
-msgstr ""
+msgstr "Attention : l'adresse du serveur CAS ne commence pas par https://, donc l'authentification des votants ne sera pas protégée."
 
 #: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
