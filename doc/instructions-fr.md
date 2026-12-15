@@ -102,38 +102,23 @@ JETON est une chaîne de caractères d'apparence aléatoire) :
 
 De plus, il est attendu que l'autorité de déchiffrement sauvegarde :
 
-- sa clé de déchiffrement (ou clé privée de PKI, en mode threshold)
-  (fichier `private_key.json` ou `private_key.txt`). **Cette clé doit
-  être conservée dans un lieu sûr** (container chiffré, clé USB placée
-  dans un endroit fermé, etc) car elle protège le secret du vote (en
-  combinaison avec les autres clés de déchiffrement);
+- sa clé de déchiffrement (fichier `private_key-….json`). **Cette clé
+  doit être conservée dans un lieu sûr** (container chiffré, clé USB
+  placée dans un endroit fermé, etc) car elle protège le secret du vote
+  (en combinaison avec les autres clés de déchiffrement);
 - l'`url` de l'élection;
-- (en mode threshold) l'empreinte de sa clé publique de PKI `clé publique`;
-- l'empreinte de sa clé vérification associée à sa clé de
-  déchiffrement `clé de vérification`.
+- l'empreinte de sa clé publique, affichée comme `Empreinte de la clé
+  publique`, simplement appelée `clé publique` ci-dessous.
 
-Pour s'assurer que les autorités de déchiffrement ont correctement
-généré leur clé, l'administrateur de l'élection peut, avant le début
-de l'élection, demander à chaque autorité de vérifier qu'elle possède
-bien sa clé de déchiffrement. Dans ce cas, l'autorité de déchiffrement
-reçoit une URL de la forme
-
-    PREFIXE/trustee#check/UUID
-
-et est invitée à entrer sa clé de déchiffrement. L'autorité doit
-vérifier que l'`UUID` de l'élection affichée est correcte et que c'est
-bien son nom qui apparait après avoir cliqué sur `Vérifier la clé
-privée`. L'autorité de déchiffrement ne doit *jamais* entrer sa clé de
-déchiffrement en dehors de cette étape de vérification (avec l'URL
-indiquée ci-dessus) et de l'étape de dépouillement (voir ci-dessous).
+L'autorité de déchiffrement ne doit *jamais* entrer sa clé de
+déchiffrement sur une page dont l'URL n'a pas la forme indiquée
+ci-dessus.
 
 Dès que l'élection est prête,  il est attendu que l'autorité de
 déchiffrement vérifie :
 
-- que sa clé de vérification `clé de vérification`  apparait bien sur la page d'accueil de
+- que sa `clé publique` apparait bien sur la page d'accueil de
 l'élection, à côté de son nom.
-- (en mode threshold) que sa clé publique de PKI `clé publique`  apparait bien sur la page d'accueil de
-l'élection, à côté de son nom;
 
 
 Après la fermeture de l'élection, l'autorité de déchiffrement
@@ -175,8 +160,7 @@ déchiffrement :
 - vérifie que les données suivantes apparaissent sur la
 page, à chaque fois associées à son nom :
 
-	- (en mode threshold) sa clé publique de PKI `clé publique`;
-	- sa clé de vérification `clé de vérification`;
+	- sa `clé publique`;
 	- (en mode vote alternatif) l'empreinte de son mélange.
 
 

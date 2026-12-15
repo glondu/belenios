@@ -97,38 +97,21 @@ string):
 
 Moreover, it is expected that the trustee saves:
 
-- their decryption key (or PKI key, in threshold mode) (file
-  `private_key.json` or `private_key.txt`). **This key must be saved in a
-  secure place** (encrypted container, USB stick stored in a closed place,
-  etc) because it protects the secret of the votes (in combination with
-  the decryption keys of the other trustees);
+- their decryption key (file `private_key-….json`). **This key must be
+  saved in a secure place** (encrypted container, USB stick stored in a
+  closed place, etc) because it protects the secret of the votes (in
+  combination with the decryption keys of the other trustees);
 - the `url` of the election;
-- (in threshold mode) the fingerprint of their PKI public key, simply
-  called `public key` below;
-- the fingerprint of their verification key associated to their decryption
-  key `verification key`.
+- the fingerprint of their public key, displayed as `Fingerprint of
+  the public key`, simply called `public key` below.
 
-To ensure that the decryption authorities have generated their key
-correctly, the election administrator may, before the start of the
-election, ask each authority to verify that they have their decryption
-key. In this case, the decryption authority receives a URL of the
-form:
-
-    PREFIX/trustee#check/UUID
-
-and is prompted to enter their decryption key. The authority must
-check that the `UUID` of the election displayed is correct and that
-their name appears correctly after clicking on `Verify private
-key`. The decryption authority must *never* enter their decryption key
-outside of this verification step (with the URL indicated above) and
-the decryption step (see below).
+The trustee must *never* enter their decryption key on a page whose
+URL does not have the form indicated above.
 
 As soon as the election is ready, it is expected that the trustee checks:
 
-- that their `verification key` is present on the election page, next to their
-  name;
-- (in threshold mode) that their PKI `public key` is present on the
-  election page, next to their name.
+- that their `public key` is present on the election page, next to their
+  name.
 
 After the closing of the election, the trustee participates to the
 computation of the tally. In the case of an election with alternative
@@ -166,8 +149,7 @@ election. It is expected that the trustee:
 - **destroys** their decryption key;
 - checks that the following data
 are present on this page, each time associated to their name:
-  - (in threshold mode) their PKI `public key`;
-  - their `verification key`;
+  - their `public key`;
   - (for alternative voting) the fingerprint of their shuffle.
 
 
