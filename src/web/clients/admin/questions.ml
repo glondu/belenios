@@ -46,15 +46,24 @@ type gen_quest = {
   grade_names : string array;
 }
 
-(* TODO : internationalize this *)
 (* Grades are modified in place, so questions must not share them. *)
-let default_grades () = [| "Good"; "Average"; "Bad" |]
+let default_grades () =
+  let open (val !Belenios_js.I18n.gettext) in
+  [| s_ "Good"; s_ "Average"; s_ "Bad" |]
 
 let new_gen_quest () : gen_quest =
+  let open (val !Belenios_js.I18n.gettext) in
   {
-    question = "Question?";
-    answers = [| "Answer 1"; "Answer 2"; "Answer 3" |];
-    answers_lists = [| [| "List 1"; "Candidate 1"; "Candidate 2" |] |];
+    question = s_ "Question?";
+    answers = Array.init 3 (fun i -> Printf.sprintf (f_ "Answer %d") (i + 1));
+    answers_lists =
+      [|
+        [|
+          Printf.sprintf (f_ "List %d") 1;
+          Printf.sprintf (f_ "Candidate %d") 1;
+          Printf.sprintf (f_ "Candidate %d") 2;
+        |];
+      |];
     blank = true;
     kind = `Select;
     sel_min = 1;
