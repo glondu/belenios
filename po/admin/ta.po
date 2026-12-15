@@ -35,7 +35,7 @@ msgstr " அதை ஒரு பாதுகாப்பான இடத்த�
 msgid " and save the file to a secure location."
 msgstr " கோப்பை பாதுகாப்பான இடத்திற்கு சேமிக்கவும்."
 
-#: src/web/clients/admin/elections.ml:1841
+#: src/web/clients/admin/elections.ml:1829
 msgid " and save them in a secure location."
 msgstr " அவற்றை பாதுகாப்பான இடத்தில் சேமிக்கவும்."
 
@@ -69,7 +69,7 @@ msgstr " பின்வரும் பெட்டியில்: "
 msgid " is rejected, because "
 msgstr " நிராகரிக்கப்படுகிறது, ஏனெனில் "
 
-#: src/web/clients/admin/elections.ml:1678
+#: src/web/clients/admin/elections.ml:1666
 msgid " or send them manually this link:"
 msgstr " அல்லது இந்த இணைப்பை அவர்களுக்கு கைமுறையாக அனுப்புங்கள்:"
 
@@ -107,7 +107,7 @@ msgid "3. Download the private credentials (creds.txt) and save the file to a se
 msgstr ""
 "3. தனியார் நற்சான்றிதழ்களை (greds.txt) பதிவிறக்கம் செய்து கோப்பை பாதுகாப்பான இடத்திற்கு சேமிக்கவும்."
 
-#: src/web/clients/admin/elections.ml:1280
+#: src/web/clients/admin/elections.ml:1268
 msgid "30 minutes"
 msgstr "30 நிமிடங்கள்"
 
@@ -140,11 +140,11 @@ msgstr "கணக்கு மேலாண்மை"
 msgid "Account not found"
 msgstr "கணக்கு காணப்படவில்லை"
 
-#: src/web/clients/admin/elections.ml:894
+#: src/web/clients/admin/elections.ml:882
 msgid "Add"
 msgstr "கூட்டு"
 
-#: src/web/clients/admin/questions.ml:601
+#: src/web/clients/admin/questions.ml:610
 msgid "Add a grade"
 msgstr "ஒரு தரத்தைச் சேர்க்கவும்"
 
@@ -153,7 +153,7 @@ msgstr "ஒரு தரத்தைச் சேர்க்கவும்"
 msgid "Add a trustee"
 msgstr "ஒரு அறங்காவலர் சேர்க்கவும்"
 
-#: src/web/clients/admin/elections.ml:812
+#: src/web/clients/admin/elections.ml:800
 msgid "Address"
 msgstr ""
 
@@ -170,7 +170,7 @@ msgstr "நிர்வாகியின் சுயவிவரம்: "
 msgid "All voters"
 msgstr "அனைத்து வாக்காளர்கள்"
 
-#: src/web/clients/admin/questions.ml:635
+#: src/web/clients/admin/questions.ml:644
 msgid "Allow blank vote"
 msgstr "வெற்று வாக்குகளை அனுமதிக்கவும்"
 
@@ -190,13 +190,17 @@ msgstr "கலக்கலைப் பயன்படுத்தும்ப�
 msgid "An error occurred while submitting credentials!"
 msgstr "சான்றுகளை சமர்ப்பிக்கும் போது பிழை ஏற்பட்டது!"
 
-#: src/web/clients/admin/elections.ml:1112
+#: src/web/clients/admin/elections.ml:1100
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "ஒரு அடையாளம் என்பது \"முகவரி\", அல்லது \"முகவரி, பயனர்பெயர்\" அல்லது \"முகவரி, பயனர்பெயர், எடை\" "
 "அல்லது \"முகவரி ,, எடை\" என்பது \"முகவரி\" என்பது ஒரு மின்னஞ்சல் முகவரி, \"பயனர்பெயர்\" அதனுடன் "
 "தொடர்புடைய பயனர் பெயர் ஏற்பு, மற்றும் \"எடை\" என்பது வாக்காளரின் வாக்குகளின் எண்ணிக்கையாகும் (வாக்காளர்களுக்கு ஒரே "
 "எண்ணிக்கையிலான வாக்குகள் இல்லையென்றால்)."
+
+#: src/web/clients/admin/questions.ml:58
+msgid "Answer %d"
+msgstr ""
 
 #: src/web/clients/basic/admin_basic.ml:213
 msgid "Archived elections"
@@ -206,11 +210,11 @@ msgstr "காப்பகப்படுத்தப்பட்ட தேர�
 msgid "Archived elections:"
 msgstr "காப்பகப்படுத்தப்பட்ட தேர்தல்கள்:"
 
-#: src/web/clients/admin/elections.ml:413
+#: src/web/clients/admin/elections.ml:401
 msgid "Are you sure you want to delete this election?"
 msgstr "இந்தத் தேர்தலை நீக்க விரும்புகிறீர்களா?"
 
-#: src/web/clients/admin/questions.ml:929
+#: src/web/clients/admin/questions.ml:938
 msgid "Are you sure you want to delete this question?"
 msgstr "இந்த கேள்வியை நீக்க விரும்புகிறீர்களா?"
 
@@ -218,7 +222,7 @@ msgstr "இந்த கேள்வியை நீக்க விரும்
 msgid "Are you sure you want to restart from scratch?"
 msgstr "புதிதாக மறுதொடக்கம் செய்ய விரும்புகிறீர்களா?"
 
-#: src/web/clients/admin/elections.ml:335
+#: src/web/clients/admin/elections.ml:323
 msgid "Are you sure you want to tally this election?"
 msgstr "இந்தத் தேர்தலை நீங்கள் கணக்கிட விரும்புகிறீர்களா?"
 
@@ -235,13 +239,21 @@ msgstr ""
 msgid "Authentication method: "
 msgstr "அங்கீகார முறை: "
 
-#: src/web/clients/admin/elections.ml:2206
+#: src/web/clients/admin/elections.ml:2219
 msgid "Automatic cleaning"
 msgstr "தானியங்கி தூய்மை"
 
-#: src/web/clients/admin/elections.ml:1217
+#: src/web/clients/admin/elections.ml:1205
 msgid "Automatic dates"
 msgstr "தானியங்கி தேதிகள்"
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Average"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Bad"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
@@ -250,11 +262,11 @@ msgstr "தானியங்கி தேதிகள்"
 msgid "Best regards,"
 msgstr "வாழ்த்துக்கள்,"
 
-#: src/web/clients/admin/elections.ml:1644
+#: src/web/clients/admin/elections.ml:1632
 msgid "By a third-party of your choice"
 msgstr "நீங்கள் விரும்பும் மூன்றாம் தரப்பு மூலம்"
 
-#: src/web/clients/admin/elections.ml:1588
+#: src/web/clients/admin/elections.ml:1576
 msgid "By our server (not ideal for decentralized security)"
 msgstr "எங்கள் சேவையகத்தால் (பரவலாக்கப்பட்ட பாதுகாப்புக்கு ஏற்றது அல்ல)"
 
@@ -267,7 +279,7 @@ msgid "By using this site, you accept our "
 msgstr ""
 "இந்த தளத்தைப் பயன்படுத்துவதன் மூலம், நீங்கள் எங்கள் ஏற்றுக்கொள்கிறீர்கள் "
 
-#: src/web/clients/admin/elections.ml:1947
+#: src/web/clients/admin/elections.ml:1960
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (வெளிப்புற அங்கீகார சேவையகம், பொருந்தும் போது சிறந்த பாதுகாப்பு உத்தரவாதங்களை வழங்குகிறது)"
@@ -275,6 +287,10 @@ msgstr ""
 #: src/web/clients/admin/trustees_tab.ml:111
 msgid "Cancel"
 msgstr "ரத்துசெய்"
+
+#: src/web/clients/admin/questions.ml:64 src/web/clients/admin/questions.ml:63
+msgid "Candidate %d"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:124
 msgid "Change e-mail address"
@@ -292,20 +308,20 @@ msgstr "கடவுச்சொல்லை மாற்றவும்"
 msgid "Check certificate"
 msgstr "சான்றிதழை சரிபார்க்கவும்"
 
-#: src/web/clients/admin/elections.ml:649
+#: src/web/clients/admin/elections.ml:637
 msgid "Clear logo"
 msgstr "தெளிவான லோகோ"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "மூடு"
 
-#: src/web/clients/admin/elections.ml:1305
+#: src/web/clients/admin/elections.ml:1293
 msgid "Close: "
 msgstr "மூடு: "
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Code"
 msgstr "குறியீடு"
 
@@ -321,15 +337,15 @@ msgstr "கைரேகை கணக்கிடுங்கள்"
 msgid "Compute shuffle"
 msgstr "கலக்குதல்"
 
-#: src/web/clients/admin/questions.ml:512
+#: src/web/clients/admin/questions.ml:521
 msgid "Condorcet-Schulze method"
 msgstr "காண்டோர்செட்-சுல்ச் முறை"
 
-#: src/web/clients/admin/elections.ml:208
+#: src/web/clients/admin/elections.ml:196
 msgid "Contact"
 msgstr "தொடர்பு"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1504
 msgid "Contact:"
 msgstr "தொடர்பு:"
 
@@ -345,7 +361,7 @@ msgstr "கடன் வரலாற்றைப் பெற முடியவ
 msgid "Could not get parameters!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2036
+#: src/web/clients/admin/elections.ml:2049
 msgid "Create"
 msgstr "உருவாக்கு"
 
@@ -368,7 +384,7 @@ msgstr "கணக்கை உருவாக்கவும்"
 msgid "Create an account"
 msgstr "ஒரு கணக்கை உருவாக்கவும்"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Create the election"
 msgstr "தேர்தலை உருவாக்கவும்"
 
@@ -376,7 +392,7 @@ msgstr "தேர்தலை உருவாக்கவும்"
 msgid "Creating board failed with code %d!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:254
+#: src/web/clients/admin/elections.ml:242
 msgid "Credential authority"
 msgstr "நற்சான்றிதழ் அதிகாரம்"
 
@@ -396,7 +412,7 @@ msgstr "நற்சான்றிதழ் அதிகார நெறிம�
 msgid "Credential generation"
 msgstr "நற்சான்றிதழ் தலைமுறை"
 
-#: src/web/clients/admin/elections.ml:1714
+#: src/web/clients/admin/elections.ml:1702
 msgid "Credential operator"
 msgstr "நற்சான்றிதழ் ஆபரேட்டர்"
 
@@ -404,7 +420,7 @@ msgstr "நற்சான்றிதழ் ஆபரேட்டர்"
 msgid "Credential operator interface"
 msgstr "நற்சான்றிதழ் ஆபரேட்டர் இடைமுகம்"
 
-#: src/web/clients/admin/elections.ml:1705
+#: src/web/clients/admin/elections.ml:1693
 msgid "Credential server"
 msgstr "நற்சான்றிதழ் சேவையகம்"
 
@@ -412,7 +428,7 @@ msgstr "நற்சான்றிதழ் சேவையகம்"
 msgid "Credential server:"
 msgstr "நற்சான்றிதழ் சேவையகம்:"
 
-#: src/web/clients/admin/elections.ml:1862
+#: src/web/clients/admin/elections.ml:1850
 msgid "Credentials are being generated on the server."
 msgstr "சேவையகத்தில் நற்சான்றிதழ்கள் உருவாக்கப்படுகின்றன."
 
@@ -420,7 +436,7 @@ msgstr "சேவையகத்தில் நற்சான்றிதழ�
 msgid "Credentials have been received and checked!"
 msgstr "நற்சான்றிதழ்கள் பெறப்பட்டு சரிபார்க்கப்பட்டுள்ளன!"
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1839
 msgid "Credentials have been received from the external credential authority."
 msgstr ""
 "வெளிப்புற நற்சான்றிதழ் அதிகாரத்திடமிருந்து நற்சான்றிதழ்கள் பெறப்பட்டுள்ளன."
@@ -429,11 +445,11 @@ msgstr ""
 msgid "Credit variation"
 msgstr "கடன் மாறுபாடு"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:996
 msgid "Current turnout:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1021
+#: src/web/clients/admin/elections.ml:1009
 msgid "Current weighted turnout:"
 msgstr ""
 
@@ -450,11 +466,11 @@ msgstr "தரவு சமர்ப்பிக்கப்பட்டது!"
 msgid "Date and time"
 msgstr "தேதி மற்றும் நேரம்"
 
-#: src/web/clients/admin/elections.ml:186
+#: src/web/clients/admin/elections.ml:174
 msgid "Dates"
 msgstr "தேதிகள்"
 
-#: src/web/clients/admin/elections.ml:1351
+#: src/web/clients/admin/elections.ml:1339
 msgid "Dates can no longer be defined for this election."
 msgstr "இந்தத் தேர்தலுக்கான தேதிகளை இனி வரையறுக்க முடியாது."
 
@@ -477,7 +493,7 @@ msgstr "அன்புள்ள அறங்காவலர்,"
 msgid "Decrypt"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:232
+#: src/web/clients/admin/elections.ml:220
 msgid "Decryption trustees"
 msgstr "மறைகுறியாக்க அறங்காவலர்கள்"
 
@@ -489,33 +505,33 @@ msgstr ""
 msgid "Default languages for new elections:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2016
+#: src/web/clients/admin/elections.ml:2029
 msgid "Default mode:"
 msgstr "இயல்புநிலை பயன்முறை:"
 
-#: src/web/clients/admin/elections.ml:1335
+#: src/web/clients/admin/elections.ml:1323
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "இந்த தேதியை வரையறுப்பது இந்த தேதி வரை கணக்கிடும் செயல்முறையை இறுதி செய்வதைத் "
 "தடுக்கும். இயல்பாக, அமைக்கப்படாதபோது, கூடிய விரைவில் முடிவுகள் வெளியிடப்படும்."
 
-#: src/web/clients/admin/elections.ml:882
+#: src/web/clients/admin/elections.ml:870
 msgid "Delete all"
 msgstr "அனைத்தையும் நீக்கு"
 
-#: src/web/clients/admin/elections.ml:429
+#: src/web/clients/admin/elections.ml:417
 msgid "Delete the election"
 msgstr "தேர்தலை நீக்கு"
 
-#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
+#: src/web/clients/admin/elections.ml:693 src/web/clients/admin/elections.ml:676
 msgid "Description:"
 msgstr "விளக்கம்:"
 
-#: src/web/clients/admin/elections.ml:1456
+#: src/web/clients/admin/elections.ml:1444
 msgid "Direction: "
 msgstr "திசை: "
 
-#: src/web/clients/admin/elections.ml:682
+#: src/web/clients/admin/elections.ml:670
 msgid "Do not allow revoting"
 msgstr ""
 
@@ -529,11 +545,11 @@ msgstr "முடிந்தது?"
 msgid "Download "
 msgstr "பதிவிறக்கவும் "
 
-#: src/web/clients/admin/elections.ml:1187
+#: src/web/clients/admin/elections.ml:1175
 msgid "Download full lists in JSON format"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2152
+#: src/web/clients/admin/elections.ml:2165
 msgid "Download sealing log"
 msgstr "சீல் பதிவைப் பதிவிறக்கவும்"
 
@@ -547,7 +563,7 @@ msgstr ""
 "உங்கள் தனிப்பட்ட விசையைப் பதிவிறக்கவும். நீங்கள் அதை சரியாகச் சேமிக்கிறீர்கள் என்பதை உறுதிப்படுத்திக் கொள்ளுங்கள், "
 "இல்லையெனில் கணக்கிட முடியாது, தேர்தல் ரத்து செய்யப்படும்."
 
-#: src/web/clients/admin/elections.ml:1971
+#: src/web/clients/admin/elections.ml:1984
 msgid "Dummy auth (should not be used in production): "
 msgstr "போலி ஏற்பு (உற்பத்தியில் பயன்படுத்தக்கூடாது): "
 
@@ -568,15 +584,15 @@ msgstr "சுயவிவரத்தைத் திருத்து"
 msgid "Election identifier:"
 msgstr "தேர்தல் அடையாளங்காட்டி:"
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Election is currently closed"
 msgstr "தேர்தல் தற்போது மூடப்பட்டுள்ளது"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 msgid "Election is currently open"
 msgstr "தேர்தல் தற்போது திறந்திருக்கும்"
 
-#: src/web/clients/admin/elections.ml:284
+#: src/web/clients/admin/elections.ml:272
 msgid "Election main page"
 msgstr "தேர்தல் முதன்மையான பக்கம்"
 
@@ -591,7 +607,7 @@ msgstr "தேர்தல் சேவையகம்"
 msgid "Election server:"
 msgstr "தேர்தல் சர்வர்:"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "Election status"
 msgstr "தேர்தல் நிலை"
 
@@ -611,7 +627,7 @@ msgstr "தேர்தல்கள் அமைக்கப்பட்டன:"
 msgid "Elections you can administer"
 msgstr "நீங்கள் நிர்வகிக்கக்கூடிய தேர்தல்கள்"
 
-#: src/web/clients/admin/elections.ml:1249
+#: src/web/clients/admin/elections.ml:1237
 msgid "Erase"
 msgstr "அழிக்கவும்"
 
@@ -641,7 +657,7 @@ msgstr "தனிப்பட்ட விசையை செயலாக்க�
 msgid "Error while retrieving election!"
 msgstr "தேர்தலை மீட்டெடுப்பதில் பிழை!"
 
-#: src/web/clients/admin/elections.ml:1909
+#: src/web/clients/admin/elections.ml:1897
 msgid "Error while retrieving server configuration: %s"
 msgstr "சேவையக உள்ளமைவை மீட்டெடுக்கும் போது பிழை: %s"
 
@@ -670,7 +686,7 @@ msgstr ""
 msgid "Failure"
 msgstr "தோல்வி"
 
-#: src/web/clients/admin/elections.ml:934
+#: src/web/clients/admin/elections.ml:922
 msgid "Filter voters by username prefix"
 msgstr ""
 
@@ -678,7 +694,7 @@ msgstr ""
 msgid "Fingerprint of public credentials:"
 msgstr "பொது சான்றுகளின் கைரேகை:"
 
-#: src/web/clients/trustee/generate.ml:166
+#: src/web/clients/trustee/generate.ml:164
 msgid "Fingerprint of the public key:"
 msgstr ""
 
@@ -690,11 +706,11 @@ msgstr "வாக்காளர்களின் கைரேகை:"
 msgid "Generate"
 msgstr "இயற்று"
 
-#: src/web/clients/trustee/generate.ml:117
+#: src/web/clients/trustee/generate.ml:115
 msgid "Generate a key"
 msgstr "ஒரு விசையை உருவாக்குங்கள்"
 
-#: src/web/clients/admin/elections.ml:1594
+#: src/web/clients/admin/elections.ml:1582
 msgid "Generate and send the credentials"
 msgstr "நற்சான்றிதழ்களை உருவாக்கி அனுப்புங்கள்"
 
@@ -710,11 +726,15 @@ msgstr "மூலக் குறியீட்டைப் பெறுங்�
 msgid "Go back to election"
 msgstr "தேர்தலுக்குச் செல்லுங்கள்"
 
-#: src/web/clients/admin/elections.ml:1295
+#: src/web/clients/admin/questions.ml:52
+msgid "Good"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
 msgstr "சலுகை காலம்: "
 
-#: src/web/clients/admin/questions.ml:359
+#: src/web/clients/admin/questions.ml:368
 msgid "Grade propositions"
 msgstr "தர முன்மொழிவுகள்"
 
@@ -738,11 +758,11 @@ msgstr "உங்களிடம் கணக்கு இல்லையென�
 msgid "Impersonate a user"
 msgstr "ஒரு பயனருக்கு ஆள்மாறாட்டம் செய்யுங்கள்"
 
-#: src/web/clients/admin/elections.ml:1129
+#: src/web/clients/admin/elections.ml:1117
 msgid "Import voters "
 msgstr "இறக்குமதி வாக்காளர்கள் "
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1255
 msgid "In %d minutes"
 msgstr "%d நிமிடங்களில்"
 
@@ -754,19 +774,19 @@ msgstr "சீரற்ற நிலை!"
 msgid "Incorrect code"
 msgstr "தவறான குறியீடு"
 
-#: src/web/clients/admin/elections.ml:1730
+#: src/web/clients/admin/elections.ml:1718
 msgid "Initiate protocol"
 msgstr "நெறிமுறையைத் தொடங்கவும்"
 
-#: src/web/clients/admin/questions.ml:812
+#: src/web/clients/admin/questions.ml:821
 msgid "Insert a list"
 msgstr "ஒரு பட்டியலைச் செருகவும்"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1051
 msgid "Insert a question"
 msgstr "ஒரு கேள்வியைச் செருகவும்"
 
-#: src/web/clients/admin/questions.ml:883
+#: src/web/clients/admin/questions.ml:892
 msgid "Insert an answer"
 msgstr "ஒரு பதிலைச் செருகவும்"
 
@@ -784,7 +804,7 @@ msgstr ""
 msgid "It is now time to compute your partial decryption factors."
 msgstr "உங்கள் பகுதி மறைகுறியாக்க காரணிகளைக் கணக்கிடுவதற்கான நேரம் இது."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Language"
 msgstr "மொழி"
 
@@ -792,7 +812,7 @@ msgstr "மொழி"
 msgid "Language for administrator interface:"
 msgstr "நிர்வாகி இடைமுகத்திற்கான மொழி:"
 
-#: src/web/clients/admin/elections.ml:1437
+#: src/web/clients/admin/elections.ml:1425
 msgid "Language of metadata"
 msgstr "மெட்டாடேட்டாவின் மொழி"
 
@@ -800,23 +820,23 @@ msgstr "மெட்டாடேட்டாவின் மொழி"
 msgid "Language:"
 msgstr "மொழி:"
 
-#: src/web/clients/admin/elections.ml:1451
+#: src/web/clients/admin/elections.ml:1439
 msgid "Language: "
 msgstr "மொழி: "
 
-#: src/web/clients/admin/elections.ml:197
+#: src/web/clients/admin/elections.ml:185
 msgid "Languages"
 msgstr "மொழிகள்"
 
-#: src/web/clients/admin/elections.ml:1460
+#: src/web/clients/admin/elections.ml:1448
 msgid "Languages of spontaneous e-mails"
 msgstr "தன்னிச்சையான மின்னஞ்சல்களின் மொழிகள்"
 
-#: src/web/clients/admin/elections.ml:1436
+#: src/web/clients/admin/elections.ml:1424
 msgid "Languages:"
 msgstr "மொழிகள்:"
 
-#: src/web/clients/admin/elections.ml:1402
+#: src/web/clients/admin/elections.ml:1390
 msgid "Left to right"
 msgstr "இடமிருந்து வலமாக"
 
@@ -829,15 +849,19 @@ msgstr "அனுப்ப இணைப்பு"
 msgid "Link to trustee interface"
 msgstr ""
 
-#: src/web/clients/admin/questions.ml:708
+#: src/web/clients/admin/questions.ml:62
+msgid "List %d"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:717
 msgid "List name:"
 msgstr "பட்டியல் பெயர்:"
 
-#: src/web/clients/admin/elections.ml:1476
+#: src/web/clients/admin/elections.ml:1464
 msgid "List of available languages, with their code:"
 msgstr "கிடைக்கக்கூடிய மொழிகளின் பட்டியல், அவற்றின் குறியீட்டைக் கொண்டு:"
 
-#: src/web/clients/admin/questions.ml:360
+#: src/web/clients/admin/questions.ml:369
 msgid "Lists"
 msgstr "பட்டியல்கள்"
 
@@ -858,11 +882,11 @@ msgstr "உள்நுழைக:"
 msgid "Log out"
 msgstr "விடுபதிகை"
 
-#: src/web/clients/admin/elections.ml:811
+#: src/web/clients/admin/elections.ml:799
 msgid "Login"
 msgstr "புகுபதிவு"
 
-#: src/web/clients/admin/elections.ml:690
+#: src/web/clients/admin/elections.ml:678
 msgid "Logo:"
 msgstr "சின்னம்:"
 
@@ -870,23 +894,23 @@ msgstr "சின்னம்:"
 msgid "Main election page will open in a new tab."
 msgstr "முதன்மையான தேர்தல் பக்கம் புதிய தாவலில் திறக்கப்படும்."
 
-#: src/web/clients/admin/elections.ml:514
+#: src/web/clients/admin/elections.ml:502
 msgid "Management"
 msgstr "மேலாண்மை"
 
-#: src/web/clients/admin/elections.ml:1891
+#: src/web/clients/admin/elections.ml:1879
 msgid "Management of credentials:"
 msgstr "நற்சான்றிதழ்களின் மேலாண்மை:"
 
-#: src/web/clients/admin/questions.ml:416
+#: src/web/clients/admin/questions.ml:425
 msgid "Maximal number of choices to select"
 msgstr "தேர்ந்தெடுக்க அதிகபட்ச தேர்வுகளின் எண்ணிக்கை"
 
-#: src/web/clients/admin/questions.ml:409
+#: src/web/clients/admin/questions.ml:418
 msgid "Minimal number of choices to select"
 msgstr "தேர்ந்தெடுக்க குறைந்த எண்ணிக்கையிலான தேர்வுகள்"
 
-#: src/web/clients/admin/elections.ml:692
+#: src/web/clients/admin/elections.ml:680
 msgid "Miscellaneous:"
 msgstr ""
 
@@ -912,7 +936,7 @@ msgstr "எனது வரைவு தேர்தல்கள்"
 msgid "My running elections"
 msgstr "எனது இயங்கும் தேர்தல்கள்"
 
-#: src/web/clients/admin/elections.ml:1785
+#: src/web/clients/admin/elections.ml:1773
 msgid "Name of the credential authority"
 msgstr "நற்சான்றிதழ் அதிகாரத்தின் பெயர்"
 
@@ -924,20 +948,20 @@ msgstr "பெயர்: "
 msgid "Navigator's default"
 msgstr "நேவிகேட்டரின் இயல்புநிலை"
 
-#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
+#: src/web/clients/admin/questions.ml:876 src/web/clients/admin/questions.ml:865
 msgid "New answer"
 msgstr "புதிய பதில்"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
-#. src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
+#. src/web/clients/admin/questions.ml:703
 msgid "New candidate"
 msgstr "புதிய வேட்பாளர்"
 
-#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
+#: src/web/clients/admin/questions.ml:593 src/web/clients/admin/questions.ml:576
 msgid "New grade"
 msgstr "புதிய தகுதி"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:703
 msgid "New list"
 msgstr "புதிய பட்டியல்"
 
@@ -950,7 +974,7 @@ msgid "No external trustee were set. Do you confirm that you trust the server fo
 msgstr ""
 "வெளிப்புற அறங்காவலர் எதுவும் அமைக்கப்படவில்லை. தனியுரிமைக்காக சேவையகத்தை நம்புகிறீர்கள் என்பதை உறுதிப்படுத்துகிறீர்களா?"
 
-#: src/web/clients/admin/elections.ml:626
+#: src/web/clients/admin/elections.ml:614
 msgid "No logo set."
 msgstr "லோகோ அமைக்கப்படவில்லை."
 
@@ -958,15 +982,15 @@ msgstr "லோகோ அமைக்கப்படவில்லை."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "இங்கே காட்ட எதுவும் இல்லை. நிலை தாவலுக்கு செல்ல முயற்சிக்கவும்."
 
-#: src/web/clients/admin/elections.ml:1864
+#: src/web/clients/admin/elections.ml:1852
 msgid "Number of credentials left: %d."
 msgstr "நற்சான்றிதழ்களின் எண்ணிக்கை: %d."
 
-#: src/web/clients/admin/questions.ml:453
+#: src/web/clients/admin/questions.ml:462
 msgid "Number of seats:"
 msgstr "இருக்கைகளின் எண்ணிக்கை:"
 
-#: src/web/clients/admin/elections.ml:985
+#: src/web/clients/admin/elections.ml:973
 msgid "Number of voters:"
 msgstr ""
 
@@ -994,11 +1018,11 @@ msgid "Once the election is open, you must check that they match with what is pu
 msgstr ""
 "தேர்தல் திறந்ததும், அவை சேவையகத்தால் வெளியிடப்பட்டவற்றுடன் பொருந்துமா என்பதை நீங்கள் சரிபார்க்க வேண்டும்."
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Open"
 msgstr "திற"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Open / Close"
 msgstr "திறந்த / மூடு"
 
@@ -1006,7 +1030,7 @@ msgstr "திறந்த / மூடு"
 msgid "Open the link and follow the instructions."
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1302
+#: src/web/clients/admin/elections.ml:1290
 msgid "Open: "
 msgstr "திறந்த: "
 
@@ -1014,7 +1038,7 @@ msgstr "திறந்த: "
 msgid "Operator interface:"
 msgstr "ஆபரேட்டர் இடைமுகம்:"
 
-#: src/web/clients/admin/elections.ml:2018
+#: src/web/clients/admin/elections.ml:2031
 msgid "Other authentication modes:"
 msgstr "பிற அங்கீகார முறைகள்:"
 
@@ -1026,7 +1050,7 @@ msgstr "பகுதி மறைகுறியாக்கம்"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "பகுதி மறைகுறியாக்க சமர்ப்பிப்பு எதிர்பாராத விதமாக தோல்வியடைந்தது!"
 
-#: src/web/clients/admin/elections.ml:1986
+#: src/web/clients/admin/elections.ml:1999
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "வாக்களிக்கும் போது மின்னஞ்சல் அனுப்பிய கடவுச்சொல் (ஒரு குறுகிய கடவுச்சொல், ஒவ்வொரு வாக்குகளுக்கும் புதுப்பிக்கப்பட்டது)"
@@ -1043,7 +1067,7 @@ msgstr "கடவுச்சொல்லைத் தேர்வுசெய�
 msgid "Please choose a username: "
 msgstr "பயனர்பெயரைத் தேர்வுசெய்க: "
 
-#: src/web/clients/admin/elections.ml:1839
+#: src/web/clients/admin/elections.ml:1827
 msgid "Please download "
 msgstr "தயவுசெய்து பதிவிறக்கவும் "
 
@@ -1056,7 +1080,7 @@ msgstr "தயவுசெய்து உள்ளிடவும் "
 msgid "Please enter the code here:"
 msgstr "குறியீட்டை இங்கே உள்ளிடவும்:"
 
-#: src/web/clients/admin/elections.ml:1095
+#: src/web/clients/admin/elections.ml:1083
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "சேர்க்க வாக்காளர்களின் அடையாளங்களை உள்ளிடவும், ஒரு வரிக்கு ஒன்று (அதிகபட்சம் %s)."
@@ -1065,7 +1089,7 @@ msgstr ""
 msgid "Please enter the verification code received by e-mail:"
 msgstr "மின்னஞ்சல் மூலம் பெறப்பட்ட சரிபார்ப்புக் குறியீட்டை உள்ளிடவும்:"
 
-#: src/web/clients/admin/elections.ml:1902
+#: src/web/clients/admin/elections.ml:1890
 msgid "Please fill-in the voter list first."
 msgstr "முதலில் வாக்காளர் பட்டியலை நிரப்பவும்."
 
@@ -1085,7 +1109,7 @@ msgstr "தயவுசெய்து காத்திருங்கள்�
 msgid "Please wait… "
 msgstr "தயவுசெய்து காத்திருங்கள்… "
 
-#: src/web/clients/admin/elections.ml:481
+#: src/web/clients/admin/elections.ml:469
 msgid "Poll"
 msgstr "வாக்கெடுப்பு"
 
@@ -1093,11 +1117,11 @@ msgstr "வாக்கெடுப்பு"
 msgid "Powered by "
 msgstr "மூலம் இயக்கப்படுகிறது "
 
-#: src/web/clients/admin/elections.ml:282
+#: src/web/clients/admin/elections.ml:270
 msgid "Preview"
 msgstr "முன்னோட்டம்"
 
-#: src/web/clients/admin/questions.ml:1035
+#: src/web/clients/admin/questions.ml:1044
 msgid "Preview voter's interface"
 msgstr "வாக்காளரின் இடைமுகத்தை முன்னோட்டமிடுங்கள்"
 
@@ -1124,11 +1148,11 @@ msgstr "முக்கிய தலைமுறைக்குச் செல�
 msgid "Proceed to next step? This will freeze the list of trustees."
 msgstr "அடுத்த கட்டத்திற்குச் செல்லவா? இது அறங்காவலர்களின் பட்டியலை முடக்கும்."
 
-#: src/web/clients/admin/questions.ml:907
+#: src/web/clients/admin/questions.ml:916
 msgid "Proposed answers:"
 msgstr "முன்மொழியப்பட்ட பதில்கள்:"
 
-#: src/web/clients/admin/questions.ml:609
+#: src/web/clients/admin/questions.ml:618
 msgid "Proposed grades:"
 msgstr "முன்மொழியப்பட்ட தரங்கள்:"
 
@@ -1136,48 +1160,52 @@ msgstr "முன்மொழியப்பட்ட தரங்கள்:"
 msgid "Public credentials:"
 msgstr "பொது நற்சான்றிதழ்கள்:"
 
-#: src/web/clients/trustee/generate.ml:145
+#: src/web/clients/trustee/generate.ml:143
 msgid "Public key registration failed! Please refresh and/or restart from the beginning."
 msgstr ""
 "பொது முக்கிய பதிவு தோல்வியடைந்தது! தயவுசெய்து புதுப்பிக்கவும்/அல்லது ஆரம்பத்தில் இருந்தே மறுதொடக்கம் செய்யவும்."
 
-#: src/web/clients/trustee/generate.ml:135
+#: src/web/clients/trustee/generate.ml:133
 msgid "Public key registration succeeded!"
 msgstr "பொது முக்கிய பதிவு செய் பெற்றது!"
 
-#: src/web/clients/admin/elections.ml:1529
+#: src/web/clients/admin/elections.ml:1517
 msgid "Public name of the administrator:"
 msgstr "நிர்வாகியின் பொது பெயர்:"
 
-#: src/web/clients/admin/elections.ml:1522
+#: src/web/clients/admin/elections.ml:1510
 msgid "Public name of the administrator: "
 msgstr "நிர்வாகியின் பொது பெயர்: "
 
-#: src/web/clients/admin/elections.ml:1324
+#: src/web/clients/admin/elections.ml:1312
 msgid "Publish: "
 msgstr "வெளியிடு: "
 
-#: src/web/clients/admin/questions.ml:896
+#: src/web/clients/admin/questions.ml:905
 msgid "Question "
 msgstr "கேள்வி "
 
-#: src/web/clients/admin/questions.ml:277
+#: src/web/clients/admin/questions.ml:286
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "#%d கேள்விக்கு அதிகமான தேர்வுகள் உள்ளன, வாக்களிப்பது தோல்வியடையும்!"
 
-#: src/web/clients/admin/elections.ml:159
+#: src/web/clients/admin/questions.ml:57
+msgid "Question?"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:147
 msgid "Questions"
 msgstr "கேள்விகள்"
 
-#: src/web/clients/admin/questions.ml:1048
+#: src/web/clients/admin/questions.ml:1057
 msgid "Questions:"
 msgstr "கேள்விகள்:"
 
-#: src/web/clients/admin/questions.ml:1069
+#: src/web/clients/admin/questions.ml:1078
 msgid "Questions (non editable):"
 msgstr "கேள்விகள் (திருத்த முடியாதவை):"
 
-#: src/web/clients/admin/elections.ml:2083
+#: src/web/clients/admin/elections.ml:2096
 msgid "Ready to create:"
 msgstr "உருவாக்க தயாராக உள்ளது:"
 
@@ -1219,11 +1247,11 @@ msgstr "மீட்டமைத்து புதிதாக தொடங்�
 msgid "Restricted mode"
 msgstr "தடைசெய்யப்பட்ட பயன்முறை"
 
-#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2263 src/web/clients/admin/elections.ml:271
 msgid "Results page"
 msgstr "முடிவுகள் பக்கம்"
 
-#: src/web/clients/admin/elections.ml:1403
+#: src/web/clients/admin/elections.ml:1391
 msgid "Right to left"
 msgstr "வலமிருந்து இடமாக"
 
@@ -1231,7 +1259,7 @@ msgstr "வலமிருந்து இடமாக"
 msgid "Running or finished elections:"
 msgstr "தேர்தல் அல்லது முடிக்கப்பட்ட தேர்தல்கள்:"
 
-#: src/web/clients/admin/questions.ml:519
+#: src/web/clients/admin/questions.ml:528
 msgid "STV method"
 msgstr "எச்.டி.வி முறை"
 
@@ -1249,20 +1277,20 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "மேலே இரண்டு கைரேகைகளை சேமிக்கவும்."
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "Seal"
 msgstr "முத்திரை"
 
-#: src/web/clients/admin/elections.ml:2162
+#: src/web/clients/admin/elections.ml:2175
 msgid "Sealing"
 msgstr "சீல் வைத்தல்"
 
-#: src/web/clients/admin/elections.ml:2168
+#: src/web/clients/admin/elections.ml:2181
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "சீல் வைப்பது தானியங்கி தேதிகள் போன்ற சில தேர்தல் பண்புகளை முடக்க உங்களை அனுமதிக்கிறது."
 
-#: src/web/clients/admin/elections.ml:2173
+#: src/web/clients/admin/elections.ml:2186
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "சீல்/சீலிங் செயல்பாடுகள் பதிவு செய்யப்பட்டுள்ளன, மேலும் பதிவு கைரேகை தேர்தல் முகப்புப் "
@@ -1272,11 +1300,11 @@ msgstr ""
 msgid "Secret key:"
 msgstr "இரகசிய விசை:"
 
-#: src/web/clients/admin/elections.ml:501
+#: src/web/clients/admin/elections.ml:489
 msgid "Security"
 msgstr "பாதுகாப்பு"
 
-#: src/web/clients/admin/questions.ml:357
+#: src/web/clients/admin/questions.ml:366
 msgid "Select propositions"
 msgstr "முன்மொழிவுகளைத் தேர்ந்தெடுக்கவும்"
 
@@ -1284,12 +1312,12 @@ msgstr "முன்மொழிவுகளைத் தேர்ந்தெ�
 msgid "Select this trustee"
 msgstr "இந்த அறங்காவலரைத் தேர்ந்தெடுக்கவும்"
 
-#: src/web/clients/admin/elections.ml:86
+#: src/web/clients/admin/elections.ml:1927
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr ""
 "CAS அங்கீகாரத்தைத் தேர்ந்தெடுப்பதற்கு செல்லுபடியாகும் CAS சேவையகத்தை அமைக்க வேண்டும்"
 
-#: src/web/clients/admin/elections.ml:1677
+#: src/web/clients/admin/elections.ml:1665
 msgid "Send an e-mail to the credential authority"
 msgstr "நற்சான்றிதழ் அதிகாரத்திற்கு ஒரு மின்னஞ்சல் அனுப்பவும்"
 
@@ -1297,11 +1325,11 @@ msgstr "நற்சான்றிதழ் அதிகாரத்திற�
 msgid "Send link"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:631
+#: src/web/clients/admin/elections.ml:619
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "லோகோவை அமைக்கவும் (.png, அதிகபட்சம் %d KB): "
 
-#: src/web/clients/admin/elections.ml:1721
+#: src/web/clients/admin/elections.ml:1709
 msgid "Set credential authority info"
 msgstr "நற்சான்றிதழ் அதிகாரத் தகவலை அமைக்கவும்"
 
@@ -1309,11 +1337,11 @@ msgstr "நற்சான்றிதழ் அதிகாரத் தகவ�
 msgid "Setting board failed with code %d!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:545 src/web/clients/admin/admin.ml:60
+#: src/web/clients/admin/elections.ml:533 src/web/clients/admin/admin.ml:60
 msgid "Setup: "
 msgstr "அமைவு: "
 
-#: src/web/clients/admin/elections.ml:1164
+#: src/web/clients/admin/elections.ml:1152
 msgid "Show only missing voters"
 msgstr "காணாமல் போன வாக்காளர்களை மட்டுமே காட்டு"
 
@@ -1333,7 +1361,7 @@ msgstr "தவிர்"
 msgid "Skip all remaining trustees"
 msgstr "மீதமுள்ள அனைத்து அறங்காவலர்களையும் தவிர்க்கவும்"
 
-#: src/web/clients/admin/elections.ml:1377
+#: src/web/clients/admin/elections.ml:1365
 msgid "Some language in the list is not available"
 msgstr "பட்டியலில் சில மொழி கிடைக்கவில்லை"
 
@@ -1346,12 +1374,12 @@ msgid "Someone is trying to associate your e-mail address to an account on our B
 msgstr ""
 "எங்கள் பெலெனியோச் சேவையகத்தில் ஒரு கணக்கில் உங்கள் மின்னஞ்சல் முகவரியை யாராவது இணைக்க முயற்சிக்கிறார்கள்."
 
-#: src/web/clients/admin/elections.ml:2073
+#: src/web/clients/admin/elections.ml:2086
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 "வாக்காளர் அங்கீகரிப்பு கட்டமைப்பில் ஏதோ தவறு! ஒருவேளை தவறான CAS சேவையகம் கொடுக்கப்பட்டதா?"
 
-#: src/web/clients/admin/questions.ml:358
+#: src/web/clients/admin/questions.ml:367
 msgid "Sort propositions"
 msgstr "முன்மொழிவுகளை வரிசைப்படுத்துங்கள்"
 
@@ -1360,7 +1388,7 @@ msgid "Specification"
 msgstr ""
 
 #: src/web/clients/admin/trustees_tab.ml:418
-#. src/web/clients/admin/elections.ml:403
+#. src/web/clients/admin/elections.ml:391
 msgid "Status"
 msgstr "நிலை"
 
@@ -1385,7 +1413,7 @@ msgstr "பொது சான்றுகளை சமர்ப்பிக்�
 msgid "Submit public credentials using the button below."
 msgstr "கீழே உள்ள பொத்தானைப் பயன்படுத்தி பொது சான்றுகளை சமர்ப்பிக்கவும்."
 
-#: src/web/clients/trustee/generate.ml:125
+#: src/web/clients/trustee/generate.ml:123
 msgid "Submit public key"
 msgstr "பொது விசையை சமர்ப்பிக்கவும்"
 
@@ -1405,7 +1433,7 @@ msgstr "வெற்றியா?"
 msgid "Tallied elections"
 msgstr "தேர்தல்கள்"
 
-#: src/web/clients/admin/elections.ml:395
+#: src/web/clients/admin/elections.ml:383
 msgid "Tally the election"
 msgstr "தேர்தல் எண்ணிக்கை"
 
@@ -1437,7 +1465,7 @@ msgstr "கணக்கு உருவாக்கம் "
 msgid "The account has been created."
 msgstr "கணக்கு உருவாக்கப்பட்டுள்ளது."
 
-#: src/web/clients/admin/elections.ml:2257
+#: src/web/clients/admin/elections.ml:2270
 msgid "The archive can be downloaded at: "
 msgstr "காப்பகத்தை பதிவிறக்கம் செய்யலாம்: "
 
@@ -1457,7 +1485,7 @@ msgstr "மாற்றம் "
 msgid "The election administrator"
 msgstr "தேர்தல் நிர்வாகி"
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "The election is not sealed."
 msgstr "தேர்தலுக்கு சீல் வைக்கப்படவில்லை."
 
@@ -1465,7 +1493,7 @@ msgstr "தேர்தலுக்கு சீல் வைக்கப்ப�
 msgid "The election result is already published!"
 msgstr "தேர்தல் முடிவு ஏற்கனவே வெளியானது!"
 
-#: src/web/clients/admin/elections.ml:613
+#: src/web/clients/admin/elections.ml:601
 msgid "The file is too large! It must be < %d KB."
 msgstr "கோப்பு மிகவும் பெரியது! இது <%d KB ஆக இருக்க வேண்டும்."
 
@@ -1481,7 +1509,7 @@ msgstr "உங்கள் கலக்கத்தின் கைரேகை:
 msgid "The link to the election will be:"
 msgstr "தேர்தலுக்கான இணைப்பு:"
 
-#: src/web/clients/admin/questions.ml:268
+#: src/web/clients/admin/questions.ml:277
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "கேள்வியின் மணித்துளி #%d அதன் அதிகபட்சத்தை விட அதிகமாக உள்ளது, வாக்களிப்பது சாத்தியமற்றது!"
@@ -1517,11 +1545,11 @@ msgstr "சேவையகம் எப்போதும் அறங்கா�
 msgid "The shuffle has been successfully applied!"
 msgstr "கலக்கு வெற்றிகரமாக பயன்படுத்தப்பட்டுள்ளது!"
 
-#: src/web/clients/admin/elections.ml:2231
+#: src/web/clients/admin/elections.ml:2244
 msgid "The tally for this election has started."
 msgstr "இந்த தேர்தலுக்கான எண்ணிக்கை தொடங்கியது."
 
-#: src/web/clients/admin/elections.ml:1604
+#: src/web/clients/admin/elections.ml:1592
 msgid "The voter list is empty!"
 msgstr "வாக்காளர் பட்டியல் காலி!"
 
@@ -1530,11 +1558,11 @@ msgid "There has been a request to change the password of your account on our Be
 msgstr ""
 "எங்கள் பெலெனியோச் சேவையகத்தில் உங்கள் கணக்கின் கடவுச்சொல்லை மாற்ற ஒரு கோரிக்கை வந்துள்ளது."
 
-#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
+#: src/web/clients/admin/elections.ml:771 src/web/clients/admin/elections.ml:741
 msgid "There is an error in the voter list! (%s)"
 msgstr "வாக்காளர் பட்டியலில் பிழை! (%s)"
 
-#: src/web/clients/admin/elections.ml:758
+#: src/web/clients/admin/elections.ml:746
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "வாக்காளர் பட்டியலில் எதிர்பாராத வாக்கியப் பிழை!"
 
@@ -1550,7 +1578,7 @@ msgstr ""
 msgid "This account does not exist"
 msgstr "இந்த கணக்கு இல்லை"
 
-#: src/web/clients/admin/elections.ml:1519
+#: src/web/clients/admin/elections.ml:1507
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr ""
 "இந்த தொடர்பு வாக்காளர்களுக்கு அனுப்பப்படும் மின்னஞ்சல்களில் சேர்க்கப்படும்."
@@ -1559,44 +1587,44 @@ msgstr ""
 msgid "This e-mail address is invalid!"
 msgstr "இந்த மின்னஞ்சல் முகவரி தவறானது!"
 
-#: src/web/clients/admin/elections.ml:2239
+#: src/web/clients/admin/elections.ml:2252
 msgid "This election has been tallied"
 msgstr "இந்த தேர்தல் உயர்த்தப்பட்டுள்ளது"
 
-#: src/web/clients/admin/elections.ml:2225
+#: src/web/clients/admin/elections.ml:2238
 msgid "This election is a draft."
 msgstr "இந்த தேர்தல் ஒரு வரைவு."
 
-#: src/web/clients/admin/elections.ml:2240
+#: src/web/clients/admin/elections.ml:2253
 msgid "This election is archived"
 msgstr "இந்த தேர்தல் காப்பகப்படுத்தப்பட்டுள்ளது"
 
-#: src/web/clients/admin/elections.ml:2235
+#: src/web/clients/admin/elections.ml:2248
 msgid "This election is in shuffling phase."
 msgstr "இந்த தேர்தல் கலக்க கட்டத்தில் உள்ளது."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is running."
 msgstr "இந்த தேர்தல் இயங்கி வருகிறது."
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "This election is sealed."
 msgstr "இந்த தேர்தல் சீல் வைக்கப்பட்டுள்ளது."
 
-#: src/web/clients/admin/elections.ml:2199
+#: src/web/clients/admin/elections.ml:2212
 msgid "This election will be automatically archived after %s."
 msgstr "இந்தத் தேர்தல் %s க்குப் பிறகு தானாகவே காப்பகப்படுத்தப்படும்."
 
-#: src/web/clients/admin/elections.ml:2213
+#: src/web/clients/admin/elections.ml:2226
 msgid "This election will be automatically deleted after %s."
 msgstr "இந்த தேர்தல் %s க்குப் பிறகு தானாக நீக்கப்படும்."
 
-#: src/web/clients/admin/elections.ml:1467
+#: src/web/clients/admin/elections.ml:1455
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "இது சேவையகத்தால் அனுப்பப்பட்ட மின்னஞ்சல்களில் பயன்படுத்தப்படும் மொழிகளின் இடத்தால் பிரிக்கப்பட்ட பட்டியல்."
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1431
 msgid "This is the language of election title, description and questions."
 msgstr "தேர்தல் தலைப்பு, விளக்கம் மற்றும் கேள்விகளின் மொழி இதுதான்."
 
@@ -1604,7 +1632,7 @@ msgstr "தேர்தல் தலைப்பு, விளக்கம் �
 msgid "This list must be the one approved by the election commission."
 msgstr "இந்த பட்டியல் தேர்தல் ஆணையத்தால் அங்கீகரிக்கப்பட்டதாக இருக்க வேண்டும்."
 
-#: src/web/clients/admin/elections.ml:1524
+#: src/web/clients/admin/elections.ml:1512
 msgid "This name will be published on the election result page."
 msgstr "இந்த பெயர் தேர்தல் முடிவு பக்கத்தில் வெளியிடப்படும்."
 
@@ -1616,11 +1644,11 @@ msgstr "இந்த வாக்கு முந்தைய எந்த வ�
 msgid "Threshold mode"
 msgstr "வாசல் பயன்முறை"
 
-#: src/web/clients/admin/elections.ml:142
+#: src/web/clients/admin/elections.ml:130
 msgid "Title"
 msgstr "தலைப்பு"
 
-#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
+#: src/web/clients/admin/elections.ml:691 src/web/clients/admin/elections.ml:674
 msgid "Title:"
 msgstr "தலைப்பு:"
 
@@ -1647,11 +1675,11 @@ msgstr ""
 "சர்வருடன் ஒத்திசைக்கும்போது பல பிழைகள்! மாநிலம் அநேகமாக சீரற்றதாக இருக்கலாம். நீங்கள் இப்போது "
 "பக்கத்தை மீண்டும் ஏற்ற வேண்டும்."
 
-#: src/web/clients/admin/questions.ml:1007
+#: src/web/clients/admin/questions.ml:1016
 msgid "Total complexity:"
 msgstr "மொத்த சிக்கலானது:"
 
-#: src/web/clients/admin/elections.ml:997
+#: src/web/clients/admin/elections.ml:985
 msgid "Total weight:"
 msgstr ""
 
@@ -1699,7 +1727,7 @@ msgstr "அறங்காவலரின் பொது பெயர்"
 msgid "Trustee's public name "
 msgstr "அறங்காவலரின் பொது பெயர் "
 
-#: src/web/clients/admin/questions.ml:900
+#: src/web/clients/admin/questions.ml:909
 msgid "Type of answer:"
 msgstr "பதில் வகை:"
 
@@ -1716,15 +1744,15 @@ msgstr ""
 msgid "Unknown uuid"
 msgstr "தெரியாத uuid"
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "Unseal"
 msgstr "அவிழ்த்து விடு"
 
-#: src/web/clients/admin/elections.ml:920
+#: src/web/clients/admin/elections.ml:908
 msgid "Upload voter file"
 msgstr "வாக்காளர் கோப்பைப் பதிவேற்றவும்"
 
-#: src/web/clients/admin/elections.ml:1698
+#: src/web/clients/admin/elections.ml:1686
 msgid "Use an external server"
 msgstr "வெளிப்புற சேவையகத்தைப் பயன்படுத்தவும்"
 
@@ -1740,37 +1768,37 @@ msgstr ""
 msgid "Variation kind"
 msgstr "மாறுபாடு வகை"
 
-#: src/web/clients/admin/elections.ml:1193
+#: src/web/clients/admin/elections.ml:1181
 msgid "View voter list"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1144 src/web/clients/admin/elections.ml:163
 msgid "Voter list"
 msgstr "வாக்காளர் பட்டியல்"
 
-#: src/web/clients/admin/elections.ml:1062
+#: src/web/clients/admin/elections.ml:1050
 msgid "Voter list (not editable):"
 msgstr "வாக்காளர் பட்டியல் (திருத்தக்கூடியது அல்ல):"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1063
+#. src/web/clients/admin/elections.ml:1051
 msgid "Voter list:"
 msgstr "வாக்காளர் பட்டியல்:"
 
-#: src/web/clients/admin/elections.ml:1186
+#: src/web/clients/admin/elections.ml:1174
 msgid "Voter list (not editable):"
 msgstr "வாக்காளர் பட்டியல் (திருத்தக்கூடியது அல்ல):"
 
-#: src/web/clients/admin/elections.ml:274
+#: src/web/clients/admin/elections.ml:262
 msgid "Voter's authentication"
 msgstr "வாக்காளரின் ஏற்பு"
 
-#: src/web/clients/admin/elections.ml:2022
-#. src/web/clients/admin/elections.ml:1914
+#: src/web/clients/admin/elections.ml:2035
+#. src/web/clients/admin/elections.ml:1902
 msgid "Voter's authentication:"
 msgstr "வாக்காளரின் அங்கீகாரம்:"
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1139
 msgid "Voting records"
 msgstr "வாக்களிக்கும் பதிவுகள்"
 
@@ -1784,7 +1812,7 @@ msgstr "தேர்தல் நிர்வாகி வாசலை அமை
 msgid "Waiting for the other trustees..."
 msgstr "மற்ற அறங்காவலர்களுக்காக காத்திருக்கிறது..."
 
-#: src/web/clients/admin/elections.ml:883
+#: src/web/clients/admin/elections.ml:871
 msgid "Warning, this action is irreversible"
 msgstr "எச்சரிக்கை, இந்த நடவடிக்கை மீளமுடியாதது"
 
@@ -1792,9 +1820,13 @@ msgstr "எச்சரிக்கை, இந்த நடவடிக்கை
 msgid "Warning, this will delete the current list of trustees"
 msgstr "எச்சரிக்கை, இது அறங்காவலர்களின் தற்போதைய பட்டியலை நீக்கும்"
 
-#: src/web/clients/admin/elections.ml:1068
+#: src/web/clients/admin/elections.ml:1056
 msgid "Warning:"
 msgstr "எச்சரிக்கை:"
+
+#: src/web/clients/admin/elections.ml:1933
+msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
@@ -1804,17 +1836,17 @@ msgstr ""
 "எச்சரிக்கை: இந்த குறியீடு 15 நிமிடங்களுக்கு செல்லுபடியாகும், மேலும் இந்த முகவரிக்கு "
 "அனுப்பப்படும் முந்தைய குறியீடுகள் இனி செல்லுபடியாகாது."
 
-#: src/web/clients/admin/elections.ml:2084
+#: src/web/clients/admin/elections.ml:2097
 msgid "Warning: this is irreversible!"
 msgstr "எச்சரிக்கை: இது மாற்ற முடியாதது!"
 
-#: src/web/clients/admin/elections.ml:1746
-#. src/web/clients/admin/elections.ml:1681
-#. src/web/clients/admin/elections.ml:1615
+#: src/web/clients/admin/elections.ml:1734
+#. src/web/clients/admin/elections.ml:1669
+#. src/web/clients/admin/elections.ml:1603
 msgid "Warning: this will freeze the voter list!"
 msgstr "எச்சரிக்கை: இது வாக்காளர் பட்டியலை முடக்கும்!"
 
-#: src/web/clients/admin/elections.ml:813
+#: src/web/clients/admin/elections.ml:801
 msgid "Weight"
 msgstr "எடை"
 
@@ -1912,7 +1944,7 @@ msgstr "இறுதி முடிவை மறைகுறியாக்க 
 msgid "You will use it to send credentials to voters."
 msgstr "வாக்காளர்களுக்கு சான்றுகளை அனுப்ப இதைப் பயன்படுத்துவீர்கள்."
 
-#: src/web/clients/admin/elections.ml:1077
+#: src/web/clients/admin/elections.ml:1065
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "நற்சான்றிதழ்கள் உருவாக்கப்பட்டவுடன் நீங்கள் மின்னஞ்சல் முகவரிகளை மாற்ற முடியாது. தவறான மின்னஞ்சல் முகவரிகளைக் கொண்ட "
@@ -1981,7 +2013,7 @@ msgstr "தேர்தலுக்கான வாக்காளராக %s."
 msgid "as an administrator."
 msgstr "ஒரு நிர்வாகியாக."
 
-#: src/web/clients/admin/elections.ml:775
+#: src/web/clients/admin/elections.ml:763
 msgid "bad voter: %s"
 msgstr ""
 
@@ -1997,11 +2029,11 @@ msgstr "எங்களை தொடர்புகொள்"
 msgid "done"
 msgstr "முடிந்தது"
 
-#: src/web/clients/admin/elections.ml:773
+#: src/web/clients/admin/elections.ml:761
 msgid "duplicate voter: %s"
 msgstr "நகல் வாக்காளர்: %s"
 
-#: src/web/clients/admin/elections.ml:857
+#: src/web/clients/admin/elections.ml:845
 msgid "empty list"
 msgstr "வெற்று பட்டியல்"
 
@@ -2010,15 +2042,15 @@ msgstr "வெற்று பட்டியல்"
 msgid "failed"
 msgstr "தோல்வியுற்றது"
 
-#: src/web/clients/admin/elections.ml:1135
+#: src/web/clients/admin/elections.ml:1123
 msgid "from a file: "
 msgstr "ஒரு கோப்பிலிருந்து: "
 
-#: src/web/clients/admin/elections.ml:898
+#: src/web/clients/admin/elections.ml:886
 msgid "from another election"
 msgstr "மற்றொரு தேர்தலில் இருந்து"
 
-#: src/web/clients/admin/elections.ml:751
+#: src/web/clients/admin/elections.ml:739
 msgid "invalid identity: %s"
 msgstr "தவறான அடையாளம்: %s"
 
@@ -2034,7 +2066,7 @@ msgstr "வெளியே "
 msgid "private credentials"
 msgstr "தனியார் நற்சான்றிதழ்கள்"
 
-#: src/web/clients/trustee/generate.ml:160
+#: src/web/clients/trustee/generate.ml:158
 msgid "private_key"
 msgstr "தனிப்பட்ட_விசை"
 
@@ -2075,7 +2107,7 @@ msgstr "கடவுச்சொல் மிகவும் பலவீனம�
 msgid "the password starts or ends with a space"
 msgstr "கடவுச்சொல் ஒரு இடத்துடன் தொடங்குகிறது அல்லது முடிகிறது"
 
-#: src/web/clients/admin/elections.ml:1834
+#: src/web/clients/admin/elections.ml:1822
 msgid "the private parts of the credentials"
 msgstr "நற்சான்றிதழ்களின் தனிப்பட்ட பகுதிகள்"
 
@@ -2104,15 +2136,15 @@ msgstr "தரவுத்தளத்தில் பிழை உள்ளத�
 msgid "to access:"
 msgstr "அணுக:"
 
-#: src/web/clients/admin/elections.ml:778
+#: src/web/clients/admin/elections.ml:766
 msgid "total weight too big: %s/%s"
 msgstr "மொத்த எடை மிகவும் பெரியது: %s/%s"
 
-#: src/web/clients/admin/elections.ml:874
+#: src/web/clients/admin/elections.ml:862
 msgid "typical use"
 msgstr "வழக்கமான பயன்பாடு"
 
-#: src/web/clients/admin/elections.ml:814
+#: src/web/clients/admin/elections.ml:802
 msgid "voted?"
 msgstr "வாக்களித்தாரா?"
 
@@ -2120,11 +2152,11 @@ msgstr "வாக்களித்தாரா?"
 msgid "voter list"
 msgstr "வாக்காளர் பட்டியல்"
 
-#: src/web/clients/admin/elections.ml:876
+#: src/web/clients/admin/elections.ml:864
 msgid "when a login is needed, e.g. CAS"
 msgstr "உள்நுழைவு தேவைப்படும்போது, எ.கா. கேச்"
 
-#: src/web/clients/admin/elections.ml:878
+#: src/web/clients/admin/elections.ml:866
 msgid "when some voters have several votes"
 msgstr "சில வாக்காளர்களுக்கு பல வாக்குகள் இருக்கும்போது"
 
@@ -2132,7 +2164,7 @@ msgstr "சில வாக்காளர்களுக்கு பல வா
 msgid "yes"
 msgstr "ஆம்"
 
-#: src/web/clients/admin/elections.ml:1071
+#: src/web/clients/admin/elections.ml:1059
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr ""
 "மின்னஞ்சல் முகவரிகள் செல்லுபடியாகும் என்பதை நீங்கள் உறுதிப்படுத்த வேண்டும்."

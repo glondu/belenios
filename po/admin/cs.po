@@ -35,7 +35,7 @@ msgstr " a bezpečně jej ulož."
 msgid " and save the file to a secure location."
 msgstr " a soubor bezpečně ulož."
 
-#: src/web/clients/admin/elections.ml:1841
+#: src/web/clients/admin/elections.ml:1829
 msgid " and save them in a secure location."
 msgstr " a bezpečně je ulož."
 
@@ -69,7 +69,7 @@ msgstr " v následujícím poli: "
 msgid " is rejected, because "
 msgstr " je zamítnuto, protože "
 
-#: src/web/clients/admin/elections.ml:1678
+#: src/web/clients/admin/elections.ml:1666
 msgid " or send them manually this link:"
 msgstr " nebo jim ručně pošlete tento odkaz:"
 
@@ -108,7 +108,7 @@ msgstr ""
 "3. Stáhni si soubor se soukromými přístupovými kódy (creds.txt) a bezpečně "
 "jej ulož."
 
-#: src/web/clients/admin/elections.ml:1280
+#: src/web/clients/admin/elections.ml:1268
 msgid "30 minutes"
 msgstr "30 minut"
 
@@ -142,11 +142,11 @@ msgstr "Správa účtu"
 msgid "Account not found"
 msgstr "Účet nenalezen"
 
-#: src/web/clients/admin/elections.ml:894
+#: src/web/clients/admin/elections.ml:882
 msgid "Add"
 msgstr "Přidat"
 
-#: src/web/clients/admin/questions.ml:601
+#: src/web/clients/admin/questions.ml:610
 msgid "Add a grade"
 msgstr "Přidej známku"
 
@@ -155,7 +155,7 @@ msgstr "Přidej známku"
 msgid "Add a trustee"
 msgstr "Přidej garanta"
 
-#: src/web/clients/admin/elections.ml:812
+#: src/web/clients/admin/elections.ml:800
 msgid "Address"
 msgstr ""
 
@@ -172,7 +172,7 @@ msgstr "Administrátorův profil: "
 msgid "All voters"
 msgstr "Všichni voliči"
 
-#: src/web/clients/admin/questions.ml:635
+#: src/web/clients/admin/questions.ml:644
 msgid "Allow blank vote"
 msgstr "Povol prázdný volební lístek"
 
@@ -192,7 +192,7 @@ msgstr "Při použití náhodného řazení došlo k chybě."
 msgid "An error occurred while submitting credentials!"
 msgstr "Při odesílání přihlašovacích údajů došlo k chybě!"
 
-#: src/web/clients/admin/elections.ml:1112
+#: src/web/clients/admin/elections.ml:1100
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "Identita je buď „adresa“, „adresa,uživatelské jméno“, „adresa,uživatelské "
@@ -200,6 +200,10 @@ msgstr ""
 "uživatelské jméno“ je jméno s ní spojené k přihlašování se a „váha“ je počet "
 "hlasů, kterými volič disponuje (v případě, že všichni voliči nedisponují "
 "stejným počtem hlasů)."
+
+#: src/web/clients/admin/questions.ml:58
+msgid "Answer %d"
+msgstr ""
 
 #: src/web/clients/basic/admin_basic.ml:213
 msgid "Archived elections"
@@ -209,11 +213,11 @@ msgstr "Archivované volby"
 msgid "Archived elections:"
 msgstr "Archivované volby:"
 
-#: src/web/clients/admin/elections.ml:413
+#: src/web/clients/admin/elections.ml:401
 msgid "Are you sure you want to delete this election?"
 msgstr "Jsi si jistý, že chceš smazat tuto volbu?"
 
-#: src/web/clients/admin/questions.ml:929
+#: src/web/clients/admin/questions.ml:938
 msgid "Are you sure you want to delete this question?"
 msgstr "Jsi si jistý, že chceš smazat tuto otázku?"
 
@@ -221,7 +225,7 @@ msgstr "Jsi si jistý, že chceš smazat tuto otázku?"
 msgid "Are you sure you want to restart from scratch?"
 msgstr "Jsi si jistý, že chceš začít znovu od začátku?"
 
-#: src/web/clients/admin/elections.ml:335
+#: src/web/clients/admin/elections.ml:323
 msgid "Are you sure you want to tally this election?"
 msgstr "Jsi si jistý, že chceš vyhonotit tuto volbu?"
 
@@ -237,13 +241,21 @@ msgstr "Tvůj první úkol v roli garanta je zamíchat zašifrované volební l�
 msgid "Authentication method: "
 msgstr "Metoda ověření: "
 
-#: src/web/clients/admin/elections.ml:2206
+#: src/web/clients/admin/elections.ml:2219
 msgid "Automatic cleaning"
 msgstr "Automatické čištění"
 
-#: src/web/clients/admin/elections.ml:1217
+#: src/web/clients/admin/elections.ml:1205
 msgid "Automatic dates"
 msgstr "Automatické datumy"
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Average"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Bad"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
@@ -252,11 +264,11 @@ msgstr "Automatické datumy"
 msgid "Best regards,"
 msgstr "S pozdravem"
 
-#: src/web/clients/admin/elections.ml:1644
+#: src/web/clients/admin/elections.ml:1632
 msgid "By a third-party of your choice"
 msgstr "Tebou vybranou třetí stranou"
 
-#: src/web/clients/admin/elections.ml:1588
+#: src/web/clients/admin/elections.ml:1576
 msgid "By our server (not ideal for decentralized security)"
 msgstr "Naším serverem (není iedální pro decentralizované zabezpečení)"
 
@@ -268,7 +280,7 @@ msgstr "Pokračováním dáváte souhlas:"
 msgid "By using this site, you accept our "
 msgstr "Používáním této stránky souhlasíte s našimi "
 
-#: src/web/clients/admin/elections.ml:1947
+#: src/web/clients/admin/elections.ml:1960
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (externí server pro přihlašování, který může nabídnout lepší "
@@ -277,6 +289,10 @@ msgstr ""
 #: src/web/clients/admin/trustees_tab.ml:111
 msgid "Cancel"
 msgstr "Zrušit"
+
+#: src/web/clients/admin/questions.ml:64 src/web/clients/admin/questions.ml:63
+msgid "Candidate %d"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:124
 msgid "Change e-mail address"
@@ -294,20 +310,20 @@ msgstr "Změnit heslo"
 msgid "Check certificate"
 msgstr "Zkontrolovat certifikát"
 
-#: src/web/clients/admin/elections.ml:649
+#: src/web/clients/admin/elections.ml:637
 msgid "Clear logo"
 msgstr "Vyčistit logo"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "Zavřít"
 
-#: src/web/clients/admin/elections.ml:1305
+#: src/web/clients/admin/elections.ml:1293
 msgid "Close: "
 msgstr "Zavřít: "
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Code"
 msgstr "Kód"
 
@@ -323,15 +339,15 @@ msgstr "Spočítat jedinečný otisk"
 msgid "Compute shuffle"
 msgstr "Spočítat zamíchání"
 
-#: src/web/clients/admin/questions.ml:512
+#: src/web/clients/admin/questions.ml:521
 msgid "Condorcet-Schulze method"
 msgstr "Schulzova Condorcetova metoda"
 
-#: src/web/clients/admin/elections.ml:208
+#: src/web/clients/admin/elections.ml:196
 msgid "Contact"
 msgstr "Kontakt"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1504
 msgid "Contact:"
 msgstr "Kontakt:"
 
@@ -347,7 +363,7 @@ msgstr "Nepodařilo se získat historii kreditů!"
 msgid "Could not get parameters!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2036
+#: src/web/clients/admin/elections.ml:2049
 msgid "Create"
 msgstr "Vytvoř"
 
@@ -370,7 +386,7 @@ msgstr "Vytvoření účtu"
 msgid "Create an account"
 msgstr "Vytvořit účet"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Create the election"
 msgstr "Vytvoř volbu"
 
@@ -378,7 +394,7 @@ msgstr "Vytvoř volbu"
 msgid "Creating board failed with code %d!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:254
+#: src/web/clients/admin/elections.ml:242
 msgid "Credential authority"
 msgstr "Vydavatel přístupových kódů"
 
@@ -398,7 +414,7 @@ msgstr "Protokol autority přihlašovacích údajů"
 msgid "Credential generation"
 msgstr "Vytvoření přístupových kódů"
 
-#: src/web/clients/admin/elections.ml:1714
+#: src/web/clients/admin/elections.ml:1702
 msgid "Credential operator"
 msgstr "Operátor přihlašovacích údajů"
 
@@ -406,7 +422,7 @@ msgstr "Operátor přihlašovacích údajů"
 msgid "Credential operator interface"
 msgstr "Rozhraní operátora přihlašovacích údajů"
 
-#: src/web/clients/admin/elections.ml:1705
+#: src/web/clients/admin/elections.ml:1693
 msgid "Credential server"
 msgstr "Server přihlašovacích údajů"
 
@@ -414,7 +430,7 @@ msgstr "Server přihlašovacích údajů"
 msgid "Credential server:"
 msgstr "Server přihlašovacích údajů:"
 
-#: src/web/clients/admin/elections.ml:1862
+#: src/web/clients/admin/elections.ml:1850
 msgid "Credentials are being generated on the server."
 msgstr "Pověření se generuje na serveru."
 
@@ -422,7 +438,7 @@ msgstr "Pověření se generuje na serveru."
 msgid "Credentials have been received and checked!"
 msgstr "Přístupové kódy byyl přijaty a ověřeny!"
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1839
 msgid "Credentials have been received from the external credential authority."
 msgstr "Přístupové kódy byly přijaty od externího vydavatele."
 
@@ -430,11 +446,11 @@ msgstr "Přístupové kódy byly přijaty od externího vydavatele."
 msgid "Credit variation"
 msgstr "Změna kreditu"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:996
 msgid "Current turnout:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1021
+#: src/web/clients/admin/elections.ml:1009
 msgid "Current weighted turnout:"
 msgstr ""
 
@@ -451,11 +467,11 @@ msgstr "Odeslání dat bylo úspěšné!"
 msgid "Date and time"
 msgstr "Datum a čas"
 
-#: src/web/clients/admin/elections.ml:186
+#: src/web/clients/admin/elections.ml:174
 msgid "Dates"
 msgstr "Datumy"
 
-#: src/web/clients/admin/elections.ml:1351
+#: src/web/clients/admin/elections.ml:1339
 msgid "Dates can no longer be defined for this election."
 msgstr "Pro tyto volby již nelze stanovit termíny."
 
@@ -478,7 +494,7 @@ msgstr "Milý garante či milá garantko,"
 msgid "Decrypt"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:232
+#: src/web/clients/admin/elections.ml:220
 msgid "Decryption trustees"
 msgstr "Garanti dešifrování"
 
@@ -490,33 +506,33 @@ msgstr ""
 msgid "Default languages for new elections:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2016
+#: src/web/clients/admin/elections.ml:2029
 msgid "Default mode:"
 msgstr "Výchozí mód:"
 
-#: src/web/clients/admin/elections.ml:1335
+#: src/web/clients/admin/elections.ml:1323
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "Nastavení tohoto data zablokuje dokončení procesu sčítání hlasů až do tohoto "
 "data. Pokud není nastaveno, výsledky se standardně zveřejňují co nejdříve."
 
-#: src/web/clients/admin/elections.ml:882
+#: src/web/clients/admin/elections.ml:870
 msgid "Delete all"
 msgstr "Smazat vše"
 
-#: src/web/clients/admin/elections.ml:429
+#: src/web/clients/admin/elections.ml:417
 msgid "Delete the election"
 msgstr "Smazat volbu"
 
-#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
+#: src/web/clients/admin/elections.ml:693 src/web/clients/admin/elections.ml:676
 msgid "Description:"
 msgstr "Popis:"
 
-#: src/web/clients/admin/elections.ml:1456
+#: src/web/clients/admin/elections.ml:1444
 msgid "Direction: "
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:682
+#: src/web/clients/admin/elections.ml:670
 msgid "Do not allow revoting"
 msgstr ""
 
@@ -530,11 +546,11 @@ msgstr "Hotovo?"
 msgid "Download "
 msgstr "Stáhnout "
 
-#: src/web/clients/admin/elections.ml:1187
+#: src/web/clients/admin/elections.ml:1175
 msgid "Download full lists in JSON format"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2152
+#: src/web/clients/admin/elections.ml:2165
 msgid "Download sealing log"
 msgstr "Stáhnout protokol o zapečetění"
 
@@ -548,7 +564,7 @@ msgstr ""
 "Stáhni si svůj soukromý klíč. Ujisti se, že jsi ho správně ULOŽIL(A), "
 "protože bez něj nebude možné volbu vyhodnotit a bude muset být zrušena."
 
-#: src/web/clients/admin/elections.ml:1971
+#: src/web/clients/admin/elections.ml:1984
 msgid "Dummy auth (should not be used in production): "
 msgstr "Přihlášení nanečisto (nemělo by se používatv produkci): "
 
@@ -569,15 +585,15 @@ msgstr "Eitovat profil"
 msgid "Election identifier:"
 msgstr "Identifikátor volby:"
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Election is currently closed"
 msgstr "Volba je nyní ukončena"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 msgid "Election is currently open"
 msgstr "Volba právě probíhá"
 
-#: src/web/clients/admin/elections.ml:284
+#: src/web/clients/admin/elections.ml:272
 msgid "Election main page"
 msgstr "Hlavní stránka volby"
 
@@ -592,7 +608,7 @@ msgstr "Volební server"
 msgid "Election server:"
 msgstr "Server volby:"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "Election status"
 msgstr "Stav volby"
 
@@ -612,7 +628,7 @@ msgstr "Nastavení volby:"
 msgid "Elections you can administer"
 msgstr "Volby, které můžeš administrovat"
 
-#: src/web/clients/admin/elections.ml:1249
+#: src/web/clients/admin/elections.ml:1237
 msgid "Erase"
 msgstr "Vymazat"
 
@@ -642,7 +658,7 @@ msgstr "Chyba při zpracování soukromého klíče. Načetli jste správný sou
 msgid "Error while retrieving election!"
 msgstr "Chyba při načítání volby!"
 
-#: src/web/clients/admin/elections.ml:1909
+#: src/web/clients/admin/elections.ml:1897
 msgid "Error while retrieving server configuration: %s"
 msgstr "Chyba při načítání nastavení serveru: %s"
 
@@ -671,7 +687,7 @@ msgstr ""
 msgid "Failure"
 msgstr "Selhání"
 
-#: src/web/clients/admin/elections.ml:934
+#: src/web/clients/admin/elections.ml:922
 msgid "Filter voters by username prefix"
 msgstr ""
 
@@ -679,7 +695,7 @@ msgstr ""
 msgid "Fingerprint of public credentials:"
 msgstr "Jedinečný otisk veřejných přístupových kódů:"
 
-#: src/web/clients/trustee/generate.ml:166
+#: src/web/clients/trustee/generate.ml:164
 msgid "Fingerprint of the public key:"
 msgstr ""
 
@@ -691,11 +707,11 @@ msgstr "Jedinečný otisk voličů:"
 msgid "Generate"
 msgstr "Vytvořit"
 
-#: src/web/clients/trustee/generate.ml:117
+#: src/web/clients/trustee/generate.ml:115
 msgid "Generate a key"
 msgstr "Vytvořit klíč"
 
-#: src/web/clients/admin/elections.ml:1594
+#: src/web/clients/admin/elections.ml:1582
 msgid "Generate and send the credentials"
 msgstr "Vytvoř a pošli přístupové kódy"
 
@@ -711,11 +727,15 @@ msgstr "Získat zdrojový kód"
 msgid "Go back to election"
 msgstr "Zpět k volbám"
 
-#: src/web/clients/admin/elections.ml:1295
+#: src/web/clients/admin/questions.ml:52
+msgid "Good"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
 msgstr "Lhůta odkladu: "
 
-#: src/web/clients/admin/questions.ml:359
+#: src/web/clients/admin/questions.ml:368
 msgid "Grade propositions"
 msgstr "Oznámkuj návrhy"
 
@@ -739,11 +759,11 @@ msgstr "Pokud nemáte žádný účet, "
 msgid "Impersonate a user"
 msgstr "Vtělit se od uživatele"
 
-#: src/web/clients/admin/elections.ml:1129
+#: src/web/clients/admin/elections.ml:1117
 msgid "Import voters "
 msgstr "Převzít voliče "
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1255
 msgid "In %d minutes"
 msgstr "Za %d minut"
 
@@ -755,19 +775,19 @@ msgstr "Nekonzistentní stav!"
 msgid "Incorrect code"
 msgstr "Nesprávný kód"
 
-#: src/web/clients/admin/elections.ml:1730
+#: src/web/clients/admin/elections.ml:1718
 msgid "Initiate protocol"
 msgstr "Zahájit protokol"
 
-#: src/web/clients/admin/questions.ml:812
+#: src/web/clients/admin/questions.ml:821
 msgid "Insert a list"
 msgstr "Vložit seznam"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1051
 msgid "Insert a question"
 msgstr "Vlož otázku"
 
-#: src/web/clients/admin/questions.ml:883
+#: src/web/clients/admin/questions.ml:892
 msgid "Insert an answer"
 msgstr "Vlož odpověď"
 
@@ -786,7 +806,7 @@ msgid "It is now time to compute your partial decryption factors."
 msgstr ""
 "Nyní je ta pravá chvíle k vypočítání tvých částečných dešifrovacích faktorů."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Language"
 msgstr "Jazyk"
 
@@ -794,7 +814,7 @@ msgstr "Jazyk"
 msgid "Language for administrator interface:"
 msgstr "Jazyk pro rozhraní správce:"
 
-#: src/web/clients/admin/elections.ml:1437
+#: src/web/clients/admin/elections.ml:1425
 msgid "Language of metadata"
 msgstr ""
 
@@ -802,23 +822,23 @@ msgstr ""
 msgid "Language:"
 msgstr "Jazyk:"
 
-#: src/web/clients/admin/elections.ml:1451
+#: src/web/clients/admin/elections.ml:1439
 msgid "Language: "
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:197
+#: src/web/clients/admin/elections.ml:185
 msgid "Languages"
 msgstr "Jazyky"
 
-#: src/web/clients/admin/elections.ml:1460
+#: src/web/clients/admin/elections.ml:1448
 msgid "Languages of spontaneous e-mails"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1436
+#: src/web/clients/admin/elections.ml:1424
 msgid "Languages:"
 msgstr "Jazyky:"
 
-#: src/web/clients/admin/elections.ml:1402
+#: src/web/clients/admin/elections.ml:1390
 msgid "Left to right"
 msgstr ""
 
@@ -831,15 +851,19 @@ msgstr "Odkaz k odeslání"
 msgid "Link to trustee interface"
 msgstr ""
 
-#: src/web/clients/admin/questions.ml:708
+#: src/web/clients/admin/questions.ml:62
+msgid "List %d"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:717
 msgid "List name:"
 msgstr "Název seznamu:"
 
-#: src/web/clients/admin/elections.ml:1476
+#: src/web/clients/admin/elections.ml:1464
 msgid "List of available languages, with their code:"
 msgstr "Seznam dostupných jazyků s jejich kódy:"
 
-#: src/web/clients/admin/questions.ml:360
+#: src/web/clients/admin/questions.ml:369
 msgid "Lists"
 msgstr "Rozklikávací seznamy návrhů"
 
@@ -860,11 +884,11 @@ msgstr "Přihlásit se:"
 msgid "Log out"
 msgstr "Odhlásit se"
 
-#: src/web/clients/admin/elections.ml:811
+#: src/web/clients/admin/elections.ml:799
 msgid "Login"
 msgstr "Přihlašovací jméno"
 
-#: src/web/clients/admin/elections.ml:690
+#: src/web/clients/admin/elections.ml:678
 msgid "Logo:"
 msgstr "Logo:"
 
@@ -872,23 +896,23 @@ msgstr "Logo:"
 msgid "Main election page will open in a new tab."
 msgstr "Hlavní stránka volby se otevře v nové záložce."
 
-#: src/web/clients/admin/elections.ml:514
+#: src/web/clients/admin/elections.ml:502
 msgid "Management"
 msgstr "Správa"
 
-#: src/web/clients/admin/elections.ml:1891
+#: src/web/clients/admin/elections.ml:1879
 msgid "Management of credentials:"
 msgstr "Správa přístupových kódů:"
 
-#: src/web/clients/admin/questions.ml:416
+#: src/web/clients/admin/questions.ml:425
 msgid "Maximal number of choices to select"
 msgstr "Maximální počet voleb , které lze vybrat"
 
-#: src/web/clients/admin/questions.ml:409
+#: src/web/clients/admin/questions.ml:418
 msgid "Minimal number of choices to select"
 msgstr "Minimální počet voleb, které lze vybrat"
 
-#: src/web/clients/admin/elections.ml:692
+#: src/web/clients/admin/elections.ml:680
 msgid "Miscellaneous:"
 msgstr ""
 
@@ -914,7 +938,7 @@ msgstr "Mé rozpracované volby"
 msgid "My running elections"
 msgstr "Mé probíhající volby"
 
-#: src/web/clients/admin/elections.ml:1785
+#: src/web/clients/admin/elections.ml:1773
 msgid "Name of the credential authority"
 msgstr "Jméno vydavatele přístupových kódů"
 
@@ -926,20 +950,20 @@ msgstr "Jméno: "
 msgid "Navigator's default"
 msgstr "Výchozí nastavení navigátoru"
 
-#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
+#: src/web/clients/admin/questions.ml:876 src/web/clients/admin/questions.ml:865
 msgid "New answer"
 msgstr "Nová odpověď"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
-#. src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
+#. src/web/clients/admin/questions.ml:703
 msgid "New candidate"
 msgstr "Nový kandidát"
 
-#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
+#: src/web/clients/admin/questions.ml:593 src/web/clients/admin/questions.ml:576
 msgid "New grade"
 msgstr "Nová známka"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:703
 msgid "New list"
 msgstr "Nový seznam"
 
@@ -953,7 +977,7 @@ msgstr ""
 "Nebyli nastavení žádní externí garanti. Potvrzuješ, že věříš serveru ohledně "
 "soukromí?"
 
-#: src/web/clients/admin/elections.ml:626
+#: src/web/clients/admin/elections.ml:614
 msgid "No logo set."
 msgstr "Žádné logo není zadáno."
 
@@ -961,15 +985,15 @@ msgstr "Žádné logo není zadáno."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "Zde není co zobrazit. Zkuste přejít na kartu Stav."
 
-#: src/web/clients/admin/elections.ml:1864
+#: src/web/clients/admin/elections.ml:1852
 msgid "Number of credentials left: %d."
 msgstr "Počet zbývajících pověření: %d."
 
-#: src/web/clients/admin/questions.ml:453
+#: src/web/clients/admin/questions.ml:462
 msgid "Number of seats:"
 msgstr "Počet křesel:"
 
-#: src/web/clients/admin/elections.ml:985
+#: src/web/clients/admin/elections.ml:973
 msgid "Number of voters:"
 msgstr ""
 
@@ -997,11 +1021,11 @@ msgstr ""
 msgid "Once the election is open, you must check that they match with what is published by the server."
 msgstr "Ověř ihned po zahájení volby, že odpovídají tomu, co zveřejňuje server."
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Open"
 msgstr "Otevřít"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Open / Close"
 msgstr "Otevřít / Zavřít"
 
@@ -1009,7 +1033,7 @@ msgstr "Otevřít / Zavřít"
 msgid "Open the link and follow the instructions."
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1302
+#: src/web/clients/admin/elections.ml:1290
 msgid "Open: "
 msgstr "Otevření: "
 
@@ -1017,7 +1041,7 @@ msgstr "Otevření: "
 msgid "Operator interface:"
 msgstr "Rozhraní operátora:"
 
-#: src/web/clients/admin/elections.ml:2018
+#: src/web/clients/admin/elections.ml:2031
 msgid "Other authentication modes:"
 msgstr "Další přihlašovací módy:"
 
@@ -1029,7 +1053,7 @@ msgstr "Částečné dešifrování"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "Částečné dešifrování se neočekávaně nezdařilo!"
 
-#: src/web/clients/admin/elections.ml:1986
+#: src/web/clients/admin/elections.ml:1999
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "Heslo rozeslané e-mailem během volby (krátké heslo, nové po kažou volbu)"
@@ -1046,7 +1070,7 @@ msgstr "Prosím zvolte si heslo: "
 msgid "Please choose a username: "
 msgstr "Prosím zvolte si uživatelské jméno: "
 
-#: src/web/clients/admin/elections.ml:1839
+#: src/web/clients/admin/elections.ml:1827
 msgid "Please download "
 msgstr "Prosím stáhni "
 
@@ -1059,7 +1083,7 @@ msgstr "Prosím zadej "
 msgid "Please enter the code here:"
 msgstr "Vlož kód zde:"
 
-#: src/web/clients/admin/elections.ml:1095
+#: src/web/clients/admin/elections.ml:1083
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr ""
 "Prosím zadej identity voličů, které mají být přidány, jednu na řádek (max "
@@ -1069,7 +1093,7 @@ msgstr ""
 msgid "Please enter the verification code received by e-mail:"
 msgstr "Prosím zadej ověřovací kód, který ti příšel e-mailem:"
 
-#: src/web/clients/admin/elections.ml:1902
+#: src/web/clients/admin/elections.ml:1890
 msgid "Please fill-in the voter list first."
 msgstr "Vyplň prosím nejdříve seznam voličů."
 
@@ -1089,7 +1113,7 @@ msgstr "Čekejte prosím…"
 msgid "Please wait… "
 msgstr "Prosím čekejte... "
 
-#: src/web/clients/admin/elections.ml:481
+#: src/web/clients/admin/elections.ml:469
 msgid "Poll"
 msgstr "Výzkum"
 
@@ -1097,11 +1121,11 @@ msgstr "Výzkum"
 msgid "Powered by "
 msgstr "Provozuje "
 
-#: src/web/clients/admin/elections.ml:282
+#: src/web/clients/admin/elections.ml:270
 msgid "Preview"
 msgstr "Náhled"
 
-#: src/web/clients/admin/questions.ml:1035
+#: src/web/clients/admin/questions.ml:1044
 msgid "Preview voter's interface"
 msgstr "Náhled volebního rozhraní"
 
@@ -1128,11 +1152,11 @@ msgstr "Pokračovat na vytvoření klíčů"
 msgid "Proceed to next step? This will freeze the list of trustees."
 msgstr "Pokračovat k dalšímu kroku? Zmrazí se tím seznam garantů."
 
-#: src/web/clients/admin/questions.ml:907
+#: src/web/clients/admin/questions.ml:916
 msgid "Proposed answers:"
 msgstr "Navržené odpovědi:"
 
-#: src/web/clients/admin/questions.ml:609
+#: src/web/clients/admin/questions.ml:618
 msgid "Proposed grades:"
 msgstr "Navržené známky:"
 
@@ -1140,49 +1164,53 @@ msgstr "Navržené známky:"
 msgid "Public credentials:"
 msgstr "Veřejné přístupové kódy:"
 
-#: src/web/clients/trustee/generate.ml:145
+#: src/web/clients/trustee/generate.ml:143
 msgid "Public key registration failed! Please refresh and/or restart from the beginning."
 msgstr ""
 "Registrace veřejného klíče se nezdařila! Obnovte stránku a/nebo začněte "
 "znovu od začátku."
 
-#: src/web/clients/trustee/generate.ml:135
+#: src/web/clients/trustee/generate.ml:133
 msgid "Public key registration succeeded!"
 msgstr "Registrace veřejného klíče byla úspěšná!"
 
-#: src/web/clients/admin/elections.ml:1529
+#: src/web/clients/admin/elections.ml:1517
 msgid "Public name of the administrator:"
 msgstr "Veřejné jméno administrátora:"
 
-#: src/web/clients/admin/elections.ml:1522
+#: src/web/clients/admin/elections.ml:1510
 msgid "Public name of the administrator: "
 msgstr "Veřejné jméno administrátora: "
 
-#: src/web/clients/admin/elections.ml:1324
+#: src/web/clients/admin/elections.ml:1312
 msgid "Publish: "
 msgstr "Zveřejnění výsledků: "
 
-#: src/web/clients/admin/questions.ml:896
+#: src/web/clients/admin/questions.ml:905
 msgid "Question "
 msgstr "Otázka "
 
-#: src/web/clients/admin/questions.ml:277
+#: src/web/clients/admin/questions.ml:286
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "Otázka #%d má příliš mnoho možností, hlasování se nezdaří!"
 
-#: src/web/clients/admin/elections.ml:159
+#: src/web/clients/admin/questions.ml:57
+msgid "Question?"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:147
 msgid "Questions"
 msgstr "Otázky"
 
-#: src/web/clients/admin/questions.ml:1048
+#: src/web/clients/admin/questions.ml:1057
 msgid "Questions:"
 msgstr "Otázky:"
 
-#: src/web/clients/admin/questions.ml:1069
+#: src/web/clients/admin/questions.ml:1078
 msgid "Questions (non editable):"
 msgstr "Otázky (nelze editovat):"
 
-#: src/web/clients/admin/elections.ml:2083
+#: src/web/clients/admin/elections.ml:2096
 msgid "Ready to create:"
 msgstr "Připraveno k vytvoření:"
 
@@ -1224,11 +1252,11 @@ msgstr "Zresetovat a začít od začátku"
 msgid "Restricted mode"
 msgstr "Omezený režim"
 
-#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2263 src/web/clients/admin/elections.ml:271
 msgid "Results page"
 msgstr "Stránka s výsledky"
 
-#: src/web/clients/admin/elections.ml:1403
+#: src/web/clients/admin/elections.ml:1391
 msgid "Right to left"
 msgstr ""
 
@@ -1236,7 +1264,7 @@ msgstr ""
 msgid "Running or finished elections:"
 msgstr "Probíhající nebo ukončené volby:"
 
-#: src/web/clients/admin/questions.ml:519
+#: src/web/clients/admin/questions.ml:528
 msgid "STV method"
 msgstr "metoda STV"
 
@@ -1256,21 +1284,21 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "Uložit dva jedinečné otisky výše."
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "Seal"
 msgstr "Pečeť"
 
-#: src/web/clients/admin/elections.ml:2162
+#: src/web/clients/admin/elections.ml:2175
 msgid "Sealing"
 msgstr "Zapečetění"
 
-#: src/web/clients/admin/elections.ml:2168
+#: src/web/clients/admin/elections.ml:2181
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "Zapečetění umožňuje zmrazit některé vlastnosti volby, jako jsou automatická "
 "data."
 
-#: src/web/clients/admin/elections.ml:2173
+#: src/web/clients/admin/elections.ml:2186
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "Operace zapečetění/odpečetění jsou zaznamenány do protokolu a otisk "
@@ -1281,11 +1309,11 @@ msgstr ""
 msgid "Secret key:"
 msgstr "Tajný klíč:"
 
-#: src/web/clients/admin/elections.ml:501
+#: src/web/clients/admin/elections.ml:489
 msgid "Security"
 msgstr "Zabezpečení"
 
-#: src/web/clients/admin/questions.ml:357
+#: src/web/clients/admin/questions.ml:366
 msgid "Select propositions"
 msgstr "Vyber návrhy"
 
@@ -1293,11 +1321,11 @@ msgstr "Vyber návrhy"
 msgid "Select this trustee"
 msgstr "Vybrat tohoto garanta"
 
-#: src/web/clients/admin/elections.ml:86
+#: src/web/clients/admin/elections.ml:1927
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr "Pro přihlašování pomocí CAS je potřeba platný CAS server"
 
-#: src/web/clients/admin/elections.ml:1677
+#: src/web/clients/admin/elections.ml:1665
 msgid "Send an e-mail to the credential authority"
 msgstr "Odeslat e-mail důvěrné autoritě"
 
@@ -1305,11 +1333,11 @@ msgstr "Odeslat e-mail důvěrné autoritě"
 msgid "Send link"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:631
+#: src/web/clients/admin/elections.ml:619
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "Nastavit logo (.png, max. %d KB): "
 
-#: src/web/clients/admin/elections.ml:1721
+#: src/web/clients/admin/elections.ml:1709
 msgid "Set credential authority info"
 msgstr "Nastavit informace o autoritě přihlašovacích údajů"
 
@@ -1317,11 +1345,11 @@ msgstr "Nastavit informace o autoritě přihlašovacích údajů"
 msgid "Setting board failed with code %d!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:545 src/web/clients/admin/admin.ml:60
+#: src/web/clients/admin/elections.ml:533 src/web/clients/admin/admin.ml:60
 msgid "Setup: "
 msgstr "Nastavení: "
 
-#: src/web/clients/admin/elections.ml:1164
+#: src/web/clients/admin/elections.ml:1152
 msgid "Show only missing voters"
 msgstr "Zobrazit pouze chybějící voliče"
 
@@ -1341,7 +1369,7 @@ msgstr "Překočit"
 msgid "Skip all remaining trustees"
 msgstr "Přeskoč všechny zbývající garanty"
 
-#: src/web/clients/admin/elections.ml:1377
+#: src/web/clients/admin/elections.ml:1365
 msgid "Some language in the list is not available"
 msgstr "Některé jazyky ze seznamu nejsou dostupné"
 
@@ -1355,13 +1383,13 @@ msgstr ""
 "Někdo se snaží spojit tvou e-mailovou adresu s účtem na našem servery "
 "Belenios."
 
-#: src/web/clients/admin/elections.ml:2073
+#: src/web/clients/admin/elections.ml:2086
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 "V konfiguraci ověřování voličů je něco špatně! Možná byl zadán neplatný CAS "
 "server?"
 
-#: src/web/clients/admin/questions.ml:358
+#: src/web/clients/admin/questions.ml:367
 msgid "Sort propositions"
 msgstr "Seřaď návrhy"
 
@@ -1370,7 +1398,7 @@ msgid "Specification"
 msgstr ""
 
 #: src/web/clients/admin/trustees_tab.ml:418
-#. src/web/clients/admin/elections.ml:403
+#. src/web/clients/admin/elections.ml:391
 msgid "Status"
 msgstr "Status"
 
@@ -1395,7 +1423,7 @@ msgstr "Zadat veřejné přístupové kódy"
 msgid "Submit public credentials using the button below."
 msgstr "Zadat veřejné přístupové kódy pomocí tlačítka níže."
 
-#: src/web/clients/trustee/generate.ml:125
+#: src/web/clients/trustee/generate.ml:123
 msgid "Submit public key"
 msgstr "Zadat veřejný klíč"
 
@@ -1415,7 +1443,7 @@ msgstr "Úspěch?"
 msgid "Tallied elections"
 msgstr "Vyhodnocené volby"
 
-#: src/web/clients/admin/elections.ml:395
+#: src/web/clients/admin/elections.ml:383
 msgid "Tally the election"
 msgstr "Vyhodnoť volbu"
 
@@ -1447,7 +1475,7 @@ msgstr "Vytvoření účtu "
 msgid "The account has been created."
 msgstr "Účet byl vytvořen."
 
-#: src/web/clients/admin/elections.ml:2257
+#: src/web/clients/admin/elections.ml:2270
 msgid "The archive can be downloaded at: "
 msgstr "Archiv volby je možné stáhnout: "
 
@@ -1467,7 +1495,7 @@ msgstr "Změna "
 msgid "The election administrator"
 msgstr "Administrátor volby"
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "The election is not sealed."
 msgstr "Volby ještě nejsou zapečetěny."
 
@@ -1475,7 +1503,7 @@ msgstr "Volby ještě nejsou zapečetěny."
 msgid "The election result is already published!"
 msgstr "Výsledky voleb jsou již zveřejněny!"
 
-#: src/web/clients/admin/elections.ml:613
+#: src/web/clients/admin/elections.ml:601
 msgid "The file is too large! It must be < %d KB."
 msgstr "Soubor je příliš velký! Musí být menší než %d KB."
 
@@ -1491,7 +1519,7 @@ msgstr "Veřejný otisk tvého zamíchání je:"
 msgid "The link to the election will be:"
 msgstr "Odkaz na volbu bude:"
 
-#: src/web/clients/admin/questions.ml:268
+#: src/web/clients/admin/questions.ml:277
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "Minimum vybraných možností otázky #%d je větší než maximum vybraných "
@@ -1528,11 +1556,11 @@ msgstr "Server je vždy jedním z garantů"
 msgid "The shuffle has been successfully applied!"
 msgstr "Míchání bylo úspěšně provedeno!"
 
-#: src/web/clients/admin/elections.ml:2231
+#: src/web/clients/admin/elections.ml:2244
 msgid "The tally for this election has started."
 msgstr "Sčítání hlasů pro tyto volby již začalo."
 
-#: src/web/clients/admin/elections.ml:1604
+#: src/web/clients/admin/elections.ml:1592
 msgid "The voter list is empty!"
 msgstr "Seznam voličů je prázdný!"
 
@@ -1540,11 +1568,11 @@ msgstr "Seznam voličů je prázdný!"
 msgid "There has been a request to change the password of your account on our Belenios server."
 msgstr "Objevil se požadavek na změnu hesla k tvému účtu na serveru Belenios."
 
-#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
+#: src/web/clients/admin/elections.ml:771 src/web/clients/admin/elections.ml:741
 msgid "There is an error in the voter list! (%s)"
 msgstr "V seznamu voličů je chyba! (%s)"
 
-#: src/web/clients/admin/elections.ml:758
+#: src/web/clients/admin/elections.ml:746
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "V seznamu voličů se vyskytla neočekávaná syntaktická chyba!"
 
@@ -1560,7 +1588,7 @@ msgstr ""
 msgid "This account does not exist"
 msgstr "Takový účet neexistuje"
 
-#: src/web/clients/admin/elections.ml:1519
+#: src/web/clients/admin/elections.ml:1507
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr "Tento kontakt bude přidán od e-mailů rozesýlaných voličům."
 
@@ -1568,45 +1596,45 @@ msgstr "Tento kontakt bude přidán od e-mailů rozesýlaných voličům."
 msgid "This e-mail address is invalid!"
 msgstr "Tato e-mailová adresa je neplatná!"
 
-#: src/web/clients/admin/elections.ml:2239
+#: src/web/clients/admin/elections.ml:2252
 msgid "This election has been tallied"
 msgstr "Tato volba již byla vyhodnocena"
 
-#: src/web/clients/admin/elections.ml:2225
+#: src/web/clients/admin/elections.ml:2238
 msgid "This election is a draft."
 msgstr "Tyto volby jsou konceptem."
 
-#: src/web/clients/admin/elections.ml:2240
+#: src/web/clients/admin/elections.ml:2253
 msgid "This election is archived"
 msgstr "Tato volba je archivována"
 
-#: src/web/clients/admin/elections.ml:2235
+#: src/web/clients/admin/elections.ml:2248
 msgid "This election is in shuffling phase."
 msgstr "Tyto volby jsou ve fázi promíchávání."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is running."
 msgstr "Tyto volby probíhají."
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "This election is sealed."
 msgstr "Tyto volby jsou zapečetěny."
 
-#: src/web/clients/admin/elections.ml:2199
+#: src/web/clients/admin/elections.ml:2212
 msgid "This election will be automatically archived after %s."
 msgstr "Tyto volby budou automaticky archivovány po %s."
 
-#: src/web/clients/admin/elections.ml:2213
+#: src/web/clients/admin/elections.ml:2226
 msgid "This election will be automatically deleted after %s."
 msgstr "Tyto volby budou automaticky smazány po %s."
 
-#: src/web/clients/admin/elections.ml:1467
+#: src/web/clients/admin/elections.ml:1455
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr ""
 "Toto je seznam jazyků (s jednotlivými položkami oddělenými mezerou), které "
 "budou použity v e-mailech rozeslaných serverem."
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1431
 msgid "This is the language of election title, description and questions."
 msgstr ""
 
@@ -1614,7 +1642,7 @@ msgstr ""
 msgid "This list must be the one approved by the election commission."
 msgstr "Tento seznam musí být schválen volební komisí."
 
-#: src/web/clients/admin/elections.ml:1524
+#: src/web/clients/admin/elections.ml:1512
 msgid "This name will be published on the election result page."
 msgstr "Toto jméno bude zveřejněno na stránce s výsledkem volby."
 
@@ -1626,11 +1654,11 @@ msgstr "Tento hlas nahrazuje jakýkoli předchozí hlas."
 msgid "Threshold mode"
 msgstr "Mód minimálního počtu aktivních garantů"
 
-#: src/web/clients/admin/elections.ml:142
+#: src/web/clients/admin/elections.ml:130
 msgid "Title"
 msgstr "Název"
 
-#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
+#: src/web/clients/admin/elections.ml:691 src/web/clients/admin/elections.ml:674
 msgid "Title:"
 msgstr "Název:"
 
@@ -1657,11 +1685,11 @@ msgstr ""
 "Příliš mnoho chyb při synchronizaci se serverem! Stav je pravděpodobně "
 "nekonzistentní. Stránku byste měli nyní obnovit."
 
-#: src/web/clients/admin/questions.ml:1007
+#: src/web/clients/admin/questions.ml:1016
 msgid "Total complexity:"
 msgstr "Celková složitost:"
 
-#: src/web/clients/admin/elections.ml:997
+#: src/web/clients/admin/elections.ml:985
 msgid "Total weight:"
 msgstr ""
 
@@ -1709,7 +1737,7 @@ msgstr "Garantovo veřejné jméno"
 msgid "Trustee's public name "
 msgstr "Garantovo veřejné jméno "
 
-#: src/web/clients/admin/questions.ml:900
+#: src/web/clients/admin/questions.ml:909
 msgid "Type of answer:"
 msgstr "Typ odpovědi:"
 
@@ -1726,15 +1754,15 @@ msgstr ""
 msgid "Unknown uuid"
 msgstr "Neznámé uuid"
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "Unseal"
 msgstr "Odpečetit"
 
-#: src/web/clients/admin/elections.ml:920
+#: src/web/clients/admin/elections.ml:908
 msgid "Upload voter file"
 msgstr "Nahraj voličský soubor"
 
-#: src/web/clients/admin/elections.ml:1698
+#: src/web/clients/admin/elections.ml:1686
 msgid "Use an external server"
 msgstr "Použít externí server"
 
@@ -1750,37 +1778,37 @@ msgstr ""
 msgid "Variation kind"
 msgstr "Typ variace"
 
-#: src/web/clients/admin/elections.ml:1193
+#: src/web/clients/admin/elections.ml:1181
 msgid "View voter list"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1144 src/web/clients/admin/elections.ml:163
 msgid "Voter list"
 msgstr "Seznam voličů"
 
-#: src/web/clients/admin/elections.ml:1062
+#: src/web/clients/admin/elections.ml:1050
 msgid "Voter list (not editable):"
 msgstr "Seznam voličů (nelze upravovat):"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1063
+#. src/web/clients/admin/elections.ml:1051
 msgid "Voter list:"
 msgstr "Seznam voličů:"
 
-#: src/web/clients/admin/elections.ml:1186
+#: src/web/clients/admin/elections.ml:1174
 msgid "Voter list (not editable):"
 msgstr "Seznam voličů (nelze editovat):"
 
-#: src/web/clients/admin/elections.ml:274
+#: src/web/clients/admin/elections.ml:262
 msgid "Voter's authentication"
 msgstr "Přihlášení voliče"
 
-#: src/web/clients/admin/elections.ml:2022
-#. src/web/clients/admin/elections.ml:1914
+#: src/web/clients/admin/elections.ml:2035
+#. src/web/clients/admin/elections.ml:1902
 msgid "Voter's authentication:"
 msgstr "Přihlášení voliče:"
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1139
 msgid "Voting records"
 msgstr "Záznam volby"
 
@@ -1794,7 +1822,7 @@ msgstr "Čekání na správce voleb, aby stanovil hranici..."
 msgid "Waiting for the other trustees..."
 msgstr "Čekání na ostatní garanty (trustee)..."
 
-#: src/web/clients/admin/elections.ml:883
+#: src/web/clients/admin/elections.ml:871
 msgid "Warning, this action is irreversible"
 msgstr "Varování, tuto akci nelze zvrátit"
 
@@ -1802,9 +1830,13 @@ msgstr "Varování, tuto akci nelze zvrátit"
 msgid "Warning, this will delete the current list of trustees"
 msgstr "Varování, toto smaže současný seznam garantů"
 
-#: src/web/clients/admin/elections.ml:1068
+#: src/web/clients/admin/elections.ml:1056
 msgid "Warning:"
 msgstr "Varování:"
+
+#: src/web/clients/admin/elections.ml:1933
+msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
@@ -1814,17 +1846,17 @@ msgstr ""
 "Varování: tento kód je platný po dobu 15 minut a kódy, které na tuto adresu "
 "byly zaslány dříve, již nejsou platné."
 
-#: src/web/clients/admin/elections.ml:2084
+#: src/web/clients/admin/elections.ml:2097
 msgid "Warning: this is irreversible!"
 msgstr "Varování: toto nelze vrátit!"
 
-#: src/web/clients/admin/elections.ml:1746
-#. src/web/clients/admin/elections.ml:1681
-#. src/web/clients/admin/elections.ml:1615
+#: src/web/clients/admin/elections.ml:1734
+#. src/web/clients/admin/elections.ml:1669
+#. src/web/clients/admin/elections.ml:1603
 msgid "Warning: this will freeze the voter list!"
 msgstr "Varování: toto zmrazí seznam voličů!"
 
-#: src/web/clients/admin/elections.ml:813
+#: src/web/clients/admin/elections.ml:801
 msgid "Weight"
 msgstr "Váha"
 
@@ -1924,7 +1956,7 @@ msgstr "Použiješ jej na dešifrování konečného výsledku."
 msgid "You will use it to send credentials to voters."
 msgstr "Použijete jej na rozeslání přístupových kódů voličům."
 
-#: src/web/clients/admin/elections.ml:1077
+#: src/web/clients/admin/elections.ml:1065
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "Jakmile budou vytvořeny přístupové kódy, nebudeš již moci změnit e-mailové "
@@ -1994,7 +2026,7 @@ msgstr "jako volič ve volbách %s."
 msgid "as an administrator."
 msgstr "jako administrátor."
 
-#: src/web/clients/admin/elections.ml:775
+#: src/web/clients/admin/elections.ml:763
 msgid "bad voter: %s"
 msgstr ""
 
@@ -2010,11 +2042,11 @@ msgstr "kontaktujte nás"
 msgid "done"
 msgstr "hotovo"
 
-#: src/web/clients/admin/elections.ml:773
+#: src/web/clients/admin/elections.ml:761
 msgid "duplicate voter: %s"
 msgstr "duplicitní volič: %s"
 
-#: src/web/clients/admin/elections.ml:857
+#: src/web/clients/admin/elections.ml:845
 msgid "empty list"
 msgstr "prázdný seznam"
 
@@ -2023,15 +2055,15 @@ msgstr "prázdný seznam"
 msgid "failed"
 msgstr "selhání"
 
-#: src/web/clients/admin/elections.ml:1135
+#: src/web/clients/admin/elections.ml:1123
 msgid "from a file: "
 msgstr "ze souboru: "
 
-#: src/web/clients/admin/elections.ml:898
+#: src/web/clients/admin/elections.ml:886
 msgid "from another election"
 msgstr "z jiné volby"
 
-#: src/web/clients/admin/elections.ml:751
+#: src/web/clients/admin/elections.ml:739
 msgid "invalid identity: %s"
 msgstr "neplatná identita: %s"
 
@@ -2047,7 +2079,7 @@ msgstr "z "
 msgid "private credentials"
 msgstr "soukromé přístupové kódy"
 
-#: src/web/clients/trustee/generate.ml:160
+#: src/web/clients/trustee/generate.ml:158
 msgid "private_key"
 msgstr "soukromý_klíč"
 
@@ -2088,7 +2120,7 @@ msgstr "heslo je moc slabé (%s)"
 msgid "the password starts or ends with a space"
 msgstr "heslo začíná nebo končí mezerou"
 
-#: src/web/clients/admin/elections.ml:1834
+#: src/web/clients/admin/elections.ml:1822
 msgid "the private parts of the credentials"
 msgstr "soukromé části přístupových kódů"
 
@@ -2117,15 +2149,15 @@ msgstr "v databázi došlo k chybě"
 msgid "to access:"
 msgstr "pro přístup:"
 
-#: src/web/clients/admin/elections.ml:778
+#: src/web/clients/admin/elections.ml:766
 msgid "total weight too big: %s/%s"
 msgstr "celková váha příliš velká: %s/%s"
 
-#: src/web/clients/admin/elections.ml:874
+#: src/web/clients/admin/elections.ml:862
 msgid "typical use"
 msgstr "obvyklé použití"
 
-#: src/web/clients/admin/elections.ml:814
+#: src/web/clients/admin/elections.ml:802
 msgid "voted?"
 msgstr "odvoleno?"
 
@@ -2133,11 +2165,11 @@ msgstr "odvoleno?"
 msgid "voter list"
 msgstr "seznam voličů"
 
-#: src/web/clients/admin/elections.ml:876
+#: src/web/clients/admin/elections.ml:864
 msgid "when a login is needed, e.g. CAS"
 msgstr "když je potřeba přihlašovací jméno, například CAS"
 
-#: src/web/clients/admin/elections.ml:878
+#: src/web/clients/admin/elections.ml:866
 msgid "when some voters have several votes"
 msgstr "když někteří voliči mají více hlasů"
 
@@ -2145,7 +2177,7 @@ msgstr "když někteří voliči mají více hlasů"
 msgid "yes"
 msgstr "ano"
 
-#: src/web/clients/admin/elections.ml:1071
+#: src/web/clients/admin/elections.ml:1059
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr "musíš zajistit, že e-mailové aresy jsou platné."
 

@@ -43,7 +43,7 @@ msgstr " வாக்குப்பதிவு (கள்) ஏற்றுக�
 msgid " ballot(s) have been accepted."
 msgstr " வாக்குப்பதிவு (கள்) ஏற்றுக்கொள்ளப்பட்டுள்ளன."
 
-#: src/web/clients/election/home.ml:422
+#: src/web/clients/election/home.ml:427
 msgid " for more information."
 msgstr " மேலும் தகவலுக்கு."
 
@@ -63,24 +63,24 @@ msgstr " பின்வரும் பெட்டியில்: "
 msgid " is rejected, because "
 msgstr " நிராகரிக்கப்படுகிறது, ஏனெனில் "
 
-#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
+#: src/web/clients/election/home.ml:387 src/web/clients/election/home.ml:356
 msgid "%d blank ballot(s)"
 msgstr "%d வெற்று வாக்குச்சீட்டு (கள்)"
 
-#: src/web/clients/election/home.ml:448 src/web/clients/election/home.ml:358
+#: src/web/clients/election/home.ml:453 src/web/clients/election/home.ml:363
 msgid "%d invalid ballot(s)"
 msgstr "%d தவறான வாக்குப்பதிவு (கள்)"
 
-#: src/web/clients/election/home.ml:206
+#: src/web/clients/election/home.ml:208
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
 "தேர்தல் முடிவை மறைகுறியாக்க பின்வரும் %d அறங்காவலர்களின் [பொது விசைகள்] %d தேவைப்படுகிறது:"
 
-#: src/web/clients/election/home.ml:376 src/web/clients/election/home.ml:345
+#: src/web/clients/election/home.ml:381 src/web/clients/election/home.ml:350
 msgid "%d valid (non-blank) ballot(s)"
 msgstr "%d செல்லுபடியாகும் (வெற்று அல்லாத) வாக்குப்பதிவு (கள்)"
 
-#: src/web/clients/election/home.ml:377 src/web/clients/election/home.ml:346
+#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
 msgid "%d valid ballot(s)"
 msgstr "%d சரியான வாக்குச்சீட்டு (கள்)"
 
@@ -100,12 +100,12 @@ msgstr "+ இங்கே விருப்பத்தேர்வு நி�
 msgid ", or "
 msgstr ", அல்லது "
 
-#: src/web/clients/election/home.ml:410
+#: src/web/clients/election/home.ml:415
 msgid "A Condorcet winner is a candidate that is preferred over all the other candidates."
 msgstr ""
 "ஒரு காண்டோர்செட் வெற்றியாளர் ஒரு வேட்பாளர், இது மற்ற அனைத்து வேட்பாளர்களையும் விட விரும்பப்படுகிறது."
 
-#: src/web/clients/election/home.ml:455
+#: src/web/clients/election/home.ml:460
 msgid "A ballot is invalid if two candidates have been given the same preference order or if a rank is missing."
 msgstr ""
 "இரண்டு வேட்பாளர்களுக்கு ஒரே முன்னுரிமை ஆணை வழங்கப்பட்டிருந்தால் அல்லது ஒரு தரவரிசை காணவில்லை என்றால் ஒரு வாக்குச்சீட்டு "
@@ -120,7 +120,7 @@ msgstr ""
 msgid "A verification code has been sent to %s."
 msgstr "சரிபார்ப்புக் குறியீடு %sக்கு அனுப்பப்பட்டது."
 
-#: src/web/clients/election/home.ml:298
+#: src/web/clients/election/home.ml:303
 msgid "About this election"
 msgstr "இந்த தேர்தல் பற்றி"
 
@@ -132,7 +132,7 @@ msgstr "மேலே உள்ள நிலை %d"
 msgid "Accepted ballots"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகள்"
 
-#: src/web/clients/election/home.ml:364
+#: src/web/clients/election/home.ml:369
 msgid "According to Majority Judgment, the ranking is:"
 msgstr "பெரும்பான்மை தீர்ப்பின்படி, தரவரிசை:"
 
@@ -153,7 +153,7 @@ msgstr "நிர்வாகி"
 msgid "Advanced mode"
 msgstr "மேம்பட்ட பயன்முறை"
 
-#: src/web/clients/election/home.ml:178
+#: src/web/clients/election/home.ml:177
 msgid "All of the following trustees (verification keys) are needed to decrypt the result:"
 msgstr "முடிவை மறைகுறியாக்க பின்வரும் அறங்காவலர்கள் (சரிபார்ப்பு விசைகள்) தேவை:"
 
@@ -169,7 +169,7 @@ msgstr "மாற்றாக, நீங்கள் இணைப்பைப்
 msgid "Answer to questions"
 msgstr "கேள்விகளுக்கு பதில்"
 
-#: src/web/clients/election/home.ml:819
+#: src/web/clients/election/home.ml:824
 msgid "Audit data not available."
 msgstr "தணிக்கை தரவு கிடைக்கவில்லை."
 
@@ -238,7 +238,7 @@ msgstr "வாழ்த்துக்கள்,"
 #. src/web/clients/booth/recap.ml:40
 #. src/web/clients/booth/answers.ml:155
 #. src/web/clients/booth/answers.ml:59
-#. src/web/clients/election/home.ml:517
+#. src/web/clients/election/home.ml:522
 msgid "Blank vote"
 msgstr "வெற்று வாக்கு"
 
@@ -283,11 +283,11 @@ msgstr ""
 msgid "Could not get server configuration!"
 msgstr "சர்வர் உள்ளமைவைப் பெற முடியவில்லை!"
 
-#: src/web/clients/election/home.ml:224
+#: src/web/clients/election/home.ml:226
 msgid "Credentials authority"
 msgstr "நற்சான்றிதழ்கள் அதிகாரம்"
 
-#: src/web/clients/election/home.ml:229
+#: src/web/clients/election/home.ml:231
 msgid "Credentials fingerprint"
 msgstr "நற்சான்றிதழ்கள் கைரேகை"
 
@@ -367,15 +367,15 @@ msgstr "தோல்வி!"
 msgid "File:"
 msgstr "கோப்பு:"
 
-#: src/web/clients/election/home.ml:288
+#: src/web/clients/election/home.ml:293
 msgid "Final fingerprint"
 msgstr "இறுதி கைரேகை"
 
-#: src/web/clients/election/home.ml:276
+#: src/web/clients/election/home.ml:281
 msgid "Fingerprint of the encrypted tally"
 msgstr "மறைகுறியாக்கப்பட்ட எண்ணிக்கையின் கைரேகை"
 
-#: src/web/clients/election/home.ml:248
+#: src/web/clients/election/home.ml:250
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
@@ -400,7 +400,7 @@ msgstr "மேலே உள்ள இணைப்பு வேலை செய�
 msgid "If you want to vote, you must "
 msgstr "நீங்கள் வாக்களிக்க விரும்பினால், நீங்கள் வேண்டும் "
 
-#: src/web/clients/election/home.ml:483
+#: src/web/clients/election/home.ml:488
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 "எங்கள் செயல்பாட்டில், பல வேட்பாளர்கள் தேர்ந்தெடுக்கப்படவோ அல்லது அகற்றவோ தயாராக இருக்கும்போது ஒரே எண்ணிக்கையிலான "
@@ -414,20 +414,20 @@ msgstr "உள்ளீட்டு நற்சான்றிதழ்"
 msgid "Invalid credential!"
 msgstr "தவறான நற்சான்றிதழ்!"
 
-#: src/web/clients/election/home.ml:591
+#: src/web/clients/election/home.ml:596
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
 "இது சமர்ப்பிக்கப்பட்ட அனைத்து வாக்குச்சீட்டுகளையும் சீரற்ற வரிசையில் தெளிவாகக் கொண்டுள்ளது."
 
-#: src/web/clients/election/home.ml:572
+#: src/web/clients/election/home.ml:577
 msgid "It is up to you to apply your favorite counting method."
 msgstr "உங்களுக்கு பிடித்த எண்ணும் முறையைப் பயன்படுத்துவது உங்களுடையது."
 
-#: src/web/clients/election/home.ml:723
+#: src/web/clients/election/home.ml:728
 msgid "It will open at %s (time left: %s)."
 msgstr "இது %s இல் திறக்கும் (இன்னும் நேரம்: %s)."
 
-#: src/web/clients/election/home.ml:588
+#: src/web/clients/election/home.ml:593
 msgid "JSON result"
 msgstr "சாதொபொகு முடிவு"
 
@@ -466,11 +466,11 @@ msgstr "புகுபதிகை"
 msgid "Log in with %s"
 msgstr "%s உடன் உள்நுழைக"
 
-#: src/web/clients/election/home.ml:494
+#: src/web/clients/election/home.ml:499
 msgid "Look at the raw events for more details."
 msgstr "மேலும் விவரங்களுக்கு மூல நிகழ்வுகளைப் பாருங்கள்."
 
-#: src/web/clients/election/home.ml:478
+#: src/web/clients/election/home.ml:483
 msgid "Many variants of STV exist, depending for example on how to break ties."
 msgstr ""
 "எச்.டி.வி.யின் பல வகைகள் உள்ளன, எடுத்துக்காட்டாக உறவுகளை எவ்வாறு உடைப்பது என்பதைப் பொறுத்து."
@@ -498,7 +498,7 @@ msgstr "கண்டுபிடிக்கப்படவில்லை"
 msgid "Not ranked"
 msgstr "தரவரிசைப்படுத்தப்படவில்லை"
 
-#: src/web/clients/election/home.ml:661
+#: src/web/clients/election/home.ml:666
 msgid "Number of accepted ballots: "
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளின் எண்ணிக்கை: "
 
@@ -623,7 +623,7 @@ msgstr "%dவது கேள்வி %d இல்"
 msgid "Ranked"
 msgstr "தரவரிசை"
 
-#: src/web/clients/election/home.ml:465
+#: src/web/clients/election/home.ml:470
 msgid "Raw events"
 msgstr "மூல நிகழ்வுகள்"
 
@@ -631,7 +631,7 @@ msgstr "மூல நிகழ்வுகள்"
 msgid "Redirection"
 msgstr "திசை திருப்புதல்"
 
-#: src/web/clients/election/home.ml:701
+#: src/web/clients/election/home.ml:706
 msgid "Refresh status"
 msgstr "நிலையை புதுப்பிக்கவும்"
 
@@ -651,7 +651,7 @@ msgstr "மதிப்பாய்வு மற்றும் குறிய�
 msgid "Sealing log fingerprint"
 msgstr "சீல் பதிவு கைரேகை"
 
-#: src/web/clients/election/home.ml:813
+#: src/web/clients/election/home.ml:818
 msgid "See accepted ballots"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளைப் பார்க்கவும்"
 
@@ -663,7 +663,7 @@ msgstr "அமர்வு காலாவதியானது"
 msgid "Set"
 msgstr "கணம்"
 
-#: src/web/clients/election/home.ml:415
+#: src/web/clients/election/home.ml:420
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 "காண்டோர்செட் வெற்றியாளர் இல்லாதபோது எந்த வேட்பாளரைத் தேர்ந்தெடுப்பது என்பதை தீர்மானிக்க பல நுட்பங்கள் உள்ளன."
@@ -676,7 +676,7 @@ msgstr "அறிவுள்ள பேலட் டிராக்கர்"
 msgid "Specification"
 msgstr ""
 
-#: src/web/clients/election/home.ml:786
+#: src/web/clients/election/home.ml:791
 msgid "Start"
 msgstr "தொடங்கு"
 
@@ -699,7 +699,7 @@ msgstr "நகல்/பேச்ட் மூலம் சமர்ப்பி
 msgid "Submit by file"
 msgstr "கோப்பு மூலம் சமர்ப்பிக்கவும்"
 
-#: src/web/clients/election/home.ml:490
+#: src/web/clients/election/home.ml:495
 msgid "Such candidates are marked as \"TieWin\" when they are elected and as \"TieLose\" if they have lost."
 msgstr ""
 "அத்தகைய வேட்பாளர்கள் தேர்ந்தெடுக்கப்பட்டால் \"டைவின்\" என்றும், அவர்கள் தோற்றால் \"டைலோச்\" என்றும் "
@@ -713,23 +713,23 @@ msgstr "பணி விதிமுறைகள்"
 msgid "Thank you for voting!"
 msgstr "வாக்களித்ததற்கு நன்றி!"
 
-#: src/web/clients/election/home.ml:427
+#: src/web/clients/election/home.ml:432
 msgid "The Schulze winners are:"
 msgstr "சுல்ச் வெற்றியாளர்கள்:"
 
-#: src/web/clients/election/home.ml:499
+#: src/web/clients/election/home.ml:504
 msgid "The Single Transferable Vote winners are:"
 msgstr "மாற்றத்தக்க வாக்கு வெற்றியாளர்கள்:"
 
-#: src/web/clients/election/home.ml:710
+#: src/web/clients/election/home.ml:715
 msgid "The election is being prepared. Please come back later."
 msgstr "தேர்தலுக்கு தயாராகி வருகிறது. தயவுசெய்து பிறகு வரவும்."
 
-#: src/web/clients/election/home.ml:757 src/web/clients/election/home.ml:751
+#: src/web/clients/election/home.ml:762 src/web/clients/election/home.ml:756
 msgid "The election is closed and being tallied."
 msgstr "தேர்தல் மூடப்பட்டு உயர்த்தப்பட்டுள்ளது."
 
-#: src/web/clients/election/home.ml:742
+#: src/web/clients/election/home.ml:747
 msgid "The election will close at %s (time left: %s)."
 msgstr "தேர்தல் %s இல் முடிவடையும் (இன்னும் நேரம்: %s)."
 
@@ -741,11 +741,11 @@ msgstr "கைரேகைகள் வேறுபடுகின்றன!"
 msgid "The fingerprints match!"
 msgstr "கைரேகைகள் பொருந்துகின்றன!"
 
-#: src/web/clients/election/home.ml:583
+#: src/web/clients/election/home.ml:588
 msgid "The raw results can be viewed in the "
 msgstr "மூல முடிவுகளை காணலாம் "
 
-#: src/web/clients/election/home.ml:475
+#: src/web/clients/election/home.ml:480
 msgid "There has been at least one tie."
 msgstr "குறைந்தது ஒரு டை உள்ளது."
 
@@ -760,15 +760,15 @@ msgid "This election does not exist. This may happen for elections that have not
 msgstr ""
 "இந்த தேர்தல் இல்லை. இதுவரை திறக்கப்படாத அல்லது நீக்கப்பட்ட தேர்தல்களுக்கு இது நிகழலாம்."
 
-#: src/web/clients/election/home.ml:761
+#: src/web/clients/election/home.ml:766
 msgid "This election has been tallied."
 msgstr "இந்த தேர்தல் உயர்த்தப்பட்டுள்ளது."
 
-#: src/web/clients/election/home.ml:762
+#: src/web/clients/election/home.ml:767
 msgid "This election is archived."
 msgstr "இந்த தேர்தல் காப்பகப்படுத்தப்பட்டுள்ளது."
 
-#: src/web/clients/election/home.ml:731
+#: src/web/clients/election/home.ml:736
 msgid "This election is currently closed."
 msgstr "இந்த தேர்தல் தற்போது மூடப்பட்டுள்ளது."
 
@@ -776,7 +776,7 @@ msgstr "இந்த தேர்தல் தற்போது மூடப்
 msgid "This vote replaces any previous vote."
 msgstr "இந்த வாக்கு முந்தைய எந்த வாக்கையும் மாற்றும்."
 
-#: src/web/clients/election/home.ml:400 src/web/clients/election/home.ml:338
+#: src/web/clients/election/home.ml:405 src/web/clients/election/home.ml:343
 msgid "Tie:"
 msgstr "டை:"
 
@@ -797,15 +797,15 @@ msgstr ""
 msgid "Too many answers are selected. Maximum: %d."
 msgstr ""
 
-#: src/web/clients/election/home.ml:641
+#: src/web/clients/election/home.ml:646
 msgid "Total weight of accepted ballots:"
 msgstr "ஏற்றுக்கொள்ளப்பட்ட வாக்குகளின் மொத்த எடை:"
 
-#: src/web/clients/election/home.ml:262
+#: src/web/clients/election/home.ml:264
 msgid "Trustees shuffled the ballots in the following order:"
 msgstr "அறங்காவலர்கள் பின்வரும் வரிசையில் வாக்குகளை மாற்றினர்:"
 
-#: src/web/clients/election/home.ml:627
+#: src/web/clients/election/home.ml:632
 msgid "Unsupported question type"
 msgstr "ஆதரிக்கப்படாத கேள்வி வகை"
 
@@ -842,7 +842,7 @@ msgid "Warning: this e-mail contains personal and confidential material and shou
 msgstr ""
 "எச்சரிக்கை: இந்த மின்னஞ்சல் தனிப்பட்ட மற்றும் ரகசியமான பொருளைக் கொண்டுள்ளது, மேலும் அவை கடத்தப்படக்கூடாது."
 
-#: src/web/clients/election/home.ml:419
+#: src/web/clients/election/home.ml:424
 msgid "We use here the Schulze method and we refer voters to "
 msgstr ""
 "நாங்கள் இங்கே சூல்ச் முறையைப் பயன்படுத்துகிறோம், நாங்கள் வாக்காளர்களைக் குறிப்பிடுகிறோம் "
@@ -884,7 +884,7 @@ msgstr "உங்களால் முடியும் "
 msgid "You can also "
 msgstr "நீங்களும் செய்யலாம் "
 
-#: src/web/clients/election/home.ml:663
+#: src/web/clients/election/home.ml:668
 msgid "You can also download the "
 msgstr "நீங்கள் பதிவிறக்கம் செய்யலாம் "
 
@@ -999,7 +999,7 @@ msgstr "அளவுருக்கள்"
 msgid "public data"
 msgstr "பொது தரவு"
 
-#: src/web/clients/election/home.ml:651
+#: src/web/clients/election/home.ml:656
 msgid "raw result"
 msgstr "மூல முடிவு"
 
@@ -1019,7 +1019,7 @@ msgstr "ஆரம்பத்தில் இருந்தே தொடங்�
 msgid "terms of service"
 msgstr "பணி விதிமுறைகள்"
 
-#: src/web/clients/election/home.ml:421
+#: src/web/clients/election/home.ml:426
 msgid "the Wikipedia page"
 msgstr "விக்கிபீடியா பக்கம்"
 

@@ -43,7 +43,7 @@ msgstr " hääletussedel(id) on vastu võetud ja "
 msgid " ballot(s) have been accepted."
 msgstr " hääletussedel(id) on vastu võetud."
 
-#: src/web/clients/election/home.ml:422
+#: src/web/clients/election/home.ml:427
 msgid " for more information."
 msgstr " Lisateabe saamiseks."
 
@@ -63,25 +63,25 @@ msgstr " järgmisse lahtrisse: "
 msgid " is rejected, because "
 msgstr " lükatakse tagasi, sest "
 
-#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
+#: src/web/clients/election/home.ml:387 src/web/clients/election/home.ml:356
 msgid "%d blank ballot(s)"
 msgstr "%d tühja hääletussedelit"
 
-#: src/web/clients/election/home.ml:448 src/web/clients/election/home.ml:358
+#: src/web/clients/election/home.ml:453 src/web/clients/election/home.ml:363
 msgid "%d invalid ballot(s)"
 msgstr "%d kehtetut häält"
 
-#: src/web/clients/election/home.ml:206
+#: src/web/clients/election/home.ml:208
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
 "Valimistulemuste dekodeerimiseks on vaja %d järgmistest %d usaldusisikutest "
 "[avalikud võtmed]:"
 
-#: src/web/clients/election/home.ml:376 src/web/clients/election/home.ml:345
+#: src/web/clients/election/home.ml:381 src/web/clients/election/home.ml:350
 msgid "%d valid (non-blank) ballot(s)"
 msgstr "%d kehtivat (tühja väljajätmata) hääletussedelit"
 
-#: src/web/clients/election/home.ml:377 src/web/clients/election/home.ml:346
+#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
 msgid "%d valid ballot(s)"
 msgstr "%d kehtivat häält"
 
@@ -101,13 +101,13 @@ msgstr "+ Lisa siia eelistuse tase"
 msgid ", or "
 msgstr ", või "
 
-#: src/web/clients/election/home.ml:410
+#: src/web/clients/election/home.ml:415
 msgid "A Condorcet winner is a candidate that is preferred over all the other candidates."
 msgstr ""
 "Condorceti võitja on kandidaat, keda eelistatakse kõigile teistele "
 "kandidaatidele."
 
-#: src/web/clients/election/home.ml:455
+#: src/web/clients/election/home.ml:460
 msgid "A ballot is invalid if two candidates have been given the same preference order or if a rank is missing."
 msgstr ""
 "Hääletussedel loetakse kehtetuks, kui kahele kandidaadile on antud sama "
@@ -122,7 +122,7 @@ msgstr ""
 msgid "A verification code has been sent to %s."
 msgstr "Kinnituskood on saadetud aadressile %s."
 
-#: src/web/clients/election/home.ml:298
+#: src/web/clients/election/home.ml:303
 msgid "About this election"
 msgstr "Selle valimise kohta"
 
@@ -134,7 +134,7 @@ msgstr "Eelmine positsioon %d"
 msgid "Accepted ballots"
 msgstr "Heakskiidetud hääletussedelid"
 
-#: src/web/clients/election/home.ml:364
+#: src/web/clients/election/home.ml:369
 msgid "According to Majority Judgment, the ranking is:"
 msgstr "Enamusotsuse kohaselt on järjestus järgmine:"
 
@@ -155,7 +155,7 @@ msgstr "Haldur"
 msgid "Advanced mode"
 msgstr "Täpsem režiim"
 
-#: src/web/clients/election/home.ml:178
+#: src/web/clients/election/home.ml:177
 msgid "All of the following trustees (verification keys) are needed to decrypt the result:"
 msgstr ""
 "Tulemuse dekodeerimiseks on vaja kõiki järgmisi usaldusväärseid võtmeid "
@@ -175,7 +175,7 @@ msgstr "Võid ka klõpsata järgmisel lingil:"
 msgid "Answer to questions"
 msgstr "Vastused küsimustele"
 
-#: src/web/clients/election/home.ml:819
+#: src/web/clients/election/home.ml:824
 msgid "Audit data not available."
 msgstr "Auditiandmed puuduvad."
 
@@ -244,7 +244,7 @@ msgstr "Parimate soovidega,"
 #. src/web/clients/booth/recap.ml:40
 #. src/web/clients/booth/answers.ml:155
 #. src/web/clients/booth/answers.ml:59
-#. src/web/clients/election/home.ml:517
+#. src/web/clients/election/home.ml:522
 msgid "Blank vote"
 msgstr "Tühi hääl"
 
@@ -288,11 +288,11 @@ msgstr ""
 msgid "Could not get server configuration!"
 msgstr "Serveri konfiguratsiooni ei õnnestunud hankida!"
 
-#: src/web/clients/election/home.ml:224
+#: src/web/clients/election/home.ml:226
 msgid "Credentials authority"
 msgstr "Sertifikaatide väljastaja"
 
-#: src/web/clients/election/home.ml:229
+#: src/web/clients/election/home.ml:231
 msgid "Credentials fingerprint"
 msgstr "Autentimisandmete sõrmejälg"
 
@@ -372,15 +372,15 @@ msgstr "EBAÕNNESTUMINE!"
 msgid "File:"
 msgstr "Fail:"
 
-#: src/web/clients/election/home.ml:288
+#: src/web/clients/election/home.ml:293
 msgid "Final fingerprint"
 msgstr "Lõplik sõrmejälg"
 
-#: src/web/clients/election/home.ml:276
+#: src/web/clients/election/home.ml:281
 msgid "Fingerprint of the encrypted tally"
 msgstr "Krüpteeritud loenduse sõrmejälg"
 
-#: src/web/clients/election/home.ml:248
+#: src/web/clients/election/home.ml:250
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
@@ -405,7 +405,7 @@ msgstr "Kui eespool toodud link ei tööta:"
 msgid "If you want to vote, you must "
 msgstr "Kui soovid hääletada, pead "
 
-#: src/web/clients/election/home.ml:483
+#: src/web/clients/election/home.ml:488
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 "Meie rakenduses järgime juhul, kui mitmel kandidaadil on valituks osutumise "
@@ -420,21 +420,21 @@ msgstr "Sisestage autentimisandmed"
 msgid "Invalid credential!"
 msgstr "Kehtetu autentimisteave!"
 
-#: src/web/clients/election/home.ml:591
+#: src/web/clients/election/home.ml:596
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
 "See sisaldab kõiki esitatud hääletussedelid selgelt ja juhuslikus "
 "järjekorras."
 
-#: src/web/clients/election/home.ml:572
+#: src/web/clients/election/home.ml:577
 msgid "It is up to you to apply your favorite counting method."
 msgstr "Sinu otsustada on, millist loendamisviisi sa kasutad."
 
-#: src/web/clients/election/home.ml:723
+#: src/web/clients/election/home.ml:728
 msgid "It will open at %s (time left: %s)."
 msgstr "See avatakse kell %s (jäänud aeg: %s)."
 
-#: src/web/clients/election/home.ml:588
+#: src/web/clients/election/home.ml:593
 msgid "JSON result"
 msgstr "JSON-tulemus"
 
@@ -473,11 +473,11 @@ msgstr "Sisse"
 msgid "Log in with %s"
 msgstr "Logi sisse %s-ga"
 
-#: src/web/clients/election/home.ml:494
+#: src/web/clients/election/home.ml:499
 msgid "Look at the raw events for more details."
 msgstr "Vaata täpsemaid üksikasju tooresündmuste hulgast."
 
-#: src/web/clients/election/home.ml:478
+#: src/web/clients/election/home.ml:483
 msgid "Many variants of STV exist, depending for example on how to break ties."
 msgstr ""
 "STV-süsteemil on palju variante, mis sõltuvad näiteks sellest, kuidas "
@@ -506,7 +506,7 @@ msgstr "Ei leitud"
 msgid "Not ranked"
 msgstr "Pingeritta ei kuulu"
 
-#: src/web/clients/election/home.ml:661
+#: src/web/clients/election/home.ml:666
 msgid "Number of accepted ballots: "
 msgstr "Heakskiidetud hääletussedelite arv: "
 
@@ -633,7 +633,7 @@ msgstr "Küsimus %d / %d"
 msgid "Ranked"
 msgstr "Pingerida"
 
-#: src/web/clients/election/home.ml:465
+#: src/web/clients/election/home.ml:470
 msgid "Raw events"
 msgstr "Toored sündmused"
 
@@ -641,7 +641,7 @@ msgstr "Toored sündmused"
 msgid "Redirection"
 msgstr "Ümbersuunamine"
 
-#: src/web/clients/election/home.ml:701
+#: src/web/clients/election/home.ml:706
 msgid "Refresh status"
 msgstr "Värskenda staatust"
 
@@ -661,7 +661,7 @@ msgstr "Vaata üle ja krüpti"
 msgid "Sealing log fingerprint"
 msgstr "Pitserilogi sõrmejälg"
 
-#: src/web/clients/election/home.ml:813
+#: src/web/clients/election/home.ml:818
 msgid "See accepted ballots"
 msgstr "Vaata heakskiidetud hääletussedelid"
 
@@ -673,7 +673,7 @@ msgstr "Seanss on aegunud"
 msgid "Set"
 msgstr "Komplekt"
 
-#: src/web/clients/election/home.ml:415
+#: src/web/clients/election/home.ml:420
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 "Kui Condorceti võitjat ei ole, on olemas mitu meetodit, mille abil "
@@ -687,7 +687,7 @@ msgstr "Nutikas hääletustulemuste jälgija"
 msgid "Specification"
 msgstr "Tehnilised andmed"
 
-#: src/web/clients/election/home.ml:786
+#: src/web/clients/election/home.ml:791
 msgid "Start"
 msgstr "Alusta"
 
@@ -710,7 +710,7 @@ msgstr "Saada kopeerimise/kleepimise teel"
 msgid "Submit by file"
 msgstr "Saada failina"
 
-#: src/web/clients/election/home.ml:490
+#: src/web/clients/election/home.ml:495
 msgid "Such candidates are marked as \"TieWin\" when they are elected and as \"TieLose\" if they have lost."
 msgstr ""
 "Sellised kandidaadid märgitakse valimiste võidu korral „TieWin” ja kaotuse "
@@ -724,23 +724,23 @@ msgstr "Kasutustingimused"
 msgid "Thank you for voting!"
 msgstr "Täname hääletamise eest!"
 
-#: src/web/clients/election/home.ml:427
+#: src/web/clients/election/home.ml:432
 msgid "The Schulze winners are:"
 msgstr "Schulze’i võitjad on järgmised:"
 
-#: src/web/clients/election/home.ml:499
+#: src/web/clients/election/home.ml:504
 msgid "The Single Transferable Vote winners are:"
 msgstr "Ülekantava hääle süsteemi alusel valitud võitjad on:"
 
-#: src/web/clients/election/home.ml:710
+#: src/web/clients/election/home.ml:715
 msgid "The election is being prepared. Please come back later."
 msgstr "Valimisi valmistatakse ette. Palun tulge hiljem tagasi."
 
-#: src/web/clients/election/home.ml:757 src/web/clients/election/home.ml:751
+#: src/web/clients/election/home.ml:762 src/web/clients/election/home.ml:756
 msgid "The election is closed and being tallied."
 msgstr "Valimised on lõppenud ja hääli loetakse kokku."
 
-#: src/web/clients/election/home.ml:742
+#: src/web/clients/election/home.ml:747
 msgid "The election will close at %s (time left: %s)."
 msgstr "Hääletus lõpeb kell %s (jäänud aeg: %s)."
 
@@ -752,11 +752,11 @@ msgstr "Sõrmejäljed on erinevad!"
 msgid "The fingerprints match!"
 msgstr "Sõrmejäljed klapivad!"
 
-#: src/web/clients/election/home.ml:583
+#: src/web/clients/election/home.ml:588
 msgid "The raw results can be viewed in the "
 msgstr "Toored tulemused on võimalik vaadata "
 
-#: src/web/clients/election/home.ml:475
+#: src/web/clients/election/home.ml:480
 msgid "There has been at least one tie."
 msgstr "On olnud vähemalt üks viik."
 
@@ -772,15 +772,15 @@ msgstr ""
 "Seda valimist ei ole olemas. See võib juhtuda valimiste puhul, mis ei ole "
 "veel avatud või mis on kustutatud."
 
-#: src/web/clients/election/home.ml:761
+#: src/web/clients/election/home.ml:766
 msgid "This election has been tallied."
 msgstr "Selle valimise tulemused on kokku loetud."
 
-#: src/web/clients/election/home.ml:762
+#: src/web/clients/election/home.ml:767
 msgid "This election is archived."
 msgstr "Need valimised on arhiveeritud."
 
-#: src/web/clients/election/home.ml:731
+#: src/web/clients/election/home.ml:736
 msgid "This election is currently closed."
 msgstr "See hääletus on praegu lõppenud."
 
@@ -788,7 +788,7 @@ msgstr "See hääletus on praegu lõppenud."
 msgid "This vote replaces any previous vote."
 msgstr "Käesolev hääletus asendab kõik varasemad hääletused."
 
-#: src/web/clients/election/home.ml:400 src/web/clients/election/home.ml:338
+#: src/web/clients/election/home.ml:405 src/web/clients/election/home.ml:343
 msgid "Tie:"
 msgstr "Viik:"
 
@@ -808,15 +808,15 @@ msgstr ""
 msgid "Too many answers are selected. Maximum: %d."
 msgstr ""
 
-#: src/web/clients/election/home.ml:641
+#: src/web/clients/election/home.ml:646
 msgid "Total weight of accepted ballots:"
 msgstr "Vastuvõetud hääletussedelite kogukaal:"
 
-#: src/web/clients/election/home.ml:262
+#: src/web/clients/election/home.ml:264
 msgid "Trustees shuffled the ballots in the following order:"
 msgstr "Usaldusisikud segasid hääletussedelid järgmises järjekorras:"
 
-#: src/web/clients/election/home.ml:627
+#: src/web/clients/election/home.ml:632
 msgid "Unsupported question type"
 msgstr "Toetamata küsimustüüp"
 
@@ -854,7 +854,7 @@ msgstr ""
 "Hoiatus: see e-kiri sisaldab isiklikku ja konfidentsiaalset teavet ning seda "
 "ei tohi edasi saata."
 
-#: src/web/clients/election/home.ml:419
+#: src/web/clients/election/home.ml:424
 msgid "We use here the Schulze method and we refer voters to "
 msgstr "Kasutame siin Schulze’i meetodit ja suuname valijaid "
 
@@ -894,7 +894,7 @@ msgstr "Võite "
 msgid "You can also "
 msgstr "Võite ka "
 
-#: src/web/clients/election/home.ml:663
+#: src/web/clients/election/home.ml:668
 msgid "You can also download the "
 msgstr "Samuti saate alla laadida "
 
@@ -1008,7 +1008,7 @@ msgstr "parameetrid"
 msgid "public data"
 msgstr "avalikud andmed"
 
-#: src/web/clients/election/home.ml:651
+#: src/web/clients/election/home.ml:656
 msgid "raw result"
 msgstr "töötlemata tulemus"
 
@@ -1028,7 +1028,7 @@ msgstr "alusta algusest"
 msgid "terms of service"
 msgstr "kasutustingimused"
 
-#: src/web/clients/election/home.ml:421
+#: src/web/clients/election/home.ml:426
 msgid "the Wikipedia page"
 msgstr "Wikipedia lehekülg"
 

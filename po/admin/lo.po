@@ -34,7 +34,7 @@ msgstr " ແລະ ບັນທຶກມັນໄວ້ໃນບ່ອນທີ�
 msgid " and save the file to a secure location."
 msgstr " ແລະ ບັນທຶກໄຟລ໌ໄວ້ໃນບ່ອນທີ່ປອດໄພ."
 
-#: src/web/clients/admin/elections.ml:1841
+#: src/web/clients/admin/elections.ml:1829
 msgid " and save them in a secure location."
 msgstr " ແລະ ບັນທຶກພວກມັນໄວ້ໃນບ່ອນທີ່ປອດໄພ."
 
@@ -68,7 +68,7 @@ msgstr " ໃນຊ່ອງຕໍ່ໄປນີ້: "
 msgid " is rejected, because "
 msgstr " ຖືກປະຕິເສດ, ເນື່ອງຈາກວ່າ "
 
-#: src/web/clients/admin/elections.ml:1678
+#: src/web/clients/admin/elections.ml:1666
 msgid " or send them manually this link:"
 msgstr " ຫຼື ສົ່ງລິ້ງນີ້ໃຫ້ພວກເຂົາດ້ວຍຕົນເອງ:"
 
@@ -106,7 +106,7 @@ msgid "3. Download the private credentials (creds.txt) and save the file to a se
 msgstr ""
 "3. ດາວໂຫຼດສິດເຂົ້າໃຊ້ສ່ວນຕົວ (creds.txt) ແລະ ບັນທຶກໄຟລ໌ໄວ້ໃນບ່ອນທີ່ປອດໄພ."
 
-#: src/web/clients/admin/elections.ml:1280
+#: src/web/clients/admin/elections.ml:1268
 msgid "30 minutes"
 msgstr "30 ນາທີ"
 
@@ -139,11 +139,11 @@ msgstr "ການຈັດການບັນຊີ"
 msgid "Account not found"
 msgstr "ບໍ່ພົບບັນຊີ"
 
-#: src/web/clients/admin/elections.ml:894
+#: src/web/clients/admin/elections.ml:882
 msgid "Add"
 msgstr "ເພີ່ມ"
 
-#: src/web/clients/admin/questions.ml:601
+#: src/web/clients/admin/questions.ml:610
 msgid "Add a grade"
 msgstr "ເພີ່ມລະດັບ"
 
@@ -152,7 +152,7 @@ msgstr "ເພີ່ມລະດັບ"
 msgid "Add a trustee"
 msgstr "ເພີ່ມຜູ້ຮັກສາລະຫັດ"
 
-#: src/web/clients/admin/elections.ml:812
+#: src/web/clients/admin/elections.ml:800
 msgid "Address"
 msgstr "ທີ່ຢູ່"
 
@@ -169,7 +169,7 @@ msgstr "ໂປຣໄຟລ໌ຂອງຜູ້ດູແລລະບົບ: "
 msgid "All voters"
 msgstr "ຜູ້ມີສິດເລືອກຕັ້ງທັງໝົດ"
 
-#: src/web/clients/admin/questions.ml:635
+#: src/web/clients/admin/questions.ml:644
 msgid "Allow blank vote"
 msgstr "ອະນຸຍາດໃຫ້ບໍ່ລົງຄະແນນ (ບັດເປົ່າ)"
 
@@ -189,12 +189,16 @@ msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ກຳ
 msgid "An error occurred while submitting credentials!"
 msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ສົ່ງສິດເຂົ້າໃຊ້!"
 
-#: src/web/clients/admin/elections.ml:1112
+#: src/web/clients/admin/elections.ml:1100
 msgid "An identity is either \"address\", or \"address,username\", or \"address,username,weight\", or \"address,,weight\" where \"address\" is an e-mail address, \"username\" the associated user name for authentication, and \"weight\" is the number of votes of the voter (in case voters don't have all the same number of votes)."
 msgstr ""
 "ຕົວຕົນແມ່ນ \"ທີ່ຢູ່\", ຫຼື \"ທີ່ຢູ່,ຊື່ຜູ້ໃຊ້\", ຫຼື \"ທີ່ຢູ່,ຊື່ຜູ້ໃຊ້,ນ້ຳໜັກຄະແນນ\", ຫຼື \"ທີ່ຢູ່,,ນ້ຳໜັກຄະແນນ\" ໂ"
 "ດຍທີ່ \"ທີ່ຢູ່\" ແມ່ນທີ່ຢູ່ອີເມວ, \"ຊື່ຜູ້ໃຊ້\" ແມ່ນຊື່ຜູ້ໃຊ້ທີ່ກ່ຽວຂ້ອງເພື່ອໃຊ້ໃນການຢືນຢັນຕົວຕົນ, ແລະ \"ນ້ຳໜັກຄະ"
 "ແນນ\" ແມ່ນຈຳນວນຄະແນນສຽງຂອງຜູ້ມີສິດເລືອກຕັ້ງ (ໃນກໍລະນີທີ່ຜູ້ມີສິດເລືອກຕັ້ງມີຈຳນວນຄະແນນສຽງບໍ່ເທົ່າກັນ)."
+
+#: src/web/clients/admin/questions.ml:58
+msgid "Answer %d"
+msgstr ""
 
 #: src/web/clients/basic/admin_basic.ml:213
 msgid "Archived elections"
@@ -204,11 +208,11 @@ msgstr "ການເລືອກຕັ້ງທີ່ຈັດເກັບແລ
 msgid "Archived elections:"
 msgstr "ການເລືອກຕັ້ງທີ່ຈັດເກັບແລ້ວ:"
 
-#: src/web/clients/admin/elections.ml:413
+#: src/web/clients/admin/elections.ml:401
 msgid "Are you sure you want to delete this election?"
 msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບການເລືອກຕັ້ງນີ້?"
 
-#: src/web/clients/admin/questions.ml:929
+#: src/web/clients/admin/questions.ml:938
 msgid "Are you sure you want to delete this question?"
 msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບຄຳຖາມນີ້?"
 
@@ -216,7 +220,7 @@ msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບ
 msgid "Are you sure you want to restart from scratch?"
 msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການເລີ່ມຕົ້ນໃໝ່ທັງໝົດ?"
 
-#: src/web/clients/admin/elections.ml:335
+#: src/web/clients/admin/elections.ml:323
 msgid "Are you sure you want to tally this election?"
 msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການນັບຄະແນນການເລືອກຕັ້ງນີ້?"
 
@@ -233,13 +237,21 @@ msgstr ""
 msgid "Authentication method: "
 msgstr "ວິທີການຢືນຢັນຕົວຕົນ: "
 
-#: src/web/clients/admin/elections.ml:2206
+#: src/web/clients/admin/elections.ml:2219
 msgid "Automatic cleaning"
 msgstr "ການລ້າງຂໍ້ມູນອັດຕະໂນມັດ"
 
-#: src/web/clients/admin/elections.ml:1217
+#: src/web/clients/admin/elections.ml:1205
 msgid "Automatic dates"
 msgstr "ວັນທີອັດຕະໂນມັດ"
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Average"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:52
+msgid "Bad"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
@@ -248,11 +260,11 @@ msgstr "ວັນທີອັດຕະໂນມັດ"
 msgid "Best regards,"
 msgstr "ດ້ວຍຄວາມເຄົາລົບ,"
 
-#: src/web/clients/admin/elections.ml:1644
+#: src/web/clients/admin/elections.ml:1632
 msgid "By a third-party of your choice"
 msgstr "ໂດຍບຸກຄົນທີສາມທີ່ທ່ານເລືອກ"
 
-#: src/web/clients/admin/elections.ml:1588
+#: src/web/clients/admin/elections.ml:1576
 msgid "By our server (not ideal for decentralized security)"
 msgstr "ໂດຍເຊີເວີຂອງພວກເຮົາ (ບໍ່ເໝາະສົມປານໃດສຳລັບຄວາມປອດໄພແບບກະຈາຍສູນ)"
 
@@ -264,7 +276,7 @@ msgstr "ໂດຍການດຳເນີນການຕໍ່, ທ່ານອ�
 msgid "By using this site, you accept our "
 msgstr "ໂດຍການນຳໃຊ້ເວັບໄຊນີ້, ທ່ານຍອມຮັບ "
 
-#: src/web/clients/admin/elections.ml:1947
+#: src/web/clients/admin/elections.ml:1960
 msgid "CAS (external authentication server, offers better security guarantees when applicable)"
 msgstr ""
 "CAS (ເຊີເວີຢືນຢັນຕົວຕົນພາຍນອກ, ໃຫ້ການຮັບປະກັນຄວາມປອດໄພທີ່ດີກວ່າເມື່ອສາມາດນຳໃຊ້ໄດ້)"
@@ -272,6 +284,10 @@ msgstr ""
 #: src/web/clients/admin/trustees_tab.ml:111
 msgid "Cancel"
 msgstr "ຍົກເລີກ"
+
+#: src/web/clients/admin/questions.ml:64 src/web/clients/admin/questions.ml:63
+msgid "Candidate %d"
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:124
 msgid "Change e-mail address"
@@ -289,20 +305,20 @@ msgstr "ປ່ຽນລະຫັດຜ່ານ"
 msgid "Check certificate"
 msgstr "ກວດສອບໃບຢັ້ງຢືນ"
 
-#: src/web/clients/admin/elections.ml:649
+#: src/web/clients/admin/elections.ml:637
 msgid "Clear logo"
 msgstr "ລຶບໂລໂກ້ອອກ"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 #. src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
 msgstr "ປິດ"
 
-#: src/web/clients/admin/elections.ml:1305
+#: src/web/clients/admin/elections.ml:1293
 msgid "Close: "
 msgstr "ປິດ: "
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Code"
 msgstr "ລະຫັດ"
 
@@ -318,15 +334,15 @@ msgstr "ຄິດໄລ່ລາຍນິ້ວມື (fingerprint)"
 msgid "Compute shuffle"
 msgstr "ຄິດໄລ່ການສັບປ່ຽນ (shuffle)"
 
-#: src/web/clients/admin/questions.ml:512
+#: src/web/clients/admin/questions.ml:521
 msgid "Condorcet-Schulze method"
 msgstr "ວິທີການ Condorcet-Schulze"
 
-#: src/web/clients/admin/elections.ml:208
+#: src/web/clients/admin/elections.ml:196
 msgid "Contact"
 msgstr "ຕິດຕໍ່"
 
-#: src/web/clients/admin/elections.ml:1516
+#: src/web/clients/admin/elections.ml:1504
 msgid "Contact:"
 msgstr "ຕິດຕໍ່:"
 
@@ -342,7 +358,7 @@ msgstr "ບໍ່ສາມາດດຶງປະຫວັດການໃຊ້ເ
 msgid "Could not get parameters!"
 msgstr "ບໍ່ສາມາດດຶງພາລາມິເຕີໄດ້!"
 
-#: src/web/clients/admin/elections.ml:2036
+#: src/web/clients/admin/elections.ml:2049
 msgid "Create"
 msgstr "ສ້າງ"
 
@@ -365,7 +381,7 @@ msgstr "ສ້າງບັນຊີ"
 msgid "Create an account"
 msgstr "ສ້າງບັນຊີ"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Create the election"
 msgstr "ສ້າງການເລືອກຕັ້ງ"
 
@@ -373,7 +389,7 @@ msgstr "ສ້າງການເລືອກຕັ້ງ"
 msgid "Creating board failed with code %d!"
 msgstr "ການສ້າງຄະນະກຳມະການລົ້ມເຫຼວດ້ວຍລະຫັດ %d!"
 
-#: src/web/clients/admin/elections.ml:254
+#: src/web/clients/admin/elections.ml:242
 msgid "Credential authority"
 msgstr "ອົງກອນອອກສິດເຂົ້າໃຊ້"
 
@@ -393,7 +409,7 @@ msgstr "ໂປຣໂຕຄໍອົງກອນອອກສິດເຂົ້າ
 msgid "Credential generation"
 msgstr "ການສ້າງສິດເຂົ້າໃຊ້"
 
-#: src/web/clients/admin/elections.ml:1714
+#: src/web/clients/admin/elections.ml:1702
 msgid "Credential operator"
 msgstr "ຜູ້ດຳເນີນການສິດເຂົ້າໃຊ້"
 
@@ -401,7 +417,7 @@ msgstr "ຜູ້ດຳເນີນການສິດເຂົ້າໃຊ້"
 msgid "Credential operator interface"
 msgstr "ອິນເຕີເຟດຜູ້ດຳເນີນການສິດເຂົ້າໃຊ້"
 
-#: src/web/clients/admin/elections.ml:1705
+#: src/web/clients/admin/elections.ml:1693
 msgid "Credential server"
 msgstr "ເຊີເວີສິດເຂົ້າໃຊ້"
 
@@ -409,7 +425,7 @@ msgstr "ເຊີເວີສິດເຂົ້າໃຊ້"
 msgid "Credential server:"
 msgstr "ເຊີເວີສິດເຂົ້າໃຊ້:"
 
-#: src/web/clients/admin/elections.ml:1862
+#: src/web/clients/admin/elections.ml:1850
 msgid "Credentials are being generated on the server."
 msgstr "ກຳລັງສ້າງສິດເຂົ້າໃຊ້ຢູ່ເທິງເຊີເວີ."
 
@@ -417,7 +433,7 @@ msgstr "ກຳລັງສ້າງສິດເຂົ້າໃຊ້ຢູ່ເ
 msgid "Credentials have been received and checked!"
 msgstr "ໄດ້ຮັບ ແລະ ກວດສອບສິດເຂົ້າໃຊ້ແລ້ວ!"
 
-#: src/web/clients/admin/elections.ml:1851
+#: src/web/clients/admin/elections.ml:1839
 msgid "Credentials have been received from the external credential authority."
 msgstr "ໄດ້ຮັບສິດເຂົ້າໃຊ້ຈາກອົງກອນອອກສິດເຂົ້າໃຊ້ພາຍນອກແລ້ວ."
 
@@ -425,11 +441,11 @@ msgstr "ໄດ້ຮັບສິດເຂົ້າໃຊ້ຈາກອົງກ
 msgid "Credit variation"
 msgstr "ການປ່ຽນແປງເຄຣດິດ"
 
-#: src/web/clients/admin/elections.ml:1008
+#: src/web/clients/admin/elections.ml:996
 msgid "Current turnout:"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1021
+#: src/web/clients/admin/elections.ml:1009
 msgid "Current weighted turnout:"
 msgstr ""
 
@@ -445,11 +461,11 @@ msgstr "ສົ່ງຂໍ້ມູນສຳເລັດແລ້ວ!"
 msgid "Date and time"
 msgstr "ວັນທີ ແລະ ເວລາ"
 
-#: src/web/clients/admin/elections.ml:186
+#: src/web/clients/admin/elections.ml:174
 msgid "Dates"
 msgstr "ວັນທີ"
 
-#: src/web/clients/admin/elections.ml:1351
+#: src/web/clients/admin/elections.ml:1339
 msgid "Dates can no longer be defined for this election."
 msgstr "ບໍ່ສາມາດກຳນົດວັນທີສຳລັບການເລືອກຕັ້ງນີ້ໄດ້ອີກ."
 
@@ -472,7 +488,7 @@ msgstr "ຮຽນ ຜູ້ຮັກສາລະຫັດ,"
 msgid "Decrypt"
 msgstr "ຖອດລະຫັດ"
 
-#: src/web/clients/admin/elections.ml:232
+#: src/web/clients/admin/elections.ml:220
 msgid "Decryption trustees"
 msgstr "ຜູ້ຮັກສາລະຫັດຖອດລະຫັດ"
 
@@ -484,33 +500,33 @@ msgstr "ຜູ້ຕິດຕໍ່ເລີ່ມຕົ້ນສຳລັບກ
 msgid "Default languages for new elections:"
 msgstr "ພາສາເລີ່ມຕົ້ນສຳລັບການເລືອກຕັ້ງໃໝ່:"
 
-#: src/web/clients/admin/elections.ml:2016
+#: src/web/clients/admin/elections.ml:2029
 msgid "Default mode:"
 msgstr "ໂໝດເລີ່ມຕົ້ນ:"
 
-#: src/web/clients/admin/elections.ml:1335
+#: src/web/clients/admin/elections.ml:1323
 msgid "Defining this date will block finalization of the tallying process until this date. By default, when not set, results are published as soon as possible."
 msgstr ""
 "ການກຳນົດວັນທີນີ້ຈະຂັດຂວາງການສິ້ນສຸດຂະບວນການນັບຄະແນນຈົນກວ່າຈະຮອດວັນທີນີ້. ຕາມຄ່າເລີ່ມຕົ້ນ, ຖ້າບໍ່ໄດ້ກຳນົ"
 "ດໄວ້, ຜົນການເລືອກຕັ້ງຈະຖືກເຜີຍແຜ່ໃຫ້ໄວທີ່ສຸດເທົ່າທີ່ຈະເປັນໄປໄດ້."
 
-#: src/web/clients/admin/elections.ml:882
+#: src/web/clients/admin/elections.ml:870
 msgid "Delete all"
 msgstr "ລຶບທັງໝົດ"
 
-#: src/web/clients/admin/elections.ml:429
+#: src/web/clients/admin/elections.ml:417
 msgid "Delete the election"
 msgstr "ລຶບການເລືອກຕັ້ງ"
 
-#: src/web/clients/admin/elections.ml:705 src/web/clients/admin/elections.ml:688
+#: src/web/clients/admin/elections.ml:693 src/web/clients/admin/elections.ml:676
 msgid "Description:"
 msgstr "ຄຳອະທິບາຍ:"
 
-#: src/web/clients/admin/elections.ml:1456
+#: src/web/clients/admin/elections.ml:1444
 msgid "Direction: "
 msgstr "ທິດທາງ: "
 
-#: src/web/clients/admin/elections.ml:682
+#: src/web/clients/admin/elections.ml:670
 msgid "Do not allow revoting"
 msgstr ""
 
@@ -524,11 +540,11 @@ msgstr "ສຳເລັດແລ້ວບໍ?"
 msgid "Download "
 msgstr "ດາວໂຫຼດ "
 
-#: src/web/clients/admin/elections.ml:1187
+#: src/web/clients/admin/elections.ml:1175
 msgid "Download full lists in JSON format"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2152
+#: src/web/clients/admin/elections.ml:2165
 msgid "Download sealing log"
 msgstr "ດາວໂຫຼດບັນທຶກການຜະນຶກ (sealing log)"
 
@@ -542,7 +558,7 @@ msgstr ""
 "ດາວໂຫຼດກະແຈສ່ວນຕົວຂອງທ່ານ. ໃຫ້ແນ່ໃຈວ່າທ່ານໄດ້ ບັນທຶກມັນໄວ້ ຢ່າງຖືກຕ້ອງ ຖ້າບໍ່ດັ່ງນັ້ນຈະບໍ່ສາມາດນັບຄະແນນ"
 "ໄດ້ ແລະ ການເລືອກຕັ້ງຈະຖືກຍົກເລີກ."
 
-#: src/web/clients/admin/elections.ml:1971
+#: src/web/clients/admin/elections.ml:1984
 msgid "Dummy auth (should not be used in production): "
 msgstr "ການຢືນຢັນຕົວຕົນແບບສົມມຸດ (ບໍ່ຄວນໃຊ້ໃນລະບົບຈິງ): "
 
@@ -563,15 +579,15 @@ msgstr "ແກ້ໄຂໂປຣໄຟລ໌"
 msgid "Election identifier:"
 msgstr "ຕົວລະບຸການເລືອກຕັ້ງ:"
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Election is currently closed"
 msgstr "ການເລືອກຕັ້ງຖືກປິດຢູ່ໃນຂະນະນີ້"
 
-#: src/web/clients/admin/elections.ml:2098
+#: src/web/clients/admin/elections.ml:2111
 msgid "Election is currently open"
 msgstr "ການເລືອກຕັ້ງຖືກເປີດຢູ່ໃນຂະນະນີ້"
 
-#: src/web/clients/admin/elections.ml:284
+#: src/web/clients/admin/elections.ml:272
 msgid "Election main page"
 msgstr "ໜ້າຫຼັກການເລືອກຕັ້ງ"
 
@@ -586,7 +602,7 @@ msgstr "ເຊີເວີການເລືອກຕັ້ງ"
 msgid "Election server:"
 msgstr "ເຊີເວີການເລືອກຕັ້ງ:"
 
-#: src/web/clients/admin/elections.ml:2222
+#: src/web/clients/admin/elections.ml:2235
 msgid "Election status"
 msgstr "ສະຖານະການເລືອກຕັ້ງ"
 
@@ -606,7 +622,7 @@ msgstr "ການເລືອກຕັ້ງທີ່ກຳລັງຕັ້ງ
 msgid "Elections you can administer"
 msgstr "ການເລືອກຕັ້ງທີ່ທ່ານສາມາດບໍລິຫານໄດ້"
 
-#: src/web/clients/admin/elections.ml:1249
+#: src/web/clients/admin/elections.ml:1237
 msgid "Erase"
 msgstr "ລຶບ"
 
@@ -637,7 +653,7 @@ msgstr ""
 msgid "Error while retrieving election!"
 msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ດຶງຂໍ້ມູນການເລືອກຕັ້ງ!"
 
-#: src/web/clients/admin/elections.ml:1909
+#: src/web/clients/admin/elections.ml:1897
 msgid "Error while retrieving server configuration: %s"
 msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ດຶງຂໍ້ມູນການຕັ້ງຄ່າເຊີເວີ: %s"
 
@@ -666,7 +682,7 @@ msgstr "ລົ້ມເຫຼວດ້ວຍຂໍ້ຜິດພາດ %d!"
 msgid "Failure"
 msgstr "ລົ້ມເຫຼວ"
 
-#: src/web/clients/admin/elections.ml:934
+#: src/web/clients/admin/elections.ml:922
 msgid "Filter voters by username prefix"
 msgstr ""
 
@@ -674,7 +690,7 @@ msgstr ""
 msgid "Fingerprint of public credentials:"
 msgstr "ລາຍນິ້ວມືຂອງສິດເຂົ້າໃຊ້ສາທາລະນະ:"
 
-#: src/web/clients/trustee/generate.ml:166
+#: src/web/clients/trustee/generate.ml:164
 msgid "Fingerprint of the public key:"
 msgstr "ລາຍນິ້ວມືຂອງກະແຈສາທາລະນະ:"
 
@@ -686,11 +702,11 @@ msgstr "ລາຍນິ້ວມືຂອງຜູ້ມີສິດເລືອ
 msgid "Generate"
 msgstr "ສ້າງ (Generate)"
 
-#: src/web/clients/trustee/generate.ml:117
+#: src/web/clients/trustee/generate.ml:115
 msgid "Generate a key"
 msgstr "ສ້າງກະແຈ"
 
-#: src/web/clients/admin/elections.ml:1594
+#: src/web/clients/admin/elections.ml:1582
 msgid "Generate and send the credentials"
 msgstr "ສ້າງ ແລະ ສົ່ງສິດເຂົ້າໃຊ້"
 
@@ -706,11 +722,15 @@ msgstr "ດຶງເອົາຊອດໂຄ້ດ (source code)"
 msgid "Go back to election"
 msgstr "ກັບຄືນສູ່ການເລືອກຕັ້ງ"
 
-#: src/web/clients/admin/elections.ml:1295
+#: src/web/clients/admin/questions.ml:52
+msgid "Good"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
 msgstr "ໄລຍະເວລາຜ່ອນຜັນ: "
 
-#: src/web/clients/admin/questions.ml:359
+#: src/web/clients/admin/questions.ml:368
 msgid "Grade propositions"
 msgstr "ຂໍ້ສະເໜີລະດັບ"
 
@@ -734,11 +754,11 @@ msgstr "ຖ້າທ່ານຍັງບໍ່ມີບັນຊີ, ທ່າ�
 msgid "Impersonate a user"
 msgstr "ປອມຕົວເປັນຜູ້ໃຊ້"
 
-#: src/web/clients/admin/elections.ml:1129
+#: src/web/clients/admin/elections.ml:1117
 msgid "Import voters "
 msgstr "ນຳເຂົ້າຜູ້ມີສິດເລືອກຕັ້ງ "
 
-#: src/web/clients/admin/elections.ml:1267
+#: src/web/clients/admin/elections.ml:1255
 msgid "In %d minutes"
 msgstr "ໃນອີກ %d ນາທີ"
 
@@ -750,19 +770,19 @@ msgstr "ສະຖານະບໍ່ສອດຄ່ອງກັນ!"
 msgid "Incorrect code"
 msgstr "ລະຫັດບໍ່ຖືກຕ້ອງ"
 
-#: src/web/clients/admin/elections.ml:1730
+#: src/web/clients/admin/elections.ml:1718
 msgid "Initiate protocol"
 msgstr "ເລີ່ມຕົ້ນໂປຣໂຕຄໍ"
 
-#: src/web/clients/admin/questions.ml:812
+#: src/web/clients/admin/questions.ml:821
 msgid "Insert a list"
 msgstr "ແຊກລາຍຊື່"
 
-#: src/web/clients/admin/questions.ml:1042
+#: src/web/clients/admin/questions.ml:1051
 msgid "Insert a question"
 msgstr "ແຊກຄຳຖາມ"
 
-#: src/web/clients/admin/questions.ml:883
+#: src/web/clients/admin/questions.ml:892
 msgid "Insert an answer"
 msgstr "ແຊກຄຳຕອບ"
 
@@ -780,7 +800,7 @@ msgstr "ຕົວລະບຸຄະນະກຳມະການບໍ່ຖືກ
 msgid "It is now time to compute your partial decryption factors."
 msgstr "ເຖິງເວລາຄິດໄລ່ປັດໄຈການຖອດລະຫັດບາງສ່ວນຂອງທ່ານແລ້ວ."
 
-#: src/web/clients/admin/elections.ml:1430
+#: src/web/clients/admin/elections.ml:1418
 msgid "Language"
 msgstr "ພາສາ"
 
@@ -788,7 +808,7 @@ msgstr "ພາສາ"
 msgid "Language for administrator interface:"
 msgstr "ພາສາສຳລັບອິນເຕີເຟດຜູ້ດູແລລະບົບ:"
 
-#: src/web/clients/admin/elections.ml:1437
+#: src/web/clients/admin/elections.ml:1425
 msgid "Language of metadata"
 msgstr "ພາສາຂອງຂໍ້ມູນເມຕາ (metadata)"
 
@@ -796,23 +816,23 @@ msgstr "ພາສາຂອງຂໍ້ມູນເມຕາ (metadata)"
 msgid "Language:"
 msgstr "ພາສາ:"
 
-#: src/web/clients/admin/elections.ml:1451
+#: src/web/clients/admin/elections.ml:1439
 msgid "Language: "
 msgstr "ພາສາ: "
 
-#: src/web/clients/admin/elections.ml:197
+#: src/web/clients/admin/elections.ml:185
 msgid "Languages"
 msgstr "ພາສາ"
 
-#: src/web/clients/admin/elections.ml:1460
+#: src/web/clients/admin/elections.ml:1448
 msgid "Languages of spontaneous e-mails"
 msgstr "ພາສາຂອງອີເມວທີ່ສົ່ງໂດຍອັດຕະໂນມັດ"
 
-#: src/web/clients/admin/elections.ml:1436
+#: src/web/clients/admin/elections.ml:1424
 msgid "Languages:"
 msgstr "ພາສາ:"
 
-#: src/web/clients/admin/elections.ml:1402
+#: src/web/clients/admin/elections.ml:1390
 msgid "Left to right"
 msgstr "ຈາກຊ້າຍຫາຂວາ"
 
@@ -825,15 +845,19 @@ msgstr "ລິ້ງທີ່ຈະສົ່ງ"
 msgid "Link to trustee interface"
 msgstr "ລິ້ງໄປຫາອິນເຕີເຟດຜູ້ຮັກສາລະຫັດ"
 
-#: src/web/clients/admin/questions.ml:708
+#: src/web/clients/admin/questions.ml:62
+msgid "List %d"
+msgstr ""
+
+#: src/web/clients/admin/questions.ml:717
 msgid "List name:"
 msgstr "ຊື່ລາຍຊື່:"
 
-#: src/web/clients/admin/elections.ml:1476
+#: src/web/clients/admin/elections.ml:1464
 msgid "List of available languages, with their code:"
 msgstr "ລາຍຊື່ພາສາທີ່ມີໃຫ້ໃຊ້, ພ້ອມກັບລະຫັດ:"
 
-#: src/web/clients/admin/questions.ml:360
+#: src/web/clients/admin/questions.ml:369
 msgid "Lists"
 msgstr "ລາຍຊື່"
 
@@ -854,11 +878,11 @@ msgstr "ເຂົ້າສູ່ລະບົບ:"
 msgid "Log out"
 msgstr "ອອກຈາກລະບົບ"
 
-#: src/web/clients/admin/elections.ml:811
+#: src/web/clients/admin/elections.ml:799
 msgid "Login"
 msgstr "ຊື່ເຂົ້າລະບົບ"
 
-#: src/web/clients/admin/elections.ml:690
+#: src/web/clients/admin/elections.ml:678
 msgid "Logo:"
 msgstr "ໂລໂກ້:"
 
@@ -866,23 +890,23 @@ msgstr "ໂລໂກ້:"
 msgid "Main election page will open in a new tab."
 msgstr "ໜ້າຫຼັກການເລືອກຕັ້ງຈະຖືກເປີດໃນແທັບໃໝ່."
 
-#: src/web/clients/admin/elections.ml:514
+#: src/web/clients/admin/elections.ml:502
 msgid "Management"
 msgstr "ການຈັດການ"
 
-#: src/web/clients/admin/elections.ml:1891
+#: src/web/clients/admin/elections.ml:1879
 msgid "Management of credentials:"
 msgstr "ການຈັດການສິດເຂົ້າໃຊ້:"
 
-#: src/web/clients/admin/questions.ml:416
+#: src/web/clients/admin/questions.ml:425
 msgid "Maximal number of choices to select"
 msgstr "ຈຳນວນຕົວເລືອກສູງສຸດທີ່ສາມາດເລືອກໄດ້"
 
-#: src/web/clients/admin/questions.ml:409
+#: src/web/clients/admin/questions.ml:418
 msgid "Minimal number of choices to select"
 msgstr "ຈຳນວນຕົວເລືອກຕ່ຳສຸດທີ່ຕ້ອງເລືອກ"
 
-#: src/web/clients/admin/elections.ml:692
+#: src/web/clients/admin/elections.ml:680
 msgid "Miscellaneous:"
 msgstr ""
 
@@ -907,7 +931,7 @@ msgstr "ຮ່າງການເລືອກຕັ້ງຂອງຂ້ອຍ"
 msgid "My running elections"
 msgstr "ການເລືອກຕັ້ງທີ່ກຳລັງດຳເນີນການຂອງຂ້ອຍ"
 
-#: src/web/clients/admin/elections.ml:1785
+#: src/web/clients/admin/elections.ml:1773
 msgid "Name of the credential authority"
 msgstr "ຊື່ອົງກອນອອກສິດເຂົ້າໃຊ້"
 
@@ -919,20 +943,20 @@ msgstr "ຊື່: "
 msgid "Navigator's default"
 msgstr "ຄ່າເລີ່ມຕົ້ນຂອງບຣາວເຊີ"
 
-#: src/web/clients/admin/questions.ml:867 src/web/clients/admin/questions.ml:856
+#: src/web/clients/admin/questions.ml:876 src/web/clients/admin/questions.ml:865
 msgid "New answer"
 msgstr "ຄຳຕອບໃໝ່"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:770
-#. src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
+#. src/web/clients/admin/questions.ml:703
 msgid "New candidate"
 msgstr "ຜູ້ສະໝັກໃໝ່"
 
-#: src/web/clients/admin/questions.ml:584 src/web/clients/admin/questions.ml:567
+#: src/web/clients/admin/questions.ml:593 src/web/clients/admin/questions.ml:576
 msgid "New grade"
 msgstr "ລະດັບໃໝ່"
 
-#: src/web/clients/admin/questions.ml:793 src/web/clients/admin/questions.ml:694
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:703
 msgid "New list"
 msgstr "ລາຍຊື່ໃໝ່"
 
@@ -945,7 +969,7 @@ msgid "No external trustee were set. Do you confirm that you trust the server fo
 msgstr ""
 "ບໍ່ມີການກຳນົດຜູ້ຮັກສາລະຫັດພາຍນອກ. ທ່ານຢືນຢັນບໍວ່າທ່ານໄວ້ວາງໃຈເຊີເວີໃນເລື່ອງຄວາມເປັນສ່ວນຕົວ?"
 
-#: src/web/clients/admin/elections.ml:626
+#: src/web/clients/admin/elections.ml:614
 msgid "No logo set."
 msgstr "ຍັງບໍ່ໄດ້ຕັ້ງໂລໂກ້."
 
@@ -953,15 +977,15 @@ msgstr "ຍັງບໍ່ໄດ້ຕັ້ງໂລໂກ້."
 msgid "Nothing to show here. Try going to the Status tab."
 msgstr "ບໍ່ມີຫຍັງສະແດງຢູ່ນີ້. ລອງໄປທີ່ແທັບ ສະຖານະ."
 
-#: src/web/clients/admin/elections.ml:1864
+#: src/web/clients/admin/elections.ml:1852
 msgid "Number of credentials left: %d."
 msgstr "ຈຳນວນສິດເຂົ້າໃຊ້ທີ່ຍັງເຫຼືອ: %d."
 
-#: src/web/clients/admin/questions.ml:453
+#: src/web/clients/admin/questions.ml:462
 msgid "Number of seats:"
 msgstr "ຈຳນວນທີ່ນັ່ງ:"
 
-#: src/web/clients/admin/elections.ml:985
+#: src/web/clients/admin/elections.ml:973
 msgid "Number of voters:"
 msgstr ""
 
@@ -991,11 +1015,11 @@ msgid "Once the election is open, you must check that they match with what is pu
 msgstr ""
 "ເມື່ອການເລືອກຕັ້ງເປີດແລ້ວ, ທ່ານຕ້ອງກວດສອບວ່າມັນກົງກັບສິ່ງທີ່ເຊີເວີເຜີຍແຜ່."
 
-#: src/web/clients/admin/elections.ml:2099
+#: src/web/clients/admin/elections.ml:2112
 msgid "Open"
 msgstr "ເປີດ"
 
-#: src/web/clients/admin/elections.ml:309
+#: src/web/clients/admin/elections.ml:297
 msgid "Open / Close"
 msgstr "ເປີດ / ປິດ"
 
@@ -1003,7 +1027,7 @@ msgstr "ເປີດ / ປິດ"
 msgid "Open the link and follow the instructions."
 msgstr "ເປີດລິ້ງ ແລະ ປະຕິບັດຕາມຄຳແນະນຳ."
 
-#: src/web/clients/admin/elections.ml:1302
+#: src/web/clients/admin/elections.ml:1290
 msgid "Open: "
 msgstr "ເປີດ: "
 
@@ -1011,7 +1035,7 @@ msgstr "ເປີດ: "
 msgid "Operator interface:"
 msgstr "ອິນເຕີເຟດຜູ້ຄວບຄຸມ:"
 
-#: src/web/clients/admin/elections.ml:2018
+#: src/web/clients/admin/elections.ml:2031
 msgid "Other authentication modes:"
 msgstr "ໂໝດການຢືນຢັນຕົວຕົນອື່ນໆ:"
 
@@ -1023,7 +1047,7 @@ msgstr "ການຖອດລະຫັດບາງສ່ວນ"
 msgid "Partial decryption submission failed unexpectedly!"
 msgstr "ການສົ່ງການຖອດລະຫັດບາງສ່ວນລົ້ມເຫຼວຢ່າງບໍ່ຄາດຄິດ!"
 
-#: src/web/clients/admin/elections.ml:1986
+#: src/web/clients/admin/elections.ml:1999
 msgid "Password sent by e-mail when voting (a short password, renewed for each vote)"
 msgstr ""
 "ລະຫັດຜ່ານຖືກສົ່ງຜ່ານອີເມວໃນເວລາລົງຄະແນນສຽງ (ລະຫັດຜ່ານສັ້ນ, ປ່ຽນໃໝ່ທຸກໆຄັ້ງທີ່ລົງຄະແນນສຽງ)"
@@ -1040,7 +1064,7 @@ msgstr "ກະລຸນາເລືອກລະຫັດຜ່ານ: "
 msgid "Please choose a username: "
 msgstr "ກະລຸນາເລືອກຊື່ຜູ້ໃຊ້: "
 
-#: src/web/clients/admin/elections.ml:1839
+#: src/web/clients/admin/elections.ml:1827
 msgid "Please download "
 msgstr "ກະລຸນາດາວໂຫຼດ "
 
@@ -1053,7 +1077,7 @@ msgstr "ກະລຸນາປ້ອນ "
 msgid "Please enter the code here:"
 msgstr "ກະລຸນາປ້ອນລະຫັດໃສ່ນີ້:"
 
-#: src/web/clients/admin/elections.ml:1095
+#: src/web/clients/admin/elections.ml:1083
 msgid "Please enter the identities of voters to add, one per line (max %s)."
 msgstr "ກະລຸນາປ້ອນຕົວຕົນຂອງຜູ້ລົງຄະແນນສຽງທີ່ຈະເພີ່ມ, ໜຶ່ງຄົນຕໍ່ແຖວ (ສູງສຸດ %s)."
 
@@ -1061,7 +1085,7 @@ msgstr "ກະລຸນາປ້ອນຕົວຕົນຂອງຜູ້ລົ
 msgid "Please enter the verification code received by e-mail:"
 msgstr "ກະລຸນາປ້ອນລະຫັດຢືນຢັນທີ່ໄດ້ຮັບຜ່ານອີເມວ:"
 
-#: src/web/clients/admin/elections.ml:1902
+#: src/web/clients/admin/elections.ml:1890
 msgid "Please fill-in the voter list first."
 msgstr "ກະລຸນາຕື່ມລາຍຊື່ຜູ້ລົງຄະແນນສຽງກ່ອນ."
 
@@ -1081,7 +1105,7 @@ msgstr "ກະລຸນາລໍຖ້າ…"
 msgid "Please wait… "
 msgstr "ກະລຸນາລໍຖ້າ… "
 
-#: src/web/clients/admin/elections.ml:481
+#: src/web/clients/admin/elections.ml:469
 msgid "Poll"
 msgstr "ການຢັ່ງຫາງສຽງ"
 
@@ -1089,11 +1113,11 @@ msgstr "ການຢັ່ງຫາງສຽງ"
 msgid "Powered by "
 msgstr "ຂັບເຄື່ອນໂດຍ "
 
-#: src/web/clients/admin/elections.ml:282
+#: src/web/clients/admin/elections.ml:270
 msgid "Preview"
 msgstr "ເບິ່ງຕົວຢ່າງ"
 
-#: src/web/clients/admin/questions.ml:1035
+#: src/web/clients/admin/questions.ml:1044
 msgid "Preview voter's interface"
 msgstr "ເບິ່ງຕົວຢ່າງອິນເຕີເຟດຂອງຜູ້ລົງຄະແນນສຽງ"
 
@@ -1121,11 +1145,11 @@ msgid "Proceed to next step? This will freeze the list of trustees."
 msgstr ""
 "ດຳເນີນການຂັ້ນຕອນຕໍ່ໄປບໍ? ນີ້ຈະເຮັດໃຫ້ລາຍຊື່ຜູ້ຮັກສາລະຫັດຖືກຄົງທີ່ (ບໍ່ສາມາດແກ້ໄຂໄດ້)."
 
-#: src/web/clients/admin/questions.ml:907
+#: src/web/clients/admin/questions.ml:916
 msgid "Proposed answers:"
 msgstr "ຄຳຕອບທີ່ສະເໜີ:"
 
-#: src/web/clients/admin/questions.ml:609
+#: src/web/clients/admin/questions.ml:618
 msgid "Proposed grades:"
 msgstr "ເກຣດທີ່ສະເໜີ:"
 
@@ -1133,48 +1157,52 @@ msgstr "ເກຣດທີ່ສະເໜີ:"
 msgid "Public credentials:"
 msgstr "ຂໍ້ມູນປະຈຳຕົວສາທາລະນະ:"
 
-#: src/web/clients/trustee/generate.ml:145
+#: src/web/clients/trustee/generate.ml:143
 msgid "Public key registration failed! Please refresh and/or restart from the beginning."
 msgstr ""
 "ການລົງທະບຽນຄີສາທາລະນະທົ່ວໄປລົ້ມເຫຼວ! ກະລຸນາໂຫຼດຄືນໃໝ່ ແລະ/ຫຼື ເລີ່ມຕົ້ນໃໝ່ແຕ່ຕົ້ນ."
 
-#: src/web/clients/trustee/generate.ml:135
+#: src/web/clients/trustee/generate.ml:133
 msgid "Public key registration succeeded!"
 msgstr "ການລົງທະບຽນຄີສາທາລະນະສຳເລັດແລ້ວ!"
 
-#: src/web/clients/admin/elections.ml:1529
+#: src/web/clients/admin/elections.ml:1517
 msgid "Public name of the administrator:"
 msgstr "ຊື່ສາທາລະນະຂອງຜູ້ບໍລິຫານ:"
 
-#: src/web/clients/admin/elections.ml:1522
+#: src/web/clients/admin/elections.ml:1510
 msgid "Public name of the administrator: "
 msgstr "ຊື່ສາທາລະນະຂອງຜູ້ບໍລິຫານ: "
 
-#: src/web/clients/admin/elections.ml:1324
+#: src/web/clients/admin/elections.ml:1312
 msgid "Publish: "
 msgstr "ເຜີຍແຜ່: "
 
-#: src/web/clients/admin/questions.ml:896
+#: src/web/clients/admin/questions.ml:905
 msgid "Question "
 msgstr "ຄຳຖາມ "
 
-#: src/web/clients/admin/questions.ml:277
+#: src/web/clients/admin/questions.ml:286
 msgid "Question #%d has too many choices, voting will fail!"
 msgstr "ຄຳຖາມທີ #%d ມີຕົວເລືອກຫຼາຍເກີນໄປ, ການລົງຄະແນນສຽງຈະລົ້ມເຫຼວ!"
 
-#: src/web/clients/admin/elections.ml:159
+#: src/web/clients/admin/questions.ml:57
+msgid "Question?"
+msgstr ""
+
+#: src/web/clients/admin/elections.ml:147
 msgid "Questions"
 msgstr "ຄຳຖາມ"
 
-#: src/web/clients/admin/questions.ml:1048
+#: src/web/clients/admin/questions.ml:1057
 msgid "Questions:"
 msgstr "ຄຳຖາມ:"
 
-#: src/web/clients/admin/questions.ml:1069
+#: src/web/clients/admin/questions.ml:1078
 msgid "Questions (non editable):"
 msgstr "ຄຳຖາມ (ບໍ່ສາມາດແກ້ໄຂໄດ້):"
 
-#: src/web/clients/admin/elections.ml:2083
+#: src/web/clients/admin/elections.ml:2096
 msgid "Ready to create:"
 msgstr "ພ້ອມທີ່ຈະສ້າງ:"
 
@@ -1216,11 +1244,11 @@ msgstr "ລ້າງຂໍ້ມູນ ແລະ ເລີ່ມຕົ້ນໃ�
 msgid "Restricted mode"
 msgstr "ໂໝດຈຳກັດ"
 
-#: src/web/clients/admin/elections.ml:2250 src/web/clients/admin/elections.ml:283
+#: src/web/clients/admin/elections.ml:2263 src/web/clients/admin/elections.ml:271
 msgid "Results page"
 msgstr "ໜ້າຜົນການເລືອກຕັ້ງ"
 
-#: src/web/clients/admin/elections.ml:1403
+#: src/web/clients/admin/elections.ml:1391
 msgid "Right to left"
 msgstr "ຂວາຫາຊ້າຍ"
 
@@ -1228,7 +1256,7 @@ msgstr "ຂວາຫາຊ້າຍ"
 msgid "Running or finished elections:"
 msgstr "ການເລືອກຕັ້ງທີ່ກຳລັງດຳເນີນຢູ່ ຫຼື ສິ້ນສຸດແລ້ວ:"
 
-#: src/web/clients/admin/questions.ml:519
+#: src/web/clients/admin/questions.ml:528
 msgid "STV method"
 msgstr "ວິທີການ STV"
 
@@ -1246,20 +1274,20 @@ msgstr ""
 msgid "Save the two fingerprints above."
 msgstr "ບັນທຶກທັງສອງລາຍນິ້ວມືດ້ານເທິງໄວ້."
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "Seal"
 msgstr "ປິດຜະນຶກ"
 
-#: src/web/clients/admin/elections.ml:2162
+#: src/web/clients/admin/elections.ml:2175
 msgid "Sealing"
 msgstr "ກຳລັງປິດຜະນຶກ"
 
-#: src/web/clients/admin/elections.ml:2168
+#: src/web/clients/admin/elections.ml:2181
 msgid "Sealing allows you to freeze some election properties such as automatic dates."
 msgstr ""
 "ການປິດຜະນຶກຊ່ວຍໃຫ້ທ່ານສາມາດຄົງທີ່ຄຸນສົມບັດບາງຢ່າງຂອງການເລືອກຕັ້ງ ເຊັ່ນ ວັນທີອັດຕະໂນມັດ."
 
-#: src/web/clients/admin/elections.ml:2173
+#: src/web/clients/admin/elections.ml:2186
 msgid "Sealing/unsealing operations are logged, and the log fingerprint is published on the election homepage for everyone (e.g. independent auditors) to see."
 msgstr ""
 "ການປະຕິບັດການປິດຜະນຶກ/ເປີດຜະນຶກຈະຖືກບັນທຶກໄວ້, ແລະ ລາຍນິ້ວມືຂອງບັນທຶກຈະຖືກເຜີຍແຜ່ໃນໜ້າທຳອິດຂອງການ"
@@ -1269,11 +1297,11 @@ msgstr ""
 msgid "Secret key:"
 msgstr "ຄີລັບ:"
 
-#: src/web/clients/admin/elections.ml:501
+#: src/web/clients/admin/elections.ml:489
 msgid "Security"
 msgstr "ຄວາມປອດໄພ"
 
-#: src/web/clients/admin/questions.ml:357
+#: src/web/clients/admin/questions.ml:366
 msgid "Select propositions"
 msgstr "ເລືອກຂໍ້ສະເໜີ"
 
@@ -1281,11 +1309,11 @@ msgstr "ເລືອກຂໍ້ສະເໜີ"
 msgid "Select this trustee"
 msgstr "ເລືອກຜູ້ຮັກສາລະຫັດຜູ້ນີ້"
 
-#: src/web/clients/admin/elections.ml:86
+#: src/web/clients/admin/elections.ml:1927
 msgid "Selecting CAS authentication requires setting a valid CAS server"
 msgstr "ການເລືອກການຢືນຢັນຕົວຕົນຜ່ານ CAS ຕ້ອງການການຕັ້ງຄ່າເຊີເວີ CAS ທີ່ຖືກຕ້ອງ"
 
-#: src/web/clients/admin/elections.ml:1677
+#: src/web/clients/admin/elections.ml:1665
 msgid "Send an e-mail to the credential authority"
 msgstr "ສົ່ງອີເມວຫາໜ່ວຍງານອອກຂໍ້ມູນປະຈຳຕົວ"
 
@@ -1293,11 +1321,11 @@ msgstr "ສົ່ງອີເມວຫາໜ່ວຍງານອອກຂໍ້
 msgid "Send link"
 msgstr "ສົ່ງລິ້ງ"
 
-#: src/web/clients/admin/elections.ml:631
+#: src/web/clients/admin/elections.ml:619
 msgid "Set a logo (.png, max. %d KB): "
 msgstr "ຕັ້ງຄ່າໂລໂກ້ (.png, ສູງສຸດ %d KB): "
 
-#: src/web/clients/admin/elections.ml:1721
+#: src/web/clients/admin/elections.ml:1709
 msgid "Set credential authority info"
 msgstr "ຕັ້ງຄ່າຂໍ້ມູນໜ່ວຍງານອອກຂໍ້ມູນປະຈຳຕົວ"
 
@@ -1305,11 +1333,11 @@ msgstr "ຕັ້ງຄ່າຂໍ້ມູນໜ່ວຍງານອອກຂ
 msgid "Setting board failed with code %d!"
 msgstr "ການຕັ້ງຄ່າຄະນະກຳມະການລົ້ມເຫຼວດ້ວຍລະຫັດ %d!"
 
-#: src/web/clients/admin/elections.ml:545 src/web/clients/admin/admin.ml:60
+#: src/web/clients/admin/elections.ml:533 src/web/clients/admin/admin.ml:60
 msgid "Setup: "
 msgstr "ການຕັ້ງຄ່າ: "
 
-#: src/web/clients/admin/elections.ml:1164
+#: src/web/clients/admin/elections.ml:1152
 msgid "Show only missing voters"
 msgstr "ສະແດງສະເພາະຜູ້ລົງຄະແນນສຽງທີ່ຍັງຕົກຄ້າງ"
 
@@ -1329,7 +1357,7 @@ msgstr "ຂ້າມ"
 msgid "Skip all remaining trustees"
 msgstr "ຂ້າມຜູ້ຮັກສາລະຫັດທີ່ເຫຼືອທັງໝົດ"
 
-#: src/web/clients/admin/elections.ml:1377
+#: src/web/clients/admin/elections.ml:1365
 msgid "Some language in the list is not available"
 msgstr "ບາງພາສາໃນລາຍການແມ່ນບໍ່ພ້ອມໃຊ້ງານ"
 
@@ -1342,13 +1370,13 @@ msgid "Someone is trying to associate your e-mail address to an account on our B
 msgstr ""
 "ມີຄົນພະຍາຍາມເຊື່ອມໂຍງທີ່ຢູື່ອີເມວຂອງທ່ານກັບບັນຊີໃນເຊີເວີ Belenios ຂອງພວກເຮົາ."
 
-#: src/web/clients/admin/elections.ml:2073
+#: src/web/clients/admin/elections.ml:2086
 msgid "Something is wrong with the configuration of voter authentication! Maybe an invalid CAS server was given?"
 msgstr ""
 "ມີບາງຢ່າງຜິດພາດກັບການຕັ້ງຄ່າການຢືນຢັນຕົວຕົນຂອງຜູ້ລົງຄະແນນສຽງ! ອາດຈະເປັນຍ້ອນການລະບຸເຊີເວີ CAS ບໍ່ຖືກ"
 "ຕ້ອງ?"
 
-#: src/web/clients/admin/questions.ml:358
+#: src/web/clients/admin/questions.ml:367
 msgid "Sort propositions"
 msgstr "ຈັດລຽງຂໍ້ສະເໜີ"
 
@@ -1357,7 +1385,7 @@ msgid "Specification"
 msgstr "ຂໍ້ມູນຈຳເພາະ"
 
 #: src/web/clients/admin/trustees_tab.ml:418
-#. src/web/clients/admin/elections.ml:403
+#. src/web/clients/admin/elections.ml:391
 msgid "Status"
 msgstr "ສະຖານະ"
 
@@ -1382,7 +1410,7 @@ msgstr "ສົ່ງຂໍ້ມູນປະຈຳຕົວສາທາລະນ
 msgid "Submit public credentials using the button below."
 msgstr "ສົ່ງຂໍ້ມູນປະຈຳຕົວສາທາລະນະໂດຍໃຊ້ປຸ່ມດ້ານລຸ່ມ."
 
-#: src/web/clients/trustee/generate.ml:125
+#: src/web/clients/trustee/generate.ml:123
 msgid "Submit public key"
 msgstr "ສົ່ງຄີສາທາລະນະ"
 
@@ -1402,7 +1430,7 @@ msgstr "ສຳເລັດຫຼືບໍ່?"
 msgid "Tallied elections"
 msgstr "ການເລືອກຕັ້ງທີ່ນັບຄະແນນແລ້ວ"
 
-#: src/web/clients/admin/elections.ml:395
+#: src/web/clients/admin/elections.ml:383
 msgid "Tally the election"
 msgstr "ນັບຄະແນນການເລືອກຕັ້ງ"
 
@@ -1434,7 +1462,7 @@ msgstr "ການສ້າງບັນຊີ "
 msgid "The account has been created."
 msgstr "ບັນຊີຖືກສ້າງຂຶ້ນແລ້ວ."
 
-#: src/web/clients/admin/elections.ml:2257
+#: src/web/clients/admin/elections.ml:2270
 msgid "The archive can be downloaded at: "
 msgstr "ສາມາດດາວໂຫຼດໄຟລ໌ເກັບມ້ຽນໄດ້ທີ່: "
 
@@ -1454,7 +1482,7 @@ msgstr "ການປ່ຽນແປງ "
 msgid "The election administrator"
 msgstr "ຜູ້ບໍລິຫານການເລືອກຕັ້ງ"
 
-#: src/web/clients/admin/elections.ml:2136
+#: src/web/clients/admin/elections.ml:2149
 msgid "The election is not sealed."
 msgstr "ການເລືອກຕັ້ງບໍ່ໄດ້ຖືກປິດຜະນຶກ."
 
@@ -1462,7 +1490,7 @@ msgstr "ການເລືອກຕັ້ງບໍ່ໄດ້ຖືກປິດ
 msgid "The election result is already published!"
 msgstr "ຜົນການເລືອກຕັ້ງຖືກເຜີຍແຜ່ແລ້ວ!"
 
-#: src/web/clients/admin/elections.ml:613
+#: src/web/clients/admin/elections.ml:601
 msgid "The file is too large! It must be < %d KB."
 msgstr "ໄຟລ໌ໃຫຍ່ເກີນໄປ! ມັນຕ້ອງມີຂະໜາດໜ້ອຍກວ່າ %d KB."
 
@@ -1478,7 +1506,7 @@ msgstr "ລາຍນິ້ວມືຂອງການສັບປ່ຽນຂອ
 msgid "The link to the election will be:"
 msgstr "ລິ້ງໄປຫາການເລືອກຕັ້ງຈະແມ່ນ:"
 
-#: src/web/clients/admin/questions.ml:268
+#: src/web/clients/admin/questions.ml:277
 msgid "The min of question #%d is greater than its max, voting will be impossible!"
 msgstr ""
 "ຄ່າຕ່ຳສຸດຂອງຄຳຖາມ #%d ແມ່ນຫຼາຍກວ່າຄ່າສູງສຸດ, ການລົງຄະແນນສຽງຈະບໍ່ສາມາດເຮັດໄດ້!"
@@ -1512,11 +1540,11 @@ msgstr "ເຊີເວີແມ່ນໜຶ່ງໃນຜູ້ຮັກສາ
 msgid "The shuffle has been successfully applied!"
 msgstr "ການສັບປ່ຽນຖືກນຳໃຊ້ຢ່າງສຳເລັດແລ້ວ!"
 
-#: src/web/clients/admin/elections.ml:2231
+#: src/web/clients/admin/elections.ml:2244
 msgid "The tally for this election has started."
 msgstr "ການນັບຄະແນນສຳລັບການເລືອກຕັ້ງນີ້ໄດ້ເລີ່ມຂຶ້ນແລ້ວ."
 
-#: src/web/clients/admin/elections.ml:1604
+#: src/web/clients/admin/elections.ml:1592
 msgid "The voter list is empty!"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງຫວ່າງເປົ່າ!"
 
@@ -1525,11 +1553,11 @@ msgid "There has been a request to change the password of your account on our Be
 msgstr ""
 "ມີການຮ້ອງຂໍເພື່ອປ່ຽນລະຫັດຜ່ານຂອງບັນຊີຂອງທ່ານໃນເຊີເວີ Belenios ຂອງພວກເຮົາ."
 
-#: src/web/clients/admin/elections.ml:783 src/web/clients/admin/elections.ml:753
+#: src/web/clients/admin/elections.ml:771 src/web/clients/admin/elections.ml:741
 msgid "There is an error in the voter list! (%s)"
 msgstr "ມີຂໍ້ຜິດພາດໃນລາຍຊື່ຜູ້ລົງຄະແນນສຽງ! (%s)"
 
-#: src/web/clients/admin/elections.ml:758
+#: src/web/clients/admin/elections.ml:746
 msgid "There is an unexpected syntax error in the voter list!"
 msgstr "ມີຂໍ້ຜິດພາດທາງໄວຍາກອນທີ່ບໍ່ຄາດຄິດໃນລາຍຊື່ຜູ້ລົງຄະແນນສຽງ!"
 
@@ -1545,7 +1573,7 @@ msgstr "ບໍ່ມີຄະນະກຳມະການການເລືອກ
 msgid "This account does not exist"
 msgstr "ບັນຊີນີ້ບໍ່ມີຢູ່"
 
-#: src/web/clients/admin/elections.ml:1519
+#: src/web/clients/admin/elections.ml:1507
 msgid "This contact will be added to e-mails sent to the voters."
 msgstr "ຜູ້ຕິດຕໍ່ນີ້ຈະຖືກເພີ່ມເຂົ້າໃນອີເມວທີ່ສົ່ງໃຫ້ຜູ້ລົງຄະແນນສຽງ."
 
@@ -1553,43 +1581,43 @@ msgstr "ຜູ້ຕິດຕໍ່ນີ້ຈະຖືກເພີ່ມເຂ
 msgid "This e-mail address is invalid!"
 msgstr "ທີ່ຢູື່ອີເມວນີ້ບໍ່ຖືກຕ້ອງ!"
 
-#: src/web/clients/admin/elections.ml:2239
+#: src/web/clients/admin/elections.ml:2252
 msgid "This election has been tallied"
 msgstr "ການເລືອກຕັ້ງນີ້ໄດ້ຖືກນັບຄະແນນແລ້ວ"
 
-#: src/web/clients/admin/elections.ml:2225
+#: src/web/clients/admin/elections.ml:2238
 msgid "This election is a draft."
 msgstr "ການເລືອກຕັ້ງນີ້ແມ່ນສະບັບຮ່າງ."
 
-#: src/web/clients/admin/elections.ml:2240
+#: src/web/clients/admin/elections.ml:2253
 msgid "This election is archived"
 msgstr "ການເລືອກຕັ້ງນີ້ຖືກເກັບມ້ຽນແລ້ວ"
 
-#: src/web/clients/admin/elections.ml:2235
+#: src/web/clients/admin/elections.ml:2248
 msgid "This election is in shuffling phase."
 msgstr "ການເລືອກຕັ້ງນີ້ຢູ່ໃນຂັ້ນຕອນການສັບປ່ຽນ."
 
-#: src/web/clients/admin/elections.ml:2227
+#: src/web/clients/admin/elections.ml:2240
 msgid "This election is running."
 msgstr "ການເລືອກຕັ້ງນີ້ກຳລັງດຳເນີນຢູ່."
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "This election is sealed."
 msgstr "ການເລືອກຕັ້ງນີ້ຖືກປິດຜະນຶກແລ້ວ."
 
-#: src/web/clients/admin/elections.ml:2199
+#: src/web/clients/admin/elections.ml:2212
 msgid "This election will be automatically archived after %s."
 msgstr "ການເລືອກຕັ້ງນີ້ຈະຖືກເກັບມ້ຽນໂດຍອັດຕະໂນມັດຫຼັງຈາກ %s."
 
-#: src/web/clients/admin/elections.ml:2213
+#: src/web/clients/admin/elections.ml:2226
 msgid "This election will be automatically deleted after %s."
 msgstr "ການເລືອກຕັ້ງນີ້ຈະຖືກລຶບໂດຍອັດຕະໂນມັດຫຼັງຈາກ %s."
 
-#: src/web/clients/admin/elections.ml:1467
+#: src/web/clients/admin/elections.ml:1455
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
 msgstr "ນີ້ແມ່ນລາຍຊື່ພາສາທີ່ແຍກດ້ວຍຍະຫວ່າງທີ່ຈະຖືກນຳໃຊ້ໃນອີເມວທີ່ສົ່ງໂດຍເຊີເວີ."
 
-#: src/web/clients/admin/elections.ml:1443
+#: src/web/clients/admin/elections.ml:1431
 msgid "This is the language of election title, description and questions."
 msgstr "ນີ້ແມ່ນພາສາຂອງຫົວຂໍ້ການເລືອກຕັ້ງ, ຄຳອະທິບາຍ ແລະ ຄຳຖາມ."
 
@@ -1597,7 +1625,7 @@ msgstr "ນີ້ແມ່ນພາສາຂອງຫົວຂໍ້ການເ
 msgid "This list must be the one approved by the election commission."
 msgstr "ລາຍຊື່ນີ້ຕ້ອງແມ່ນລາຍຊື່ທີ່ໄດ້ຮັບການອະນຸມັດຈາກຄະນະກຳມະການການເລືອກຕັ້ງ."
 
-#: src/web/clients/admin/elections.ml:1524
+#: src/web/clients/admin/elections.ml:1512
 msgid "This name will be published on the election result page."
 msgstr "ຊື່ນີ້ຈະຖືກເຜີຍແຜ່ໃນໜ້າຜົນການເລືອກຕັ້ງ."
 
@@ -1609,11 +1637,11 @@ msgstr "ການລົງຄະແນນສຽງນີ້ຈະປ່ຽນແ
 msgid "Threshold mode"
 msgstr "ໂໝດກຳນົດເກນ (Threshold)"
 
-#: src/web/clients/admin/elections.ml:142
+#: src/web/clients/admin/elections.ml:130
 msgid "Title"
 msgstr "ຫົວຂໍ້"
 
-#: src/web/clients/admin/elections.ml:703 src/web/clients/admin/elections.ml:686
+#: src/web/clients/admin/elections.ml:691 src/web/clients/admin/elections.ml:674
 msgid "Title:"
 msgstr "ຫົວຂໍ້:"
 
@@ -1640,11 +1668,11 @@ msgstr ""
 "ມີຂໍ້ຜິດພາດຫຼາຍເກີນໄປໃນຂະນະທີ່ກຳລັງຊິງໂຄໄນກັບເຊີເວີ! ສະຖານະອາດຈະບໍ່ສອດຄ່ອງກັນ. ທ່ານຄວນໂຫຼດໜ້າຄືນໃໝ່"
 "ດຽວນີ້."
 
-#: src/web/clients/admin/questions.ml:1007
+#: src/web/clients/admin/questions.ml:1016
 msgid "Total complexity:"
 msgstr "ຄວາມຊັບຊ້ອນທັງໝົດ:"
 
-#: src/web/clients/admin/elections.ml:997
+#: src/web/clients/admin/elections.ml:985
 msgid "Total weight:"
 msgstr ""
 
@@ -1692,7 +1720,7 @@ msgstr "ຊື່ສາທາລະນະຂອງຜູ້ຮັກສາລະ
 msgid "Trustee's public name "
 msgstr "ຊື່ສາທາລະນະຂອງຜູ້ຮັກສາລະຫັດ "
 
-#: src/web/clients/admin/questions.ml:900
+#: src/web/clients/admin/questions.ml:909
 msgid "Type of answer:"
 msgstr "ປະເພດຂອງຄຳຕອບ:"
 
@@ -1709,15 +1737,15 @@ msgstr "ສະຖານະທີ່ບໍ່ຮູ້ຈັກ!"
 msgid "Unknown uuid"
 msgstr "uuid ທີ່ບໍ່ຮູ້ຈັກ"
 
-#: src/web/clients/admin/elections.ml:2135
+#: src/web/clients/admin/elections.ml:2148
 msgid "Unseal"
 msgstr "ເປີດຜະນຶກ"
 
-#: src/web/clients/admin/elections.ml:920
+#: src/web/clients/admin/elections.ml:908
 msgid "Upload voter file"
 msgstr "ອັບໂຫຼດໄຟລ໌ຜູ້ລົງຄະແນນສຽງ"
 
-#: src/web/clients/admin/elections.ml:1698
+#: src/web/clients/admin/elections.ml:1686
 msgid "Use an external server"
 msgstr "ໃຊ້ເຊີເວີພາຍນອກ"
 
@@ -1733,37 +1761,37 @@ msgstr "ຢືນຢັນຄະນະກຳມະການ"
 msgid "Variation kind"
 msgstr "ປະເພດການປ່ຽນແປງ"
 
-#: src/web/clients/admin/elections.ml:1193
+#: src/web/clients/admin/elections.ml:1181
 msgid "View voter list"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1156 src/web/clients/admin/elections.ml:175
+#: src/web/clients/admin/elections.ml:1144 src/web/clients/admin/elections.ml:163
 msgid "Voter list"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງ"
 
-#: src/web/clients/admin/elections.ml:1062
+#: src/web/clients/admin/elections.ml:1050
 msgid "Voter list (not editable):"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງ (ບໍ່ສາມາດແກ້ໄຂໄດ້):"
 
 #: src/web/clients/credauth/generate.ml:197
-#. src/web/clients/admin/elections.ml:1063
+#. src/web/clients/admin/elections.ml:1051
 msgid "Voter list:"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງ:"
 
-#: src/web/clients/admin/elections.ml:1186
+#: src/web/clients/admin/elections.ml:1174
 msgid "Voter list (not editable):"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງ (ບໍ່ສາມາດແກ້ໄຂໄດ້):"
 
-#: src/web/clients/admin/elections.ml:274
+#: src/web/clients/admin/elections.ml:262
 msgid "Voter's authentication"
 msgstr "ການຢືນຢັນຕົວຕົນຂອງຜູ້ລົງຄະແນນສຽງ"
 
-#: src/web/clients/admin/elections.ml:2022
-#. src/web/clients/admin/elections.ml:1914
+#: src/web/clients/admin/elections.ml:2035
+#. src/web/clients/admin/elections.ml:1902
 msgid "Voter's authentication:"
 msgstr "ການຢືນຢັນຕົວຕົນຂອງຜູ້ລົງຄະແນນສຽງ:"
 
-#: src/web/clients/admin/elections.ml:1151
+#: src/web/clients/admin/elections.ml:1139
 msgid "Voting records"
 msgstr "ບັນທຶກການລົງຄະແນນສຽງ"
 
@@ -1777,7 +1805,7 @@ msgstr "ກຳລັງລໍຖ້າຜູ້ບໍລິຫານການເ
 msgid "Waiting for the other trustees..."
 msgstr "ກຳລັງລໍຖ້າຜູ້ຮັກສາລະຫັດຄົນອື່ນໆ..."
 
-#: src/web/clients/admin/elections.ml:883
+#: src/web/clients/admin/elections.ml:871
 msgid "Warning, this action is irreversible"
 msgstr "ຄຳເຕືອນ, ການປະຕິບັດນີ້ບໍ່ສາມາດຍ້ອນກັບໄດ້"
 
@@ -1785,9 +1813,13 @@ msgstr "ຄຳເຕືອນ, ການປະຕິບັດນີ້ບໍ່�
 msgid "Warning, this will delete the current list of trustees"
 msgstr "ຄຳເຕືອນ, ສິ່ງນີ້ຈະລຶບລາຍຊື່ຜູ້ຮັກສາລະຫັດປະຈຸບັນ"
 
-#: src/web/clients/admin/elections.ml:1068
+#: src/web/clients/admin/elections.ml:1056
 msgid "Warning:"
 msgstr "ຄຳເຕືອນ:"
+
+#: src/web/clients/admin/elections.ml:1933
+msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
+msgstr ""
 
 #: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
@@ -1796,18 +1828,18 @@ msgid "Warning: this code is valid for 15 minutes, and previous codes sent to th
 msgstr ""
 "ຄຳເຕືອນ: ລະຫັດນີ້ມີອາຍຸ 15 ນາທີ, ແລະ ລະຫັດກ່ອນໜ້ານີ້ທີ່ສົ່ງຫາທີ່ຢູ່ນີ້ຈະບໍ່ສາມາດໃຊ້ໄດ້ອີກຕໍ່ໄປ."
 
-#: src/web/clients/admin/elections.ml:2084
+#: src/web/clients/admin/elections.ml:2097
 msgid "Warning: this is irreversible!"
 msgstr "ຄຳເຕືອນ: ສິ່ງນີ້ບໍ່ສາມາດຍ້ອນກັບໄດ້!"
 
-#: src/web/clients/admin/elections.ml:1746
-#. src/web/clients/admin/elections.ml:1681
-#. src/web/clients/admin/elections.ml:1615
+#: src/web/clients/admin/elections.ml:1734
+#. src/web/clients/admin/elections.ml:1669
+#. src/web/clients/admin/elections.ml:1603
 msgid "Warning: this will freeze the voter list!"
 msgstr ""
 "ຄຳເຕືອນ: ສິ່ງນີ້ຈະເຮັດໃຫ້ລາຍຊື່ຜູ້ລົງຄະແນນສຽງຖືກຄົງທີ່ (ບໍ່ສາມາດແກ້ໄຂໄດ້)!"
 
-#: src/web/clients/admin/elections.ml:813
+#: src/web/clients/admin/elections.ml:801
 msgid "Weight"
 msgstr "ນ້ຳໜັກ"
 
@@ -1905,7 +1937,7 @@ msgstr "ທ່ານຈະໃຊ້ມັນເພື່ອຖອດລະຫັ
 msgid "You will use it to send credentials to voters."
 msgstr "ທ່ານຈະໃຊ້ມັນເພື່ອສົ່ງຂໍ້ມູນປະຈຳຕົວໃຫ້ຜູ້ລົງຄະແນນສຽງ."
 
-#: src/web/clients/admin/elections.ml:1077
+#: src/web/clients/admin/elections.ml:1065
 msgid "You won't be able to change the e-mail addresses once the credentials are created. Voters with invalid e-mail addresses won't be able to vote."
 msgstr ""
 "ທ່ານຈະບໍ່ສາມາດປ່ຽນທີ່ຢູື່ອີເມວໄດ້ເມື່ອຂໍ້ມູນປະຈຳຕົວຖືກສ້າງຂຶ້ນແລ້ວ. ຜູ້ລົງຄະແນນສຽງທີ່ມີທີ່ຢູື່ອີເມວບໍ່ຖືກຕ້ອງຈະບໍ່ສາມ"
@@ -1975,7 +2007,7 @@ msgstr "ໃນຖານະຜູ້ລົງຄະແນນສຽງສຳລັ
 msgid "as an administrator."
 msgstr "ໃນຖານະຜູ້ບໍລິຫານ."
 
-#: src/web/clients/admin/elections.ml:775
+#: src/web/clients/admin/elections.ml:763
 msgid "bad voter: %s"
 msgstr "ຜູ້ລົງຄະແນນສຽງທີ່ບໍ່ຖືກຕ້ອງ: %s"
 
@@ -1991,11 +2023,11 @@ msgstr "ຕິດຕໍ່ພວກເຮົາ"
 msgid "done"
 msgstr "ສຳເລັດແລ້ວ"
 
-#: src/web/clients/admin/elections.ml:773
+#: src/web/clients/admin/elections.ml:761
 msgid "duplicate voter: %s"
 msgstr "ຜູ້ລົງຄະແນນສຽງຊ້ຳກັນ: %s"
 
-#: src/web/clients/admin/elections.ml:857
+#: src/web/clients/admin/elections.ml:845
 msgid "empty list"
 msgstr "ລາຍການຫວ່າງເປົ່າ"
 
@@ -2004,15 +2036,15 @@ msgstr "ລາຍການຫວ່າງເປົ່າ"
 msgid "failed"
 msgstr "ລົ້ມເຫຼວ"
 
-#: src/web/clients/admin/elections.ml:1135
+#: src/web/clients/admin/elections.ml:1123
 msgid "from a file: "
 msgstr "ຈາກໄຟລ໌: "
 
-#: src/web/clients/admin/elections.ml:898
+#: src/web/clients/admin/elections.ml:886
 msgid "from another election"
 msgstr "ຈາກການເລືອກຕັ້ງອື່ນ"
 
-#: src/web/clients/admin/elections.ml:751
+#: src/web/clients/admin/elections.ml:739
 msgid "invalid identity: %s"
 msgstr "ຕົວຕົນບໍ່ຖືກຕ້ອງ: %s"
 
@@ -2028,7 +2060,7 @@ msgstr "ຈາກທັງໝົດ "
 msgid "private credentials"
 msgstr "ຂໍ້ມູນປະຈຳຕົວສ່ວນຕົວ"
 
-#: src/web/clients/trustee/generate.ml:160
+#: src/web/clients/trustee/generate.ml:158
 msgid "private_key"
 msgstr "ຄີສ່ວນຕົວ"
 
@@ -2069,7 +2101,7 @@ msgstr "ລະຫັດຜ່ານອ່ອນເກີນໄປ (%s)"
 msgid "the password starts or ends with a space"
 msgstr "ລະຫັດຜ່ານຂຶ້ນຕົ້ນ ຫຼື ລົງທ້າຍດ້ວຍຍະຫວ່າງ"
 
-#: src/web/clients/admin/elections.ml:1834
+#: src/web/clients/admin/elections.ml:1822
 msgid "the private parts of the credentials"
 msgstr "ສ່ວນສ່ວນຕົວຂອງຂໍ້ມູນປະຈຳຕົວ"
 
@@ -2098,15 +2130,15 @@ msgstr "ມີຂໍ້ຜິດພາດໃນຖານຂໍ້ມູນ"
 msgid "to access:"
 msgstr "ເພື່ອເຂົ້າເຖິງ:"
 
-#: src/web/clients/admin/elections.ml:778
+#: src/web/clients/admin/elections.ml:766
 msgid "total weight too big: %s/%s"
 msgstr "ນ້ຳໜັກທັງໝົດຫຼາຍເກີນໄປ: %s/%s"
 
-#: src/web/clients/admin/elections.ml:874
+#: src/web/clients/admin/elections.ml:862
 msgid "typical use"
 msgstr "ການນຳໃຊ້ທົ່ວໄປ"
 
-#: src/web/clients/admin/elections.ml:814
+#: src/web/clients/admin/elections.ml:802
 msgid "voted?"
 msgstr "ລົງຄະແນນສຽງແລ້ວບໍ?"
 
@@ -2114,11 +2146,11 @@ msgstr "ລົງຄະແນນສຽງແລ້ວບໍ?"
 msgid "voter list"
 msgstr "ລາຍຊື່ຜູ້ລົງຄະແນນສຽງ"
 
-#: src/web/clients/admin/elections.ml:876
+#: src/web/clients/admin/elections.ml:864
 msgid "when a login is needed, e.g. CAS"
 msgstr "ເມື່ອຕ້ອງການການເຂົ້າສູ່ລະບົບ, ເຊັ່ນ CAS"
 
-#: src/web/clients/admin/elections.ml:878
+#: src/web/clients/admin/elections.ml:866
 msgid "when some voters have several votes"
 msgstr "ເມື່ອຜູ້ລົງຄະແນນສຽງບາງຄົນມີຫຼາຍຄະແນນ"
 
@@ -2126,7 +2158,7 @@ msgstr "ເມື່ອຜູ້ລົງຄະແນນສຽງບາງຄົ
 msgid "yes"
 msgstr "ແມ່ນ"
 
-#: src/web/clients/admin/elections.ml:1071
+#: src/web/clients/admin/elections.ml:1059
 msgid "you have to make sure that the e-mail addresses are valid."
 msgstr "ທ່ານຕ້ອງແນ່ໃຈວ່າທີ່ຢູື່ອີເມວຖືກຕ້ອງ."
 
