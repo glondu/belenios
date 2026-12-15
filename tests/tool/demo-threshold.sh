@@ -51,12 +51,12 @@ done
 for i in $(seq $trustees); do cat $(cat $i.trustee).cert; done > certs.jsons
 ttkeygen --certs certs.jsons --step 2
 for i in $(seq $trustees); do
-    ttkeygen --certs certs.jsons --key $(cat $i.trustee).key --step 3
+    ttkeygen --certs certs.jsons --key $(cat $i.trustee).privkey --step 3
 done > polynomials.jsons
 ttkeygen --certs certs.jsons --step 4 --polynomials polynomials.jsons
 for i in $(seq $trustees); do
     id=$(cat $i.trustee)
-    ttkeygen --certs certs.jsons --key $id.key --step 5 < $id.vinput > $id.voutput
+    ttkeygen --certs certs.jsons --key $id.privkey --step 5 < $id.vinput > $id.voutput
 done
 for i in $(seq $trustees); do
     cat $(cat $i.trustee).voutput
@@ -128,14 +128,15 @@ header "Perform decryption (threshold)"
 
 for i in $(seq $threshold); do
     id=$(cat $i.trustee)
-    belenios-tool election decrypt-threshold --key $id.key --decryption-key $id.dkey --trustee-id $(( $i + 1 )) | belenios-tool archive add-event --type=PartialDecryption
+    belenios-tool election decrypt-threshold --key $id.privkey --decryption-key $id.dkey --trustee-id $(( $i + 1 )) | belenios-tool archive add-event --type=PartialDecryption
     echo >&2
 done
 
 header "Perform decryption (mandatory)"
 
-for u in *.privkey; do
-    belenios-tool election decrypt --privkey $u --trustee-id 1 | belenios-tool archive add-event --type=PartialDecryption
+# (only the mandatory key has a .pubkey file)
+for u in *.pubkey; do
+    belenios-tool election decrypt --privkey ${u%.pubkey}.privkey --trustee-id 1 | belenios-tool archive add-event --type=PartialDecryption
     echo >&2
 done
 
@@ -148,7 +149,7 @@ tdir="$DIR/unneeded-pd"
 mkdir "$tdir"
 cp $UUID.bel "$tdir"
 id=$(cat 3.trustee)
-belenios-tool election decrypt-threshold --dir "$tdir" --key $id.key --decryption-key $id.dkey --trustee-id 4 | {
+belenios-tool election decrypt-threshold --dir "$tdir" --key $id.privkey --decryption-key $id.dkey --trustee-id 4 | {
     IFS= read -r pd
     pd="$(echo "$pd" | jq --compact-output '.signature.response = "1"')"
     echo "$pd"

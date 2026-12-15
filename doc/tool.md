@@ -89,13 +89,22 @@ Trustee's guide
 
 To generate a keypair, run:
 
-    belenios-tool setup generate-trustee-key
+    belenios-tool setup generate-trustee-key --group GROUP
 
-It will generate two files, `XXXXXXXX.public` and `XXXXXXXX.private`,
-containing respectively the public and the private key. Send the
-public key file to the server administrator, and keep the private key
-with extreme care. When the election is open, you must check that
-your public key is present in the published `trustees.json`.
+where `GROUP` is the group given by the administrator. It will
+generate two files, `ID.pubkey` and `ID.privkey`, containing
+respectively the public and the private key, where `ID` is the
+fingerprint of the public key. Send the public key file to the server
+administrator, and keep the private key with extreme care.
+
+When the election is open, you must check that your public key has
+been published. Run:
+
+    belenios-tool election compute-checksums --url URL --uuid UUID
+
+where `URL` is the address of the server and `UUID` the identifier of
+the election, and check that `ID` is listed in `trustees_basic` (or
+`trustees_threshold` in threshold mode), next to your name.
 
 ### Partial decryption
 

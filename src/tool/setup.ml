@@ -59,12 +59,8 @@ module Tkeygen : CMDLINER_MODULE = struct
     let module KG = Trustees.MakeBasic (G) in
     let seed = generate_token 44 in
     let parameters = KG.make ?name seed in
-    let id =
-      String.sub
-        (sha256_hex (G.to_string parameters.cert.message.verification))
-        0 8
-      |> String.uppercase_ascii
-    in
+    (* the fingerprint of the verification key, as published by the server *)
+    let id = sha256_hex (G.to_string parameters.cert.message.verification) in
     let pub = !+[%desc_of_group: _ basic_parameters] parameters in
     Printf.printf "I: keypair %s has been generated\n%!" id;
     let pubkey = ("public key", id ^ ".pubkey", 0o444, pub) in
@@ -86,7 +82,7 @@ module Tkeygen : CMDLINER_MODULE = struct
           "This command is run by a trustee to generate a share of an election \
            key. Such a share consists of a private key and a public key with a \
            certificate. Generated files are stored in the current directory \
-           with a name that starts with $(i,ID), where $(i,ID) is a short \
+           with a name that starts with $(i,ID), where $(i,ID) is the \
            fingerprint of the public key. The private key is stored in \
            $(i,ID.privkey) and must be secured by the trustee. The public key \
            is stored in $(i,ID.pubkey) and must be sent to the election \
@@ -126,6 +122,10 @@ module Ttkeygen : CMDLINER_MODULE = struct
     let module P = Pki.Make (G) in
     let module C = Pki.MakeChannels (P) in
     let module T = Trustees.MakePedersen (C) in
+    (* the fingerprint of the verification key, as published by the server *)
+    let id_of_cert (cert : _ pedersen_cert) =
+      sha256_hex (G.to_string cert.message.verification)
+    in
     let get_certs () =
       let certs = get_mandatory_opt "--certs" certs in
       let* x = load_from_file !*[%desc_of_group: _ pedersen_cert] certs in
@@ -145,10 +145,7 @@ module Ttkeygen : CMDLINER_MODULE = struct
         let* context = get_context () in
         let index = get_index context in
         let key, cert = T.step1 { context; index } in
-        let id =
-          sha256_hex
-          @@ !+(cert_keys_d G.t_d (pedersen_context_d index_d)) cert.message
-        in
+        let id = id_of_cert cert in
         Printf.eprintf "I: certificate %s has been generated\n%!" id;
         let pub =
           ( "certificate",
@@ -156,7 +153,7 @@ module Ttkeygen : CMDLINER_MODULE = struct
             0o444,
             !+[%desc_of_group: _ pedersen_cert] cert )
         in
-        let prv = ("private key", id ^ ".key", 0o400, key) in
+        let prv = ("private key", id ^ ".privkey", 0o400, key) in
         let* () = save pub in
         let* () = save prv in
         Lwt_io.printl id
@@ -181,11 +178,7 @@ module Ttkeygen : CMDLINER_MODULE = struct
         assert (n = Array.length vinputs);
         let rec loop i =
           if i < n then
-            let id =
-              sha256_hex
-              @@ !+(cert_keys_d G.t_d (pedersen_context_d index_d))
-                   certs.(i).message
-            in
+            let id = id_of_cert certs.(i) in
             let fn = id ^ ".vinput" in
             let* () =
               let open Lwt_io in
@@ -221,11 +214,7 @@ module Ttkeygen : CMDLINER_MODULE = struct
         let tparams = T.step6 { context; certs } polynomials voutputs in
         let rec loop i =
           if i < n then
-            let id =
-              sha256_hex
-              @@ !+(cert_keys_d G.t_d (pedersen_context_d index_d))
-                   certs.(i).message
-            in
+            let id = id_of_cert certs.(i) in
             let fn = id ^ ".dkey" in
             let* () =
               let open Lwt_io in
