@@ -46,8 +46,13 @@ let read_full file =
 (* forward declaration of the main function *)
 let update_election_main = ref (fun () -> assert false)
 
-(* FIXME: put a proper regex, here *)
-let is_valid_url s = s <> ""
+(* The server appends paths such as /login to the address of CAS servers *)
+let check_cas_server s =
+  match Url.url_of_string s with
+  | Some ((Http u | Https u) as url)
+    when u.hu_host <> "" && u.hu_arguments = [] && u.hu_fragment = "" -> (
+      match url with Https _ -> `Secure | _ -> `Insecure)
+  | _ | (exception _) -> `Invalid
 
 (* Ready means that it can be created. *)
 let is_ready () =
@@ -75,34 +80,17 @@ let nb_shufflers () =
   | Some x -> Lwt.return @@ List.length x.shufflers
 
 let default_handler tab () =
-  let open (val !Belenios_js.I18n.gettext) in
-  (* Before syncing, check if draft is consistent *)
-  let* ok =
-    if is_draft () && Cache.modified Cache.draft then
-      let* (Draft (_, draft)) = Cache.get_until_success Cache.draft in
-      match draft.authentication with
-      | Some (`CAS s) when not (is_valid_url s) ->
-          alert
-          @@ s_
-               "Selecting CAS authentication requires setting a valid CAS \
-                server";
-          Lwt.return false
-      | _ -> Lwt.return true
-    else Lwt.return true
-  in
-  if ok then (
-    let* res = Cache.sync () in
-    match res with
-    | Error msg -> popup_failsync msg
-    | Ok () ->
-        let uuid, status =
-          match !where_am_i with
-          | Election { uuid; status; _ } -> (uuid, status)
-          | _ -> (Uuid.dummy, Draft)
-        in
-        where_am_i := Election { uuid; status; tab };
-        !update_election_main ())
-  else Lwt.return_unit
+  let* res = Cache.sync () in
+  match res with
+  | Error msg -> popup_failsync msg
+  | Ok () ->
+      let uuid, status =
+        match !where_am_i with
+        | Election { uuid; status; _ } -> (uuid, status)
+        | _ -> (Uuid.dummy, Draft)
+      in
+      where_am_i := Election { uuid; status; tab };
+      !update_election_main ()
 
 (* list of subpages available in the menu:
  * they are identified with a name
@@ -1927,10 +1915,35 @@ let voterspwd_content_draft () =
           let e = Tyxml_js.To_dom.of_input e in
           e##.onchange :=
             lwt_handler (fun _ ->
-                let* () = send_draft_request `SetVoterAuthenticationVisited in
                 let authentication = get () in
-                Cache.set Cache.draft (Draft (v, { draft with authentication }));
-                !update_election_main ())
+                (* an empty address is accepted, so that the CAS option
+                   can be selected before typing it *)
+                let ok =
+                  match authentication with
+                  | Some (`CAS s) when s <> "" -> (
+                      match check_cas_server s with
+                      | `Invalid ->
+                          alert
+                          @@ s_
+                               "Selecting CAS authentication requires setting \
+                                a valid CAS server";
+                          false
+                      | `Insecure ->
+                          alert
+                          @@ s_
+                               "Warning: the address of the CAS server does \
+                                not start with https://, so the authentication \
+                                of voters will not be protected.";
+                          true
+                      | `Secure -> true)
+                  | _ -> true
+                in
+                if ok then (
+                  let* () = send_draft_request `SetVoterAuthenticationVisited in
+                  Cache.set Cache.draft
+                    (Draft (v, { draft with authentication }));
+                  !update_election_main ())
+                else Lwt.return_unit)
         in
         let ll =
           c.authentications
