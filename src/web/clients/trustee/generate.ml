@@ -161,7 +161,9 @@ let generate_key ~uuid ~url generate container =
     [
       div
         [
-          txt @@ s_ "Fingerprint of the public key:"; txt " "; txt p.fingerprint;
+          txt @@ s_ "Fingerprint of the public key:";
+          txt " ";
+          span ~a:[ a_id "public_key_fingerprint" ] [ txt p.fingerprint ];
         ];
       div
         [

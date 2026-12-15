@@ -473,6 +473,55 @@ module Make (Config : CONFIG) = struct
     Printf.printf "  Logging out...\n%!";
     session#click_on ~selector:"#logout_direct"
 
+  (* Trustees must check later that the fingerprint shown when their key
+     is generated is published by the server *)
+  let get_fingerprint (session : Webdriver.helpers) =
+    let@ e =
+      session#with_single_element ~selector:"#public_key_fingerprint" ()
+    in
+    let* x =
+      session#execute ~script:"return arguments[0].textContent"
+        ~args:[ Webdriver.json_of_element e ]
+    in
+    match x with
+    | Some (`String x) -> Lwt.return x
+    | _ -> failwith "could not read the fingerprint of the public key"
+
+  let check_fingerprints id fingerprints =
+    if fingerprints = [] then Lwt.return_unit
+    else (
+      Printf.printf "  Checking the public keys of trustees...\n%!";
+      let@ session = Webdriver.with_session ~headless ~url:webdriver () in
+      let session = new Webdriver.helpers session in
+      let* () =
+        session#navigate_to (Printf.sprintf "%s/election#%s" belenios id)
+      in
+      let selector = ".home-audit__trustee-fingerprint" in
+      let* _ = session#wait_for_elements ~selector in
+      let* x =
+        session#execute
+          ~script:
+            (Printf.sprintf
+               {|return [...document.querySelectorAll("%s")].map(x => x.textContent);|}
+               selector)
+          ~args:[]
+      in
+      let published =
+        match x with
+        | Some (`List xs) ->
+            List.filter_map (function `String x -> Some x | _ -> None) xs
+        | _ -> []
+      in
+      let () =
+        List.iter
+          (fun x ->
+            if not (List.mem x published) then
+              Printf.ksprintf failwith
+                "fingerprint %s of a trustee's public key is not published" x)
+          fingerprints
+      in
+      Lwt.return_unit)
+
   let setup_trustee_basic link =
     Printf.printf "    Setting up trustee (basic)...\n%!";
     let@ session = Webdriver.with_session ~headless ~url:webdriver () in
@@ -492,10 +541,10 @@ module Make (Config : CONFIG) = struct
         match x with
         | Some (`String x) ->
             let private_key = decode_data_uri x in
-            (* TODO: check fingerprint *)
+            let* fingerprint = get_fingerprint session in
             let* () = session#scrollIntoView "submit_public_key" in
             let* () = session#click_on ~selector:"#submit_public_key" in
-            Lwt.return private_key
+            Lwt.return (private_key, fingerprint)
         | _ -> assert false)
     | _ -> assert false
 
@@ -526,7 +575,7 @@ module Make (Config : CONFIG) = struct
     let* () = switch_window () in
     let* () = close_cookie_disclaimer_if_needed session in
     let* () = session#click_on ~selector:"#generate_key" in
-    let* private_key =
+    let* key_and_fingerprint =
       let* x = session#wait_for_elements ~selector:"#private_key" in
       match x with
       | [ x ] -> (
@@ -539,10 +588,10 @@ module Make (Config : CONFIG) = struct
           match x with
           | Some (`String x) ->
               let private_key = decode_data_uri x in
-              (* TODO: check fingerprint *)
+              let* fingerprint = get_fingerprint session in
               let* () = session#scrollIntoView "submit_public_key" in
               let* () = session#click_on ~selector:"#submit_public_key" in
-              Lwt.return private_key
+              Lwt.return (private_key, fingerprint)
           | _ -> assert false)
       | _ -> assert false
     in
@@ -551,7 +600,7 @@ module Make (Config : CONFIG) = struct
       let* _ = session#wait_for_elements ~selector:"#pedersen_done" in
       Lwt.return_unit
     in
-    Lwt.return (private_key, wait)
+    Lwt.return (key_and_fingerprint, wait)
 
   let set_private_key session private_key =
     let* () = Lwt_unix.sleep 1. in
@@ -638,7 +687,9 @@ module Make (Config : CONFIG) = struct
       let* () = logout session in
       Lwt.return (election_id, links)
     in
-    let* private_keys =
+    let* private_keys, fingerprints =
+      Lwt.map List.split
+      @@
       match config.trustees.mode with
       | Basic -> Lwt_list.map_s setup_trustee_basic trustee_links
       | Threshold _ ->
@@ -672,6 +723,7 @@ module Make (Config : CONFIG) = struct
       let* () = logout session in
       Lwt.return_unit
     in
+    let* () = check_fingerprints id fingerprints in
     Lwt.return
       {
         id;

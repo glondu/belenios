@@ -149,7 +149,11 @@ let make_audit_div (election : Election.t) cache =
     | _ -> []
   in
   let checksums = cache.checksums in
-  let format_tc id xs =
+  let fingerprint cls h =
+    code
+      [ txt "("; span ~a:[ a_class [ cls ] ] [ txt (Hash.to_b64 h) ]; txt ")" ]
+  in
+  let format_tc ~cls id xs =
     ul
       ~a:[ a_id id ]
       (List.map
@@ -157,12 +161,7 @@ let make_audit_div (election : Election.t) cache =
            let name =
              match x.name with None -> em [ txt "(server)" ] | Some x -> txt x
            in
-           li
-             [
-               name;
-               txt " ";
-               code [ Printf.ksprintf txt "(%s)" (Hash.to_b64 x.checksum) ];
-             ])
+           li [ name; txt " "; fingerprint cls x.checksum ])
          xs)
   in
   let audit_trustees_mandatory =
@@ -179,7 +178,10 @@ let make_audit_div (election : Election.t) cache =
                        "All of the following trustees (verification keys) are \
                         needed to decrypt the result:";
                 ];
-              td [ format_tc "trustees" l ];
+              td
+                [
+                  format_tc ~cls:"home-audit__trustee-fingerprint" "trustees" l;
+                ];
             ];
         ]
   in
@@ -192,7 +194,7 @@ let make_audit_div (election : Election.t) cache =
              li
                [
                  Printf.ksprintf txt "%s " @@ Option.value ~default:"N/A" x.name;
-                 code [ Printf.ksprintf txt "(%s)" (Hash.to_b64 x.checksum) ];
+                 fingerprint "home-audit__trustee-fingerprint" x.checksum;
                ])
            xs)
     in
@@ -261,7 +263,10 @@ let make_audit_div (election : Election.t) cache =
                   txt
                   @@ s_ "Trustees shuffled the ballots in the following order:";
                 ];
-              td [ format_tc "shuffles" xs ];
+              td
+                [
+                  format_tc ~cls:"home-audit__shuffle-fingerprint" "shuffles" xs;
+                ];
             ];
         ]
         @ latest_encrypted_tally
