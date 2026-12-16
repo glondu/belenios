@@ -386,14 +386,16 @@ module Make (Config : CONFIG) = struct
     let* () = session#click_on ~selector:"#tab_trustees" in
     let* () = session#click_on ~selector:"#new_board" in
     let* () =
-      match mode with
-      | Basic -> Lwt.return_unit
-      | Threshold _ -> session#click_on ~selector:"#thresh"
-    in
-    let* () =
       match trustees with
       | [] -> Lwt.return_unit
       | _ -> Lwt_list.iter_s (add_trustee session) trustees
+    in
+    (* switch to threshold mode after adding trustees, to check that
+       they are kept *)
+    let* () =
+      match mode with
+      | Basic -> Lwt.return_unit
+      | Threshold _ -> session#click_on ~selector:"#thresh"
     in
     let* () =
       match mode with

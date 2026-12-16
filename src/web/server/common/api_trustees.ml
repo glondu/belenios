@@ -106,7 +106,8 @@ let post_draft_trustees ((dt, set) : _ draft_trustees updatable)
           address;
           name;
           token;
-          step = None;
+          (* if the threshold is already set, the trustee can start *)
+          step = Option.map (fun _ -> 1) x.threshold;
           cert = None;
           polynomial = None;
           vinput = None;
@@ -141,14 +142,44 @@ let put_draft_trustees_mode ((dt, set) : _ draft_trustees updatable) mode =
   match (get_draft_trustees_mode dt, mode) with
   | a, b when a = b -> Lwt.return_unit
   | _, `Basic ->
-      let dt = { step = 1; mode = `Basic { trustees = [] } } in
+      (* keep the list of trustees, but not their progress *)
+      let trustees =
+        match dt.mode with
+        | `Basic x -> x.trustees
+        | `Threshold x ->
+            List.map
+              (fun ({ address; name; token; _ } : _ draft_threshold_trustee) :
+                   _ draft_basic_trustee ->
+                { address; name; token; parameters = None })
+              x.trustees
+      in
+      let dt = { step = 1; mode = `Basic { trustees } } in
       set dt
   | `Basic, `Threshold 0 ->
+      let trustees =
+        match dt.mode with
+        | `Threshold x -> x.trustees
+        | `Basic x ->
+            List.map
+              (fun ({ address; name; token; _ } : _ draft_basic_trustee) :
+                   _ draft_threshold_trustee ->
+                {
+                  address;
+                  name;
+                  token;
+                  step = None;
+                  cert = None;
+                  polynomial = None;
+                  vinput = None;
+                  voutput = None;
+                })
+              x.trustees
+      in
       let dtp =
         {
           algorithm = default_algorithm;
           threshold = None;
-          trustees = [];
+          trustees;
           parameters = None;
           error = None;
         }
@@ -199,6 +230,16 @@ let delete_draft_trustee ((dt, set) : _ draft_trustees updatable) trustee =
       in
       if touched then (
         x.trustees <- ts;
+        (* the threshold must stay lower than the number of trustees *)
+        let () =
+          match x.threshold with
+          | Some t when t >= List.length ts ->
+              x.threshold <- None;
+              List.iter
+                (fun (t : _ draft_threshold_trustee) -> t.step <- None)
+                ts
+          | _ -> ()
+        in
         let* () = set dt in
         Lwt.return_true)
       else Lwt.return_false
@@ -576,6 +617,7 @@ let dispatch_trustees uuid ~token ~ifmatch endpoint method_ body s
                 cont a.id
             | _ -> unauthorized
           in
+          let@ () = handle_generic_error in
           let@ request = body.run !*trustees_uuid_request_d in
           let@ request cont =
             match request with
@@ -615,6 +657,15 @@ let dispatch_trustees uuid ~token ~ifmatch endpoint method_ body s
             match Lopt.get_value dt with
             | None -> precondition_failed
             | Some dt -> cont (dt, fun x -> set Value x)
+          in
+          let () =
+            match request with
+            | (`AddTrustee _ | `RemoveTrustee _ | `SetBasic | `SetThreshold _)
+              when dt.step > 1 ->
+                (* certificates depend on the trustees and the threshold *)
+                raise
+                  (Error (`GenericError "key generation has already started"))
+            | _ -> ()
           in
           match request with
           | `SetStep step ->

@@ -164,27 +164,15 @@ let recompute_main_zone_1 uuid ifmatch
     let attr = [ a_id "thresh"; a_class [ "clickable" ] ] in
     let attr = if with_thr then a_checked () :: attr else attr in
     let inp, _ =
-      let onchange r =
-        (* FIXME: the API should allow to change the mode without resetting the trustee list *)
-        let ok =
-          if all_trustee <> [] then
-            let confirm =
-              confirm
-              @@ s_ "Warning, this will delete the current list of trustees"
-            in
-            if not confirm then false else true
-          else true
-        in
-        if ok then
-          let@ () = Lwt.async in
-          let with_thr = not with_thr in
-          let mm = if with_thr then `SetThreshold 0 else `SetBasic in
-          let* (Draft (_, draft)) = Cache.get_until_success Cache.draft in
-          let { version; group; _ } : raw_draft = draft in
-          let module G = (val Group.make { version; group }) in
-          let* b = send_trustees_request ?ifmatch uuid mm in
-          if b then !update_main_zone () else Lwt.return_unit
-        else r##.checked := Js.bool with_thr
+      let onchange _ =
+        let@ () = Lwt.async in
+        let with_thr = not with_thr in
+        let mm = if with_thr then `SetThreshold 0 else `SetBasic in
+        let* (Draft (_, draft)) = Cache.get_until_success Cache.draft in
+        let { version; group; _ } : raw_draft = draft in
+        let module G = (val Group.make { version; group }) in
+        let* b = send_trustees_request ?ifmatch uuid mm in
+        if b then !update_main_zone () else Lwt.return_unit
       in
       input ~a:attr ~onchange `Checkbox
     in
@@ -232,7 +220,7 @@ let recompute_main_zone_1 uuid ifmatch
         alert "Threshold has not been set";
         Lwt.return_unit
     | _ ->
-        (* TODO: are there more consistency checks to do, here? *)
+        (* the server keeps the threshold consistent with the trustees *)
         let confirm =
           confirm
           @@ s_ "Proceed to next step? This will freeze the list of trustees."
