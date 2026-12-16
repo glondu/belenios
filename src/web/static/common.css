@@ -153,4 +153,8 @@ button {
 .home-audit ul {
     padding-left: 1.2em;
 }
+/* fingerprints contain "/", where lines could be broken */
+.home-audit__fingerprint {
+    white-space: nowrap;
+}
 

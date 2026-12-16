@@ -151,6 +151,7 @@ let make_audit_div (election : Election.t) cache =
   let checksums = cache.checksums in
   let fingerprint cls h =
     code
+      ~a:[ a_class [ "home-audit__fingerprint" ] ]
       [ txt "("; span ~a:[ a_class [ cls ] ] [ txt (Hash.to_b64 h) ]; txt ")" ]
   in
   (* if the trustee has acknowledged the election, a link to their
