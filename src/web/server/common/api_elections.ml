@@ -452,12 +452,66 @@ let cast_ballot send_confirmation s (election : Election.t) ~ballot ~user
 let state_module = ref None
 (* initialized in Web_main *)
 
+let post_acknowledgement s (election : Election.t) ~trustee_id ~acknowledgement
+    =
+  let module W = (val election) in
+  let module G = W.G in
+  let* acks = Public_archive.get_acknowledgements s (module G) in
+  let@ () =
+   fun cont ->
+    if
+      List.exists
+        (fun (x : _ acknowledgement) -> x.message.owner = trustee_id)
+        acks
+    then Lwt.return @@ Stdlib.Error `AlreadyDone
+    else cont ()
+  in
+  let* trustees = Public_archive.get_trustees s (module G) in
+  let@ trustees =
+    Option.unwrap (Lwt.fail Not_found) (Lopt.get_value trustees)
+  in
+  let vk, _, _ = (trustee_keys trustees).(trustee_id - 1) in
+  match !*[%desc_of_group: _ acknowledgement] acknowledgement with
+  | ack
+    when !+[%desc_of_group: _ acknowledgement] ack = acknowledgement
+         && ack.message.owner = trustee_id
+         && W.E.check_acknowledgement ~vk ack ->
+      let* () = Web_persist.add_acknowledgement s acknowledgement in
+      Lwt.return @@ Ok ()
+  | _ | (exception _) -> Lwt.return @@ Stdlib.Error `Invalid
+
 let handle_trustee ~token method_ body s (metadata : metadata)
     (election : Election.t) =
   let module W = (val election) in
   let module G = W.G in
   let* state = Web_persist.get_election_state s in
   match state with
+  | `Open | `Closed -> (
+      (* the tally has not started yet: acknowledgements are allowed *)
+      let@ trustee_id = with_trustee token metadata in
+      let@ () = handle_generic_error in
+      match method_ with
+      | `GET ->
+          let* acks = Public_archive.get_acknowledgements s (module G) in
+          let status =
+            if
+              List.exists
+                (fun (x : _ acknowledgement) -> x.message.owner = trustee_id)
+                acks
+            then `Acknowledged
+            else `Acknowledge
+          in
+          return_json `OK (!+[%desc_of_group: _ election_trustee_status] status)
+      | `POST -> (
+          let@ acknowledgement = body.run Fun.id in
+          let* x =
+            post_acknowledgement s (module W) ~trustee_id ~acknowledgement
+          in
+          match x with
+          | Ok () -> ok
+          | Error `AlreadyDone -> conflict
+          | Error `Invalid -> bad_request)
+      | _ -> method_not_allowed)
   | `EncryptedTally -> (
       match method_ with
       | `GET ->

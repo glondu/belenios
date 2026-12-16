@@ -295,6 +295,15 @@ let release_tally s =
       set_state `Tallied
   | _ -> Lwt.fail @@ Failure "election not in EncryptedTally state"
 
+let add_acknowledgement s ack =
+  let* x =
+    Storage.E.append s
+      [ Data ack; Event (`Acknowledgement, Some (Hash.hash_string ack)) ]
+  in
+  match x with
+  | true -> Lwt.return_unit
+  | false -> Lwt.fail @@ Failure "race condition in add_acknowledgement"
+
 let add_partial_decryption s pd =
   let* x =
     Storage.E.append s

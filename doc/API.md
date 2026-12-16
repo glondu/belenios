@@ -168,6 +168,11 @@ method.
 ### `GET`: unit -> election_trustee_status
 ### `POST`: json -> unit
 
+Depending on the state of the election, the posted JSON is an
+acknowledgement (while the election is open or closed, at most once
+per trustee), a shuffle (while shuffling) or a partial decryption
+(once the encrypted tally has been computed).
+
 ## `elections/$UUID/nh-ciphertexts` (anybody)
 
 ### `GET`: unit -> 'a nh_ciphertexts

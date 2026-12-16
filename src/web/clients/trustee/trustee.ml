@@ -136,6 +136,53 @@ module App (U : UI) = struct
                         | Some status -> (
                             let@ () = fun cont -> [ txt " "; cont () ] in
                             match status with
+                            | `Acknowledged ->
+                                span
+                                  ~a:
+                                    [
+                                      a_id
+                                      @@ Printf.sprintf "acknowledged_%s" uuid_s;
+                                    ]
+                                  [ txt @@ s_ "(acknowledged)" ]
+                            | `Acknowledge ->
+                                let@ () =
+                                  button
+                                    ~a:
+                                      [
+                                        a_id
+                                        @@ Printf.sprintf "acknowledge_%s"
+                                             uuid_s;
+                                      ]
+                                  @@ s_ "Acknowledge"
+                                in
+                                let question =
+                                  Printf.sprintf
+                                    (f_
+                                       "Do you acknowledge that you take part, \
+                                        as a trustee, in the election \"%s\"?")
+                                    W.template.name
+                                in
+                                if confirm question then
+                                  let module P = Pki.Make (W.G) in
+                                  let module G = W.G in
+                                  let sk = P.derive_sk (Option.get !seed) in
+                                  let ack =
+                                    W.E.create_acknowledgement ~owner ~sk
+                                    |> Desc.Json.to_json
+                                         [%desc_of_group: _ acknowledgement]
+                                  in
+                                  let* x =
+                                    Api.(
+                                      post
+                                        (election_trustee W.uuid (module G))
+                                        (`Trustee token) ack)
+                                  in
+                                  let () =
+                                    if x.code <> 200 then
+                                      alert @@ s_ "Acknowledgement failed!"
+                                  in
+                                  Lwt.return (!refresh ())
+                                else Lwt.return_unit
                             | `Shuffle ->
                                 let@ () =
                                   button

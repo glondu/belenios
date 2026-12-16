@@ -427,7 +427,7 @@ type ('a, 'b) trustees_trustee_status = {
 [@@deriving desc]
 
 type ('a, 'b) election_trustee_status =
-  [ `Shuffle | `Tally of ('a, 'b) tally_trustee ]
+  [ `Acknowledge | `Acknowledged | `Shuffle | `Tally of ('a, 'b) tally_trustee ]
 [@@deriving desc]
 
 type external_trustee = { address : string; token : string } [@@deriving desc]

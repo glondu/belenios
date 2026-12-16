@@ -215,6 +215,16 @@ let scenario admin logo questions nvoters trustees registrar auth =
     let election_id = e.id
   end in
   let module Vote = Vote.Make (Config) in
+  (* the first trustee acknowledges the election before the votes, and
+     the others after, to mix acknowledgements with ballots *)
+  let first_trustees, other_trustees =
+    match e.private_keys with [] -> ([], []) | x :: xs -> ([ x ], xs)
+  in
+  let acknowledge trustees =
+    let* () = Lwt_list.iter_s (Admin.acknowledge_election e.id) trustees in
+    check ()
+  in
+  let* () = acknowledge first_trustees in
   let* () =
     Lwt_list.iteri_s
       (fun i voter ->
@@ -243,6 +253,7 @@ let scenario admin logo questions nvoters trustees registrar auth =
       voters
   in
   let* () = match auth with Email -> Lwt.return_unit in
+  let* () = acknowledge other_trustees in
   let* () = Admin.tally_election check e in
   close_in Config.emails;
   Lwt.return_unit

@@ -733,6 +733,22 @@ module Make (Config : CONFIG) = struct
         private_creds;
       }
 
+  let acknowledge_election uuid (private_key, link) =
+    Printf.printf "  Acknowledging election...\n%!";
+    let@ session = Webdriver.with_session ~headless ~url:webdriver () in
+    let session = new Webdriver.helpers session in
+    let* () = session#navigate_to link in
+    let* () = set_private_key session private_key in
+    let* () =
+      session#click_on ~selector:(Printf.sprintf "#acknowledge_%s" uuid)
+    in
+    let* () = session#accept in
+    let* _ =
+      session#wait_for_elements
+        ~selector:(Printf.sprintf "#acknowledged_%s" uuid)
+    in
+    Lwt.return_unit
+
   let do_partial_decryption uuid (private_key, link) =
     Printf.printf "  Computing partial decryption...\n%!";
     let@ session = Webdriver.with_session ~headless ~url:webdriver () in

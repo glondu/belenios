@@ -79,5 +79,10 @@ type election_params = {
 
 module Make (_ : CONFIG) : sig
   val setup_election : unit -> election_params Lwt.t
+
+  val acknowledge_election : string -> string * string -> unit Lwt.t
+  (** [acknowledge_election uuid (private_key, link)] acknowledges the election
+      as the trustee with this private key and link. *)
+
   val tally_election : (unit -> unit Lwt.t) -> election_params -> unit Lwt.t
 end

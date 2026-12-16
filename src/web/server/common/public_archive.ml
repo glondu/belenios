@@ -135,6 +135,17 @@ let get_partial_decryptions s (type a b) (w : (a, b) group) =
           Lwt.return (!*[%desc_of_group: _ partial_decryption] x :: accu))
         []
 
+let get_acknowledgements s (type a b) (w : (a, b) group) =
+  let module G = (val w) in
+  let* x = get_roots s in
+  match x.last_acknowledgement_event with
+  | None -> Lwt.return []
+  | Some x ->
+      fold_on_event_payloads s `Acknowledgement x
+        (fun _ x accu ->
+          Lwt.return (!*[%desc_of_group: _ acknowledgement] x :: accu))
+        []
+
 let get_public_creds s (type a b) (w : (a, b) group) =
   let* x = get_from_setup_data s (fun x -> x.credentials) in
   match x with
