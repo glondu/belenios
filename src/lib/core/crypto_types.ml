@@ -112,7 +112,10 @@ type ('a, 'b) credentials_certificate =
 type ('a, 'b) partial_decryption_factor = { factor : 'a; proof : 'b proof }
 [@@deriving desc]
 
-type ('a, 'b) raw_partial_decryption = ('a, 'b) partial_decryption_factor shape
+type ('a, 'b) raw_partial_decryption = {
+  owner : int;
+  factors : ('a, 'b) partial_decryption_factor shape;
+}
 [@@deriving desc]
 
 type ('a, 'b) partial_decryption =
@@ -143,6 +146,7 @@ type ('a, 'b) shuffle_proof =
 type ('a, 'b) shuffle_proofs = ('a, 'b) shuffle_proof array [@@deriving desc]
 
 type ('a, 'b) raw_shuffle = {
+  owner : int;
   ciphertexts : 'a nh_ciphertexts;
   proofs : ('a, 'b) shuffle_proofs;
 }
@@ -240,4 +244,3 @@ type ('a, 'b) trustee_kind =
 [@@deriving desc]
 
 type ('a, 'b) trustees = ('a, 'b) trustee_kind list [@@deriving desc]
-type 'a owned = { owner : int; payload : 'a } [@@deriving desc]

@@ -96,7 +96,7 @@ val append_to_shuffles :
   ('a, 'b) shuffle ->
   hash option Lwt.t
 
-val add_partial_decryption : Storage.E.t -> int * string -> unit Lwt.t
+val add_partial_decryption : Storage.E.t -> string -> unit Lwt.t
 val release_tally : Storage.E.t -> unit Lwt.t
 val create_draft : Storage.E.t -> wrapped_draft_election -> unit Lwt.t
 val compute_encrypted_tally : Storage.E.t -> bool Lwt.t

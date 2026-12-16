@@ -135,7 +135,10 @@ module type ELECTION_OPS = sig
     element nh_ciphertexts -> element encrypted_tally -> element encrypted_tally
 
   val shuffle_ciphertexts :
-    sk:scalar -> element nh_ciphertexts -> (element, scalar) shuffle
+    owner:int ->
+    sk:scalar ->
+    element nh_ciphertexts ->
+    (element, scalar) shuffle
 
   val check_shuffle :
     vk:element -> element nh_ciphertexts -> (element, scalar) shuffle -> bool
@@ -148,7 +151,11 @@ module type ELECTION_OPS = sig
       he or she didn't cheat. *)
 
   val compute_factor :
-    element ciphertext shape -> sk:private_key -> pdk:private_key -> factor
+    element ciphertext shape ->
+    owner:int ->
+    sk:private_key ->
+    pdk:private_key ->
+    factor
 
   val check_factor :
     element ciphertext shape ->
@@ -170,7 +177,7 @@ module type ELECTION_OPS = sig
 
   val compute_result :
     element encrypted_tally sized_encrypted_tally ->
-    factor owned list ->
+    factor list ->
     (element, scalar) trustees ->
     (result, combination_error) Stdlib.result
   (** Combine the encrypted tally and the factors from all trustees to produce
@@ -179,7 +186,7 @@ module type ELECTION_OPS = sig
 
   val check_result :
     element encrypted_tally sized_encrypted_tally ->
-    factor owned list ->
+    factor list ->
     (element, scalar) trustees ->
     result ->
     bool
@@ -381,7 +388,7 @@ module type TRUSTEES_SIG = sig
     val combine_factors :
       (G.t, G.Zq.t) trustees ->
       (vk:G.t -> pvk:G.t -> (G.t, G.Zq.t) partial_decryption -> bool) ->
-      (G.t, G.Zq.t) partial_decryption owned list ->
+      (G.t, G.Zq.t) partial_decryption list ->
       (G.t shape, combination_error) result
     (** Compute synthetic decryption factors. *)
   end

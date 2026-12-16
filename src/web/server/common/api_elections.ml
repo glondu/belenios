@@ -169,7 +169,11 @@ let get_partial_decryptions s w (metadata : metadata) =
                     ({
                        address;
                        token;
-                       done_ = List.exists (fun x -> x.owner = index) pds;
+                       done_ =
+                         List.exists
+                           (fun (x : _ partial_decryption) ->
+                             x.message.owner = index)
+                           pds;
                      }
                       : trustee_pd));
            threshold;
@@ -177,14 +181,14 @@ let get_partial_decryptions s w (metadata : metadata) =
           : partial_decryptions)
   | _ -> assert false
 
-let get_shuffles s (metadata : metadata) =
+let get_shuffles s w (metadata : metadata) =
   let@ shuffle_state cont =
     let* x = Storage.E.get s State in
     match Lopt.get_value x with
     | Some (`Shuffling x) -> cont x
     | _ -> raise @@ Error `NotInExpectedState
   in
-  let* shuffles = Public_archive.get_shuffles s in
+  let* shuffles = Public_archive.get_shuffles s w in
   let shuffles = Option.value shuffles ~default:[] in
   let { skipped; token } = shuffle_state in
   let* external_trustees = get_external_trustees metadata in
@@ -213,8 +217,8 @@ let get_shuffles s (metadata : metadata) =
                 trustee = trustee_with_selected;
                 fingerprint =
                   List.find_map
-                    (fun (_, o, _) ->
-                      if o.owner = trustee_id then Some (Some o.payload)
+                    (fun (h, (o : _ shuffle)) ->
+                      if o.message.owner = trustee_id then Some (Some h)
                       else if
                         List.exists
                           (fun x ->
@@ -297,8 +301,11 @@ let post_partial_decryption s (election : Election.t) ~trustee_id
   let* pds = Public_archive.get_partial_decryptions s (module W.G) in
   let@ () =
    fun cont ->
-    if List.exists (fun x -> x.owner = trustee_id) pds then
-      Lwt.return @@ Stdlib.Error `AlreadyDone
+    if
+      List.exists
+        (fun (x : _ partial_decryption) -> x.message.owner = trustee_id)
+        pds
+    then Lwt.return @@ Stdlib.Error `AlreadyDone
     else cont ()
   in
   let* pks =
@@ -330,10 +337,10 @@ let post_partial_decryption s (election : Election.t) ~trustee_id
   in
   if
     !+[%desc_of_group: _ partial_decryption] pd = partial_decryption
+    && pd.message.owner = trustee_id
     && W.E.check_factor et ~vk ~pvk pd
   then
-    let pd = (trustee_id, partial_decryption) in
-    let* () = Web_persist.add_partial_decryption s pd in
+    let* () = Web_persist.add_partial_decryption s partial_decryption in
     Lwt.return @@ Ok ()
   else Lwt.return @@ Stdlib.Error `Invalid
 
@@ -603,7 +610,7 @@ let dispatch_election ~token endpoint method_ body s (election : Election.t)
       | `GET ->
           let@ _ = with_administrator token metadata in
           let@ () = handle_generic_error in
-          let* x = get_shuffles s metadata in
+          let* x = get_shuffles s (module W.G) metadata in
           return_json `OK (!+shuffles_d x)
       | _ -> method_not_allowed)
   | [ "shuffles"; shuffler ] -> (

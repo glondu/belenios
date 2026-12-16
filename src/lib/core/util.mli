@@ -23,9 +23,14 @@ open Common_types
 open Signatures
 open Crypto_types
 
+val trustee_keys : ('a, 'b) trustees -> ('a * 'a * string option) array
+(** [trustee_keys trustees] returns, for each trustee in the order of their
+    index (starting from 1), their verification key (that signs their messages),
+    their public key share and their name. *)
+
 val compute_synthetic_factors :
   ('a, 'b) trustee_kind list ->
   (vk:'a -> pvk:'a -> ('a, 'b) partial_decryption -> bool) ->
-  ('a, 'b) partial_decryption owned list ->
+  ('a, 'b) partial_decryption list ->
   ((int * ('a, 'b) partial_decryption) list -> 'a shape) ->
   ('a shape list, combination_error) result

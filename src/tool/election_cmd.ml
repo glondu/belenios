@@ -77,11 +77,11 @@ let main uuid url dir action =
         | Some [ privkey ] -> Lwt.return privkey
         | _ -> failwith "invalid private key"
       in
-      X.decrypt i privkey |> printl2
+      X.decrypt i privkey |> printl1
   | `TDecrypt (i, key, pdk) ->
       let* key = string_of_file key in
       let* pdk = string_of_file pdk in
-      X.tdecrypt i key pdk |> printl2
+      X.tdecrypt i key pdk |> printl1
   | `VerifyBallot b ->
       let* ballot =
         let* x = load_from_file Fun.id b in
@@ -94,7 +94,7 @@ let main uuid url dir action =
   | `ComputeResult -> X.compute_result () |> printl1
   | `Shuffle (seed, trustee_id) ->
       let* seed = string_of_file seed in
-      X.shuffle_ciphertexts ~seed trustee_id |> printl2
+      X.shuffle_ciphertexts ~seed trustee_id |> printl1
   | `Checksums -> X.checksums () |> printl1
   | `ComputeVoters privcreds ->
       let* privcreds = string_of_file privcreds in

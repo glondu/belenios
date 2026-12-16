@@ -187,9 +187,8 @@ let compute_checksums (type a b) (election : (a, b) u) trustees
   in
   let process_shuffles shuffles =
     List.map
-      (fun x ->
-        ({ checksum = x.payload; name = find_trustee_name_by_id x.owner }
-          : trustee_checksum))
+      (fun (owner, checksum) ->
+        ({ checksum; name = find_trustee_name_by_id owner } : trustee_checksum))
       shuffles
   in
   let ec_shuffles =

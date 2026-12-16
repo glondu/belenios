@@ -25,6 +25,7 @@ open Belenios_web_api
 
 val decrypt :
   token:string ->
+  owner:int ->
   ('a, 'b) Election.u ->
   ('a, 'b) tally_trustee ->
   Html_types.div_content_fun Html.elt list Lwt.t

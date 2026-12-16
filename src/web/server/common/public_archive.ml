@@ -128,15 +128,7 @@ let get_partial_decryptions s (type a b) (w : (a, b) group) =
   | Some x ->
       fold_on_event_payloads s `PartialDecryption x
         (fun _ x accu ->
-          let x = !*(owned_d hash_d) x in
-          let* pd =
-            let* x = get_data s x.payload in
-            match x with
-            | None -> assert false
-            | Some x -> Lwt.return @@ !*[%desc_of_group: _ partial_decryption] x
-          in
-          let x = { x with payload = pd } in
-          Lwt.return @@ (x :: accu))
+          Lwt.return (!*[%desc_of_group: _ partial_decryption] x :: accu))
         []
 
 let get_public_creds s (type a b) (w : (a, b) group) =
@@ -146,26 +138,6 @@ let get_public_creds s (type a b) (w : (a, b) group) =
   | Some x ->
       let module G = (val w) in
       Lwt.return @@ !*(public_credentials_d G.t_d) x
-
-let get_owned_shuffles s =
-  let* x = get_roots s in
-  let&* x = x.last_shuffle_event in
-  let* x =
-    fold_on_event_payloads s `Shuffle x
-      (fun h x accu -> Lwt.return @@ ((h, !*(owned_d hash_d) x) :: accu))
-      []
-  in
-  Lwt.return_some x
-
-let raw_get_shuffles s x =
-  let* x =
-    Lwt_list.map_s
-      (fun (h, o) ->
-        let* x = get_data s o.payload in
-        match x with None -> assert false | Some x -> Lwt.return (h, o, x))
-      x
-  in
-  Lwt.return_some x
 
 let get_nh_ciphertexts s =
   let@ election =
@@ -204,20 +176,22 @@ let get_nh_ciphertexts s =
               let* x = get_data s x in
               match x with
               | None -> assert false
-              | Some x -> (
-                  let x = !*(owned_d hash_d) x in
-                  let* x = get_data s x.payload in
-                  match x with
-                  | None -> assert false
-                  | Some x ->
-                      let x = !*(shuffle_d W.G.t_d W.G.Zq.t_d) x in
-                      Lwt.return
-                      @@ !+(nh_ciphertexts_d W.G.t_d) x.message.ciphertexts))))
+              | Some x ->
+                  let x = !*(shuffle_d W.G.t_d W.G.Zq.t_d) x in
+                  Lwt.return
+                  @@ !+(nh_ciphertexts_d W.G.t_d) x.message.ciphertexts)))
 
-let get_shuffles s =
-  let* x = get_owned_shuffles s in
-  let&* x = x in
-  raw_get_shuffles s x
+let get_shuffles s (type a b) (w : (a, b) group) =
+  let module G = (val w) in
+  let* x = get_roots s in
+  let&* x = x.last_shuffle_event in
+  let* x =
+    fold_on_event_payloads s `Shuffle x
+      (fun h x accu ->
+        Lwt.return ((h, !*[%desc_of_group: _ shuffle] x) :: accu))
+      []
+  in
+  Lwt.return_some x
 
 let get_sized_encrypted_tally s =
   let* roots = get_roots s in

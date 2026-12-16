@@ -81,8 +81,15 @@ module App (U : UI) = struct
                 appendElements status_div contents;
                 Lwt.return_unit
             | Some
-                { status = `Ready { cert_verification_key = vk; elections }; _ }
-              ->
+                {
+                  index;
+                  status = `Ready { cert_verification_key = vk; elections };
+                } ->
+                (* in each election of the board, the server is trustee
+                   1, followed by the trustees of the board, in order;
+                   the server checks the owner of shuffles and partial
+                   decryptions anyway *)
+                let owner = index + 1 in
                 let@ () = finally Lwt.return_unit in
                 let@ () = load_and_check_private_key (module G) vk status_div in
                 let@ () = Lwt.async in
@@ -140,7 +147,9 @@ module App (U : UI) = struct
                                   @@ s_ "Shuffle"
                                 in
                                 action_div##.innerHTML := Js.string "";
-                                let* xs = Shuffle.shuffle W.uuid ~token in
+                                let* xs =
+                                  Shuffle.shuffle W.uuid ~token ~owner
+                                in
                                 List.iter
                                   (fun x ->
                                     Dom.appendChild action_div
@@ -158,7 +167,9 @@ module App (U : UI) = struct
                                   @@ s_ "Decrypt"
                                 in
                                 action_div##.innerHTML := Js.string "";
-                                let* xs = Decrypt.decrypt ~token election x in
+                                let* xs =
+                                  Decrypt.decrypt ~token ~owner election x
+                                in
                                 List.iter
                                   (fun x ->
                                     Dom.appendChild action_div

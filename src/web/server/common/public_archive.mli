@@ -28,13 +28,17 @@ val get_trustees : Storage.E.t -> ('a, 'b) group -> ('a, 'b) trustees lopt Lwt.t
 val get_election : Storage.E.t -> Election.t lopt Lwt.t
 
 val get_partial_decryptions :
-  Storage.E.t -> ('a, 'b) group -> ('a, 'b) partial_decryption owned list Lwt.t
+  Storage.E.t -> ('a, 'b) group -> ('a, 'b) partial_decryption list Lwt.t
 
 val get_public_creds :
   Storage.E.t -> ('a, 'b) group -> 'a public_credentials Lwt.t
 
 val get_nh_ciphertexts : Storage.E.t -> string Lwt.t
-val get_shuffles : Storage.E.t -> (hash * hash owned * string) list option Lwt.t
+
+val get_shuffles :
+  Storage.E.t -> ('a, 'b) group -> (hash * ('a, 'b) shuffle) list option Lwt.t
+(** Shuffles, with the hash of each, in the order of the archive. *)
+
 val get_sized_encrypted_tally : Storage.E.t -> string option Lwt.t
 val get_latest_encrypted_tally : Storage.E.t -> string option Lwt.t
 

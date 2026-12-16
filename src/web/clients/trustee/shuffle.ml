@@ -33,7 +33,7 @@ open Common
    initializes as soon as possible. *)
 let worker = Worker.create !!"static/belenios_worker.js"
 
-let compute_shuffle ~estimation election ciphertexts seed =
+let compute_shuffle ~estimation election ciphertexts ~owner seed =
   let open (val !Belenios_js.I18n.gettext) in
   let t1, u1 = Lwt.task () in
   let t2, u2 = Lwt.task () in
@@ -50,7 +50,7 @@ let compute_shuffle ~estimation election ciphertexts seed =
     Js._true
   in
   worker##.onmessage := onmessage1;
-  worker##postMessage (Shuffle { election; ciphertexts; seed });
+  worker##postMessage (Shuffle { election; ciphertexts; owner; seed });
   let@ result cont =
     let* x = t1 in
     match x with
@@ -76,7 +76,7 @@ let compute_shuffle ~estimation election ciphertexts seed =
   | ShuffleResult result -> Lwt.return result
   | _ -> failwith "unexpected response from worker"
 
-let shuffle uuid ~token =
+let shuffle uuid ~token ~owner =
   let open (val !Belenios_js.I18n.gettext) in
   let fail () =
     Lwt.return [ div [ txt @@ s_ "Error while loading election parameters!" ] ]
@@ -129,7 +129,7 @@ let shuffle uuid ~token =
       compute_shuffle ~estimation
         (Js.string @@ Desc.Json.to_string Election.t_d election)
         (Js.string @@ Json.to_string nh_ciphertexts)
-        (Js.string seed)
+        ~owner (Js.string seed)
     in
     let shuffle_data = Js.to_string shuffle_data in
     Dom.removeChild container estimation;

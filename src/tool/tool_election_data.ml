@@ -34,8 +34,8 @@ module type GETTERS = sig
   val get_encrypted_tally :
     unit -> (string * hash sized_encrypted_tally) option Lwt.t
 
-  val get_shuffles : unit -> (hash * hash owned * string) list option Lwt.t
-  val get_pds : unit -> (hash * hash owned * string) list option Lwt.t
+  val get_shuffles : unit -> (hash * string) list option Lwt.t
+  val get_pds : unit -> (hash * string) list option Lwt.t
   val get_result : unit -> string option Lwt.t
   val get_final : unit -> hash option Lwt.t
 end
@@ -130,12 +130,7 @@ module MakeGetters (X : PARAMS) : GETTERS = struct
           let* xx = get_data x in
           match xx with
           | None -> failwith "could not get shuffle"
-          | Some y -> (
-              let owned = !*(owned_d hash_d) y in
-              let* xx = get_data owned.payload in
-              match xx with
-              | None -> failwith "could not get shuffle payload"
-              | Some z -> Lwt.return @@ ((x, owned, z) :: accu)))
+          | Some y -> Lwt.return @@ ((x, y) :: accu))
         []
     in
     Lwt.return_some x
@@ -150,12 +145,7 @@ module MakeGetters (X : PARAMS) : GETTERS = struct
           let* xx = get_data x in
           match xx with
           | None -> failwith "could not get partial decryption"
-          | Some y -> (
-              let owned = !*(owned_d hash_d) y in
-              let* xx = get_data owned.payload in
-              match xx with
-              | None -> failwith "could not get partial decryption payload"
-              | Some z -> Lwt.return @@ ((x, owned, z) :: accu)))
+          | Some y -> Lwt.return @@ ((x, y) :: accu))
         []
     in
     Lwt.return_some x
@@ -201,14 +191,14 @@ module type ELECTION_DATA = sig
   val raw_encrypted_tally :
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
-  val raw_shuffles : (hash * hash owned * string) list option Lwt.t Lazy.t
+  val raw_shuffles : (hash * string) list option Lwt.t Lazy.t
   val shuffles : ((t, s) shuffle * t) list option Lwt.t Lazy.t
   val shuffles_hash : string list option Lwt.t Lazy.t
 
   val encrypted_tally :
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
-  val pds : (hash * hash owned * string) list option Lwt.t Lazy.t
+  val pds : (hash * string) list option Lwt.t Lazy.t
   val result : r election_result option Lwt.t Lazy.t
   val fsck : unit -> unit Lwt.t
   val election_hash : hash Lwt.t
@@ -374,37 +364,32 @@ module Make (Getters : GETTERS) (Election : ELECTION) :
 
   let raw_shuffles = lazy (get_shuffles ())
 
-  let shuffles_as_text =
+  let shuffles =
     lazy
       (let* x = Lazy.force raw_shuffles in
        let* ts = trustees in
-       let ts =
+       let keys =
          match ts with
          | None -> failwith "missing trustees"
-         | Some ts ->
-             ts
-             |> List.map (function
-               | `Single t -> [| t.cert.message.verification |]
-               | `Pedersen t ->
-                   t.certs |> Array.map (fun c -> c.message.verification))
-             |> Array.concat
+         | Some ts -> Belenios.trustee_keys ts
        in
-       x
-       |> Option.map (List.map (fun (_, i, x) -> (x, ts.(i.owner - 1))))
-       |> Lwt.return)
-
-  let shuffles =
-    lazy
-      (let* x = Lazy.force shuffles_as_text in
+       let n = Array.length keys in
        x
        |> Option.map
-            (List.map (fun (x, t) -> (!*[%desc_of_group: _ shuffle] x, t)))
+            (List.map (fun (_, x) ->
+                 let s = !*[%desc_of_group: _ shuffle] x in
+                 let i = s.message.owner in
+                 if i < 1 || i > n then
+                   Printf.ksprintf failwith "shuffle from unknown trustee %d" i
+                 else
+                   let vk, _, _ = keys.(i - 1) in
+                   (s, vk)))
        |> Lwt.return)
 
   let shuffles_hash =
     lazy
-      (let* x = Lazy.force shuffles_as_text in
-       x |> Option.map (List.map (fst >> sha256_b64)) |> Lwt.return)
+      (let* x = Lazy.force raw_shuffles in
+       x |> Option.map (List.map (snd >> sha256_b64)) |> Lwt.return)
 
   let encrypted_tally =
     lazy

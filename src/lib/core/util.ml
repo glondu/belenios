@@ -23,6 +23,21 @@ open Signatures
 open Common_types
 open Crypto_types
 
+let trustee_keys trustees =
+  trustees
+  |> List.concat_map (function
+    | `Single (t : _ basic_parameters) ->
+        let k = t.verification_key.message.message in
+        [ (t.cert.message.verification, k.public_key, k.name) ]
+    | `Pedersen (t : _ threshold_parameters) ->
+        Array.map2
+          (fun (c : _ pedersen_cert) (k : _ threshold_verification_key) ->
+            let k = k.message.message in
+            (c.message.verification, k.public_key, k.name))
+          t.certs t.verification_keys
+        |> Array.to_list)
+  |> Array.of_list
+
 let count_trustees trustees =
   List.fold_left
     (fun accu x ->
@@ -35,7 +50,9 @@ let arrange_partial_decryptions trustees partial_decryptions =
   let n = count_trustees trustees in
   let tmp = Array.make n None in
   let () =
-    List.iter (fun x -> tmp.(x.owner - 1) <- Some x.payload) partial_decryptions
+    List.iter
+      (fun (x : _ partial_decryption) -> tmp.(x.message.owner - 1) <- Some x)
+      partial_decryptions
   in
   let _, accu =
     List.fold_left
@@ -62,7 +79,7 @@ let compute_synthetic_factors_exc (type a b) trustees check partial_decryptions
           | Some y
             when check ~vk:x.cert.message.verification
                    ~pvk:x.verification_key.message.message.public_key y ->
-              Shape.map (fun x -> x.factor) y.message
+              Shape.map (fun x -> x.factor) y.message.factors
           | _ -> raise (CombinationError InvalidPartialDecryption))
       | `Pedersen x, `Pedersen y ->
           let length = Array.length x.verification_keys in

@@ -37,8 +37,8 @@ module type GETTERS = sig
   val get_encrypted_tally :
     unit -> (string * hash sized_encrypted_tally) option Lwt.t
 
-  val get_shuffles : unit -> (hash * hash owned * string) list option Lwt.t
-  val get_pds : unit -> (hash * hash owned * string) list option Lwt.t
+  val get_shuffles : unit -> (hash * string) list option Lwt.t
+  val get_pds : unit -> (hash * string) list option Lwt.t
   val get_result : unit -> string option Lwt.t
   val get_final : unit -> hash option Lwt.t
 end
@@ -74,14 +74,14 @@ module type ELECTION_DATA = sig
   val raw_encrypted_tally :
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
-  val raw_shuffles : (hash * hash owned * string) list option Lwt.t Lazy.t
+  val raw_shuffles : (hash * string) list option Lwt.t Lazy.t
   val shuffles : ((t, s) shuffle * t) list option Lwt.t Lazy.t
   val shuffles_hash : string list option Lwt.t Lazy.t
 
   val encrypted_tally :
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
-  val pds : (hash * hash owned * string) list option Lwt.t Lazy.t
+  val pds : (hash * string) list option Lwt.t Lazy.t
   val result : r election_result option Lwt.t Lazy.t
   val fsck : unit -> unit Lwt.t
   val election_hash : hash Lwt.t

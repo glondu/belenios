@@ -579,14 +579,12 @@ described in the following table:
   &\texttt{EncryptedTally}&\\
   \hline
   \texttt{shuffle}&&\ref{shuffles}\\
-  \texttt{owned\_shuffle}&&\ref{shuffles}\\
   &\texttt{Shuffle}&\\
   \vdots&\vdots&\\
   \hline
   &\texttt{EndShuffles}&\\
   \hline
   \texttt{partial\_decryption}&&\ref{partial-decryptions}\\
-  \texttt{owned\_partial\_decryption}&&\ref{partial-decryptions}\\
   &\texttt{PartialDecryption}&\\
   \vdots&\vdots&\\
   \hline
@@ -1853,6 +1851,7 @@ $\texttt{shuffle}$ structure:
 \begin{gather*}
   \texttt{raw\_shuffle}=\left\{
     \begin{array}{rcl}
+      \textsf{owner}&:&\I\\
       \textsf{ciphertexts}&:&\ciphertext^\ast{}^\ast\\
       \textsf{proofs}&:&\texttt{shuffle\_proof}^\ast
     \end{array}
@@ -1891,16 +1890,9 @@ the same as in CHVote and are given in
 section~\ref{shuffle-algorithms}. Typically, several shuffles will be
 computed sequentially by different persons.
 
-\begin{gather*}
-  \texttt{owned\_shuffle}=\left\{
-    \begin{array}{rcl}
-      \textsf{owner}&:&\I\\
-      \textsf{payload}&:&\hash
-    \end{array}
-  \right\}
-\end{gather*}
-The \texttt{owned\_shuffle} structure links a shuffle with the trustee
-that did it and is used as payload of \texttt{Shuffle} events.
+The $\textsf{owner}$ field is the index (starting from 1) of the
+trustee that did the shuffle, in the \hyperref[trustees]{trustees}
+structure. Shuffles are used as payloads of \texttt{Shuffle} events.
 
 \subsection{Partial decryptions}
 \label{partial-decryptions}
@@ -1916,7 +1908,12 @@ that did it and is used as payload of \texttt{Shuffle} events.
       \textsf{proof}&:&\proof
     \end{array}
   \right\}\\
-  \texttt{raw\_partial\_decryption}=\texttt{partial\_decryption\_factor}^\ast{}^\ast\\
+  \texttt{raw\_partial\_decryption}=\left\{
+    \begin{array}{rcl}
+      \textsf{owner}&:&\I\\
+      \textsf{factors}&:&\texttt{partial\_decryption\_factor}^\ast{}^\ast
+    \end{array}
+  \right\}\\
   \pdecryption=\texttt{raw\_partial\_decryption}\ \texttt{signed\_msg}
 \end{gather*}
 From the encrypted tally $a'$ (where answers to non-homomorphic questions
@@ -1956,19 +1953,11 @@ B&=&{\alphalabel(a'_{i,j})^\response}\times{\dfactors_{i,j}^\challenge}
 A full \texttt{partial\_decryption} is a
 \texttt{raw\_partial\_decryption} signed with the PKI key of its
 owner, with the domain separation tag
-\texttt{\dstprefix-partial\_decryption}.
-
-\begin{gather*}
-  \texttt{owned\_partial\_decryption}=\left\{
-    \begin{array}{rcl}
-      \textsf{owner}&:&\I\\
-      \textsf{payload}&:&\hash
-    \end{array}
-  \right\}
-\end{gather*}
-The \texttt{owned\_partial\_decryption} structure links a partial
-decryption with the trustee that did it and is used as payload of
-\texttt{PartialDecryption} events.
+\texttt{\dstprefix-partial\_decryption}. Its $\textsf{owner}$ field is
+the index (starting from 1) of the trustee in the
+\hyperref[trustees]{trustees} structure, and its $\textsf{factors}$
+field contains the raw decryption factors. Partial decryptions are
+used as payloads of \texttt{PartialDecryption} events.
 
 \subsection{Election result}
 \label{election-result}

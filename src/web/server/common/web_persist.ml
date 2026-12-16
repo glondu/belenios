@@ -99,17 +99,12 @@ let append_to_shuffles s (type a b) (election : (a, b) Election.u) owner
   let last_nh = !*(nh_ciphertexts_d W.G.t_d) last_nh in
   if
     !+[%desc_of_group: _ shuffle] shuffle = shuffle_s
+    && shuffle.message.owner = owner
     && W.E.check_shuffle ~vk last_nh shuffle
   then
-    let owned = { owner; payload = shuffle_h } in
-    let owned_s = !+(owned_d hash_d) owned in
     let* x =
       Storage.E.append s ~last
-        [
-          Data shuffle_s;
-          Data owned_s;
-          Event (`Shuffle, Some (Hash.hash_string owned_s));
-        ]
+        [ Data shuffle_s; Event (`Shuffle, Some shuffle_h) ]
     in
     match x with
     | true -> Lwt.return_some shuffle_h
@@ -154,7 +149,10 @@ let internal_release_tally ~force s set_state =
     else if
       (* check whether all external trustees have done their job *)
       List.for_all
-        (fun i -> List.exists (fun x -> x.owner = i) pds)
+        (fun i ->
+          List.exists
+            (fun (x : _ partial_decryption) -> x.message.owner = i)
+            pds)
         (List.tl trustees_ids)
     then cont ()
     else Lwt.return_false
@@ -183,20 +181,14 @@ let internal_release_tally ~force s set_state =
         let module KG = T.MakeBasic (G) in
         let sk = P.derive_sk seed in
         let pdk = KG.derive seed in
-        let pd = W.E.compute_factor tally ~sk ~pdk in
-        let owned = { owner; payload = pd } in
-        let pd = !+[%desc_of_group: _ partial_decryption] pd in
-        let payload =
-          { owner; payload = Hash.hash_string pd } |> !+(owned_d hash_d)
-        in
+        let pd = W.E.compute_factor tally ~owner ~sk ~pdk in
+        let pd_s = !+[%desc_of_group: _ partial_decryption] pd in
         let transaction =
           [
-            Data pd;
-            Data payload;
-            Event (`PartialDecryption, Some (Hash.hash_string payload));
+            Data pd_s; Event (`PartialDecryption, Some (Hash.hash_string pd_s));
           ]
         in
-        Lwt.return (owned, transaction)
+        Lwt.return (pd, transaction)
     | _ -> assert false
   in
   let pds = pds @ [ server_pd ] in
@@ -303,17 +295,10 @@ let release_tally s =
       set_state `Tallied
   | _ -> Lwt.fail @@ Failure "election not in EncryptedTally state"
 
-let add_partial_decryption s (owner, pd) =
-  let payload =
-    { owner; payload = Hash.hash_string pd } |> !+(owned_d hash_d)
-  in
+let add_partial_decryption s pd =
   let* x =
     Storage.E.append s
-      [
-        Data pd;
-        Data payload;
-        Event (`PartialDecryption, Some (Hash.hash_string payload));
-      ]
+      [ Data pd; Event (`PartialDecryption, Some (Hash.hash_string pd)) ]
   in
   match x with
   | true -> Lwt.return_unit
@@ -544,9 +529,10 @@ let compute_audit_cache s =
       let* voters = Storage.get_all_voters s in
       let voters_hash = Voter.hash voters in
       let* shuffles =
-        let* x = Public_archive.get_shuffles s in
+        let* x = Public_archive.get_shuffles s (module W.G) in
         let&* x = x in
-        Lwt.return_some (List.map (fun (_, x, _) -> x) x)
+        Lwt.return_some
+          (List.map (fun (h, (x : _ shuffle)) -> (x.message.owner, h)) x)
       in
       let* encrypted_tally =
         let* x = Public_archive.get_sized_encrypted_tally s in
@@ -895,7 +881,7 @@ let compute_encrypted_tally s =
         (* perform server-side shuffle *)
         let* cc = Public_archive.get_nh_ciphertexts s in
         let cc = !*(nh_ciphertexts_d W.G.t_d) cc in
-        let shuffle = W.E.shuffle_ciphertexts ~sk cc in
+        let shuffle = W.E.shuffle_ciphertexts ~owner:1 ~sk cc in
         let* x = append_to_shuffles s (module W) 1 ~vk shuffle in
         match x with
         | None -> Lwt.fail (Failure "server-side shuffle failed")

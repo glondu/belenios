@@ -276,7 +276,7 @@ struct
           else if event.parent = parent && event.height = height then
             let* () =
               match event.typ with
-              | `Ballot | `Result ->
+              | `Ballot | `Shuffle | `PartialDecryption | `Result ->
                   let* payload = get_payload event in
                   let* _ = W.write_record archive ~timestamp Data payload in
                   let* _ =
@@ -330,17 +330,6 @@ struct
                   let et_h = sized_et.encrypted_tally in
                   let* et_s = get_hash et_h in
                   let* _ = W.write_record archive ~timestamp Data et_s in
-                  let* _ = W.write_record archive ~timestamp Data payload in
-                  let* _ =
-                    W.write_record archive ~timestamp (Event event) event_s
-                  in
-                  M.return ()
-              | `Shuffle | `PartialDecryption ->
-                  let* payload = get_payload event in
-                  let owned = !*(owned_d hash_d) payload in
-                  let it_h = owned.payload in
-                  let* it_s = get_hash it_h in
-                  let* _ = W.write_record archive ~timestamp Data it_s in
                   let* _ = W.write_record archive ~timestamp Data payload in
                   let* _ =
                     W.write_record archive ~timestamp (Event event) event_s

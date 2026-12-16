@@ -28,12 +28,12 @@ end
 
 module type S = sig
   val vote : string option -> int Shape.t array -> string Lwt.t
-  val decrypt : int -> string -> (string * string) Lwt.t
-  val tdecrypt : int -> string -> string -> (string * string) Lwt.t
+  val decrypt : int -> string -> string Lwt.t
+  val tdecrypt : int -> string -> string -> string Lwt.t
   val compute_result : unit -> string Lwt.t
   val verify_ballot : string -> unit Lwt.t
   val verify : ?skip_ballot_check:bool -> unit -> unit Lwt.t
-  val shuffle_ciphertexts : seed:string -> int -> (string * string) Lwt.t
+  val shuffle_ciphertexts : seed:string -> int -> string Lwt.t
   val checksums : unit -> string Lwt.t
   val compute_voters : (string * string) list -> string list Lwt.t
   val compute_ballot_summary : unit -> string Lwt.t
@@ -113,11 +113,9 @@ let make file =
         else Lwt.return_unit
       in
       let* tally, _ = Lazy.force encrypted_tally in
-      let factor = E.compute_factor tally ~sk ~pdk in
+      let factor = E.compute_factor tally ~owner ~sk ~pdk in
       assert (E.check_factor tally ~vk ~pvk factor);
-      let pd = !+[%desc_of_group: _ partial_decryption] factor in
-      let opd = { owner; payload = Hash.hash_string pd } in
-      Lwt.return (pd, !+(owned_d hash_d) opd)
+      Lwt.return @@ !+[%desc_of_group: _ partial_decryption] factor
 
     let tdecrypt owner key pdk =
       let* algorithm =
@@ -158,11 +156,9 @@ let make file =
                  ts
           then failwith "your key is not present in threshold parameters");
       let* tally, _ = Lazy.force encrypted_tally in
-      let factor = E.compute_factor tally ~sk ~pdk in
+      let factor = E.compute_factor tally ~owner ~sk ~pdk in
       assert (E.check_factor tally ~vk ~pvk factor);
-      let pd = !+[%desc_of_group: _ partial_decryption] factor in
-      let opd = { owner; payload = Hash.hash_string pd } in
-      Lwt.return (pd, !+(owned_d hash_d) opd)
+      Lwt.return @@ !+[%desc_of_group: _ partial_decryption] factor
 
     let compute_result () =
       let* pds =
@@ -171,9 +167,8 @@ let make file =
         | None -> failwith "missing partial decryptions"
         | Some x -> Lwt.return x
       in
-      let fill of_string (_, owned, x) = { owned with payload = of_string x } in
       let factors =
-        List.map (fill !*[%desc_of_group: partial_decryption]) pds
+        List.map (fun (_, x) -> !*[%desc_of_group: partial_decryption] x) pds
       in
       let* tally, sized = Lazy.force encrypted_tally in
       let sized = { sized with encrypted_tally = tally } in
@@ -213,22 +208,7 @@ let make file =
       in
       loop 0 cc shuffles
 
-    (* verification key, decryption key and name of each trustee, in
-       the order of owner indexes *)
-    let trustee_keys trustees =
-      trustees
-      |> List.concat_map (function
-        | `Single (t : _ basic_parameters) ->
-            let k = t.verification_key.message.message in
-            [ (t.cert.message.verification, k.public_key, k.name) ]
-        | `Pedersen (t : _ threshold_parameters) ->
-            Array.map2
-              (fun (c : _ pedersen_cert) (k : _ threshold_verification_key) ->
-                let k = k.message.message in
-                (c.message.verification, k.public_key, k.name))
-              t.certs t.verification_keys
-            |> Array.to_list)
-      |> Array.of_list
+    let trustee_keys = Belenios.trustee_keys
 
     let string_of_trustee keys i =
       match keys.(i - 1) with
@@ -315,25 +295,17 @@ let make file =
         match (x, trustees) with
         | None, _ -> Lwt_io.eprintl "I: no shuffles to check"
         | _, None -> failwith "missing trustees"
-        | Some raw_shuffles, Some trustees ->
+        | Some _, Some trustees ->
             let keys = trustee_keys trustees in
             let n = Array.length keys in
-            let owners =
-              List.map
-                (fun (_, (owned : _ owned), _) -> owned.owner)
-                raw_shuffles
-            in
-            List.iter
-              (fun i ->
-                if i < 1 || i > n then
-                  Printf.ksprintf failwith "shuffle from unknown trustee %d" i)
-              owners;
-            let* () =
+            let* shuffles =
               let* x = Lazy.force shuffles in
               match x with
-              | Some shuffles -> shuffles_check shuffles
+              | Some shuffles -> Lwt.return shuffles
               | None -> failwith "missing shuffles"
             in
+            let owners = List.map (fun (s, _) -> s.message.owner) shuffles in
+            let* () = shuffles_check shuffles in
             (* ballot secrecy relies on at least one honest shuffler *)
             let* () =
               Lwt_list.iteri_s
@@ -384,8 +356,9 @@ let make file =
             let seen = Array.make n false in
             let* tally, _ = Lazy.force encrypted_tally in
             pds
-            |> List.iter (fun (_, (owned : _ owned), x) ->
-                let i = owned.owner in
+            |> List.iter (fun (_, x) ->
+                let factor = !*[%desc_of_group: _ partial_decryption] x in
+                let i = factor.message.owner in
                 if i < 1 || i > n then
                   Printf.ksprintf failwith
                     "partial decryption from unknown trustee %d" i
@@ -394,7 +367,6 @@ let make file =
                     "duplicate partial decryption from trustee %d" i
                 else
                   let vk, pvk, _ = keys.(i - 1) in
-                  let factor = !*[%desc_of_group: _ partial_decryption] x in
                   if not (E.check_factor tally ~vk ~pvk factor) then
                     Printf.ksprintf failwith
                       "invalid partial decryption from trustee %d" i
@@ -409,11 +381,10 @@ let make file =
         | _, None, _ -> failwith "missing trustees"
         | _, _, None -> failwith "no partial decryptions"
         | Some result, Some trustees, Some pds ->
-            let fill of_string (_, owned, x) =
-              { owned with payload = of_string x }
-            in
             let factors =
-              List.map (fill !*[%desc_of_group: _ partial_decryption]) pds
+              List.map
+                (fun (_, x) -> !*[%desc_of_group: _ partial_decryption] x)
+                pds
             in
             let* tally, sized = Lazy.force encrypted_tally in
             let sized = { sized with encrypted_tally = tally } in
@@ -427,17 +398,20 @@ let make file =
       let* cc, _ = Lazy.force encrypted_tally in
       let cc = E.extract_nh_ciphertexts cc in
       let sk = P.derive_sk seed in
-      let shuffle = E.shuffle_ciphertexts ~sk cc in
-      let shuffle_s = !+[%desc_of_group: _ shuffle] shuffle in
-      let owned = { owner; payload = Hash.hash_string shuffle_s } in
-      Lwt.return (shuffle_s, !+(owned_d hash_d) owned)
+      let shuffle = E.shuffle_ciphertexts ~owner ~sk cc in
+      Lwt.return @@ !+[%desc_of_group: _ shuffle] shuffle
 
     let checksums () =
       let* shuffles =
         let* x = Lazy.force raw_shuffles in
         match x with
         | None -> Lwt.return_none
-        | Some x -> Lwt.return_some @@ List.map (fun (_, x, _) -> x) x
+        | Some x ->
+            Lwt.return_some
+            @@ List.map
+                 (fun (h, x) ->
+                   ((!*[%desc_of_group: _ shuffle] x).message.owner, h))
+                 x
       in
       let* encrypted_tally, latest_encrypted_tally =
         try

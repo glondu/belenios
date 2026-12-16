@@ -30,7 +30,7 @@ open Belenios_web_api
 open Common
 
 let compute_partial_decryption (type a b) (election : (a, b) Election.u) trustee
-    ~encrypted_tally ~private_key =
+    ~encrypted_tally ~owner ~private_key =
   let open (val !Belenios_js.I18n.gettext) in
   let module W = (val election) in
   let module G = W.G in
@@ -54,11 +54,11 @@ let compute_partial_decryption (type a b) (election : (a, b) Election.u) trustee
         let module KG = T.MakeBasic (W.G) in
         Lwt.return (P.derive_sk private_key, KG.derive private_key)
   in
-  W.E.compute_factor encrypted_tally ~sk ~pdk
+  W.E.compute_factor encrypted_tally ~owner ~sk ~pdk
   |> Desc.Json.to_json [%desc_of_group: _ partial_decryption]
   |> Lwt.return
 
-let decrypt ~token (type a b) (election : (a, b) Election.u)
+let decrypt ~token ~owner (type a b) (election : (a, b) Election.u)
     (trustee : (a, b) tally_trustee) =
   let open (val !Belenios_js.I18n.gettext) in
   let module W = (val election) in
@@ -100,7 +100,8 @@ let decrypt ~token (type a b) (election : (a, b) Election.u)
     in
     let private_key = Option.get !seed in
     let* pd =
-      compute_partial_decryption election trustee ~encrypted_tally ~private_key
+      compute_partial_decryption election trustee ~encrypted_tally ~owner
+        ~private_key
     in
     partial_decryption := pd;
     let r = Tyxml_js.To_dom.of_button submit in

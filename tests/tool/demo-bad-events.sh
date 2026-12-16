@@ -255,24 +255,17 @@ decrypt () {
     belenios-tool election decrypt --privkey ../*.privkey --trustee-id 1
 }
 
-# Add a partial decryption of trustee 1, with the partial decryption
-# (first line output by decrypt) modified by jq filter $1, and the
-# owned partial decryption (second line) by jq filter $2
+# Add a partial decryption of trustee 1, modified by jq filter $1
 add_modified_pd () {
-    decrypt | {
-        IFS= read -r pd
-        pd="$(echo "$pd" | jq --compact-output "$1")"
-        echo "$pd"
-        jq --compact-output --arg h "$(printf "%s" "$pd" | sha256sum | cut -d" " -f1)" ".payload = \$h | $2"
-    } | belenios-tool archive add-event --type=PartialDecryption
+    decrypt | jq --compact-output "$1" | belenios-tool archive add-event --type=PartialDecryption
 }
 
 expect_rejected "an invalid partial decryption" '
-    add_modified_pd ".signature.response = \"1\"" "."
+    add_modified_pd ".signature.response = \"1\""
 ' "invalid partial decryption from trustee 1"
 
 expect_rejected "a partial decryption from an unknown trustee" '
-    add_modified_pd "." ".owner = 2"
+    add_modified_pd ".message.owner = 2"
 ' "partial decryption from unknown trustee 2"
 
 expect_rejected "two partial decryptions from the same trustee" '
@@ -303,13 +296,11 @@ belenios-tool election compute-encrypted-tally | belenios-tool archive add-event
 belenios-tool election verify
 snapshot
 
-# The trustee refuses to decrypt without shuffles, so forge an owned
-# partial decryption: its contents do not matter, the absence of
-# shuffles must be detected first
+# The trustee refuses to decrypt without shuffles, so forge a partial
+# decryption: its contents do not matter, the absence of shuffles must
+# be detected first
 expect_rejected "a partial decryption without shuffles" '
-    PD="{}"
-    printf "%s\n{\"owner\":1,\"payload\":\"%s\"}\n" "$PD" "$(printf "%s" "$PD" | sha256sum | cut -d" " -f1)" \
-        | belenios-tool archive add-event --type=PartialDecryption
+    echo "{}" | belenios-tool archive add-event --type=PartialDecryption
 ' "partial decryptions were found without shuffles"
 
 expect_rejected "a shuffle from an unknown trustee" '

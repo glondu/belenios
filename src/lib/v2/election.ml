@@ -216,7 +216,7 @@ module MakeElection (W : ELECTION_DATA) = struct
   let xch_shuffle =
     { dst = dst_prefix ^ "-shuffle"; desc = [%desc_of_group: _ raw_shuffle] }
 
-  let shuffle_ciphertexts ~sk cc =
+  let shuffle_ciphertexts ~owner ~sk cc =
     let rec loop i accu =
       if i >= 0 then
         let c = cc.(i) in
@@ -225,7 +225,7 @@ module MakeElection (W : ELECTION_DATA) = struct
         loop (i - 1) ((c', pi) :: accu)
       else
         let ciphertexts, proofs = Array.(split (of_list accu)) in
-        P.sign xch_shuffle sk { ciphertexts; proofs }
+        P.sign xch_shuffle sk { owner; ciphertexts; proofs }
     in
     loop (Array.length cc - 1) []
 
@@ -250,8 +250,9 @@ module MakeElection (W : ELECTION_DATA) = struct
       desc = [%desc_of_group: _ raw_partial_decryption];
     }
 
-  let compute_factor c ~sk ~pdk =
-    P.sign xch_partial_decryption sk (Shape.map (eg_factor pdk) c)
+  let compute_factor c ~owner ~sk ~pdk =
+    P.sign xch_partial_decryption sk
+      { owner; factors = Shape.map (eg_factor pdk) c }
 
   let check_factor c ~vk ~pvk:y f =
     let zkp = Hash.to_hex W.fingerprint ^ "|" ^ G.to_string y ^ "|" in
@@ -267,7 +268,7 @@ module MakeElection (W : ELECTION_DATA) = struct
              |]
            in
            Zq.(G.hash ~dst zkp commitments =% challenge))
-         c f.message
+         c f.message.factors
 
   type result_type = W.result
   type result = result_type election_result

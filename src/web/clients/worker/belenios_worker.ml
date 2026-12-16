@@ -23,7 +23,7 @@ open Js_of_ocaml
 open Belenios
 open Belenios_worker_messages
 
-let handle_shuffle { election; ciphertexts; seed } =
+let handle_shuffle { election; ciphertexts; owner; seed } =
   let election = Js.to_string election in
   let ciphertexts = Js.to_string ciphertexts in
   let module W = (val !*Election.t_d election) in
@@ -40,7 +40,7 @@ let handle_shuffle { election; ciphertexts; seed } =
     if nballots > threshold then (
       let sub = Array.map (fun x -> Array.sub x 0 threshold) ciphertexts in
       let start = new%js Js.date_now in
-      let _ = W.E.shuffle_ciphertexts ~sk sub in
+      let _ = W.E.shuffle_ciphertexts ~owner ~sk sub in
       let stop = new%js Js.date_now in
       let delta =
         (Js.to_float stop##valueOf -. Js.to_float start##valueOf) /. 1000.
@@ -53,7 +53,8 @@ let handle_shuffle { election; ciphertexts; seed } =
       cont ())
     else cont ()
   in
-  W.E.shuffle_ciphertexts ~sk ciphertexts |> !+[%desc_of_group: _ shuffle]
+  W.E.shuffle_ciphertexts ~owner ~sk ciphertexts
+  |> !+[%desc_of_group: _ shuffle]
   |> fun r -> Worker.post_message (ShuffleResult (Js.string r))
 
 let handle_request = function Shuffle r -> handle_shuffle r

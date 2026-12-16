@@ -94,14 +94,6 @@ let () =
       let payload what desc =
         Option.iter (fun h -> check what (get h) desc) e.payload
       in
-      let owned what desc =
-        Option.iter
-          (fun h ->
-            check (what ^ " (owned)") (get h) (owned_d hash_d);
-            let o = Desc.Json.of_string (owned_d hash_d) (get h) in
-            check what (get o.payload) desc)
-          e.payload
-      in
       match e.typ with
       | `Setup | `EndBallots | `EndShuffles -> ()
       | `Ballot -> payload "ballot" (ballot_d g zq)
@@ -116,9 +108,9 @@ let () =
               check "encrypted tally" (get t.encrypted_tally)
                 (encrypted_tally_d g))
             e.payload
-      | `Shuffle -> owned "shuffle" (shuffle_d g zq)
+      | `Shuffle -> payload "shuffle" (shuffle_d g zq)
       | `PartialDecryption ->
-          owned "partial decryption" (partial_decryption_d g zq)
+          payload "partial decryption" (partial_decryption_d g zq)
       | `Result -> payload "result" (election_result_d Desc.Core.json))
     events;
   Printf.printf "%s: %d objects checked, %d failures\n" dir !checked !failures;

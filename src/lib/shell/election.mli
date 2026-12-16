@@ -59,7 +59,7 @@ val compute_checksums :
   ('a, 'b) u ->
   ('a, 'b) trustees ->
   'a public_credentials ->
-  shuffles:hash owned list option ->
+  shuffles:(int * hash) list option ->
   encrypted_tally:hash option ->
   latest_encrypted_tally:hash option ->
   final:hash option ->
