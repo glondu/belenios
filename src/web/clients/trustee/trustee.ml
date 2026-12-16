@@ -277,6 +277,33 @@ module App (U : UI) = struct
           update_status ()
         in
         [ div [ btn_update ]; hr (); status_div ] |> Lwt.return
+    | [ "" ] ->
+        (* no board in the URL: the private key file says which board
+           and which trustee it is for *)
+        let input =
+          let@ s = make_private_key_input in
+          match !*stored_private_key_d s with
+          | { uuid; token; seed = s; _ } ->
+              seed := Some s;
+              Dom_html.window##.location##.hash
+              := Js.string (Printf.sprintf "%s/%s" (Uuid.to_string uuid) token)
+          | exception _ ->
+              alert
+              @@ s_
+                   "This file does not contain everything needed to access \
+                    your trustee page. Please use the link that you received."
+        in
+        Lwt.return
+          [
+            div
+              [
+                txt
+                @@ s_
+                     "To access your trustee page, use the link that you \
+                      received, or load your private key.";
+              ];
+            div [ input ];
+          ]
     | _ -> Lwt.return [ txt @@ s_ "Error in URL!" ]
 end
 

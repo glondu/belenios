@@ -740,11 +740,18 @@ module Make (Config : CONFIG) = struct
         private_creds;
       }
 
+  (* this uses the trustee page without its hash: the private key file
+     leads to the page of the trustee, without being asked again *)
   let acknowledge_election uuid (private_key, link) =
     Printf.printf "  Acknowledging election...\n%!";
     let@ session = Webdriver.with_session ~headless ~url:webdriver () in
     let session = new Webdriver.helpers session in
-    let* () = session#navigate_to link in
+    let bare_link =
+      match String.index_opt link '#' with
+      | Some i -> String.sub link 0 i
+      | None -> link
+    in
+    let* () = session#navigate_to bare_link in
     let* () = set_private_key session private_key in
     let* () =
       session#click_on ~selector:(Printf.sprintf "#acknowledge_%s" uuid)

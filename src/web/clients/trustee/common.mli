@@ -34,5 +34,10 @@ val seed : string option ref
 val refresh : (unit -> unit) ref
 val setup_pedersen_notifications : uuid -> token:string -> unit
 
+val make_private_key_input :
+  (string -> unit) -> [> Html_types.div ] Js_of_ocaml_tyxml.Tyxml_js.Html.elt
+(** [make_private_key_input handler] makes an input to load a private key file,
+    whose contents are given to [handler]. *)
+
 val load_and_check_private_key :
   ('a, 'b) group -> 'a -> #Dom.node Js.t -> (unit -> unit) -> unit
