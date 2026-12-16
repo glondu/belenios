@@ -855,6 +855,19 @@ let validate_election ~admin_id storage
   let* () = initialize_events storage w se raw_election trustees public_creds in
   (* create file with private keys *)
   let* () = Storage.E.set storage Server_seed Value server_seed in
+  (* the server, trustee 1, acknowledges the election *)
+  let* () =
+    let@ election =
+      Public_archive.with_election storage ~fallback:(fun () ->
+          Lwt.fail (Election_not_found (uuid, "validate_election")))
+    in
+    let module W = (val election) in
+    let module G = W.G in
+    let module P = Pki.Make (G) in
+    W.E.create_acknowledgement ~owner:1 ~sk:(P.derive_sk server_seed)
+    |> !+[%desc_of_group: _ acknowledgement]
+    |> add_acknowledgement storage
+  in
   (* clean up draft *)
   let* () = Storage.E.del storage Draft in
   (* clean up private credentials, if any *)
