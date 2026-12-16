@@ -91,17 +91,18 @@ de l'auditeur.
 Instructions pour les autorités de déchiffrement
 ------------------------------------------
 
-Pendant la préparation de l'élection, chaque autorité de déchiffrement
-est invitée à générer une clé de déchiffrement en suivant un lien
-envoyé par l'administrateur de l'élection. Les autorités de
-déchiffrement forment un bureau électoral, qui a son propre UUID,
-distinct de l'UUID de l'élection. Un bureau peut agir pour plusieurs
-élections, chacune avec son propre UUID : elles sont listées sur la
-page de l'autorité, sous `Élections associées à ce bureau électoral`.
-L'autorité doit suivre le lien, et s'assurer que l'URL de la page
-qu'elle obtient a une des formes suivantes (où PREFIXE est comme défini
-ci-dessus, UUID est l'UUID du bureau, et JETON est une chaîne de
-caractères d'apparence aléatoire) :
+Pendant la préparation d'un processus électoral pouvant comporter
+plusieurs élections, chaque autorité de déchiffrement est invitée à
+générer une clé de déchiffrement en suivant un lien envoyé par
+l'administrateur de l'élection. Les autorités de déchiffrement forment
+un bureau électoral, qui a son propre UUID, distinct de l'UUID de
+l'élection. Un bureau peut agir pour plusieurs élections, chacune avec
+son propre UUID : elles sont listées sur la page de l'autorité, sous
+`Élections associées à ce bureau électoral`. L'autorité doit suivre le
+lien, et s'assurer que l'URL de la page qu'elle obtient a une des
+formes suivantes (où PREFIXE est comme défini ci-dessus, UUID est
+l'UUID du bureau, et JETON est une chaîne de caractères d'apparence
+aléatoire) :
 
 - `PREFIXE/trustee#UUID/JETON`
 

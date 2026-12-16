@@ -86,16 +86,16 @@ voter can follow the auditor instructions below.
 Instructions for the trustees
 -----------------------------
 
-During the setup of the election, each trustee is invited to generate
-a decryption key by following a link sent by the election
-administrator. The trustees form an electoral board, which has its own
-UUID, distinct from the UUID of the election. A board can act for
-several elections, each with its own UUID: they are listed on the page
-of the trustee, under `Elections associated to this electoral board`.
-The trustee must follow the link, and make sure the URL of the
-resulting page has one of the following forms (where PREFIX is as
-defined above, UUID is the UUID of the board, and TOKEN is a
-random-looking character string):
+During the setup of an electoral process that may involve many
+elections, each trustee is invited to generate a decryption key by
+following a link sent by the election administrator. The trustees form
+an electoral board, which has its own UUID, distinct from the UUID of
+the election. A board can act for several elections, each with its own
+UUID: they are listed on the page of the trustee, under `Elections
+associated to this electoral board`. The trustee must follow the link,
+and make sure the URL of the resulting page has one of the following
+forms (where PREFIX is as defined above, UUID is the UUID of the
+board, and TOKEN is a random-looking character string):
 
 - `PREFIX/trustee#UUID/TOKEN`
 
