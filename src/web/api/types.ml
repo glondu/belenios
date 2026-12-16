@@ -422,6 +422,7 @@ type ('a, 'b) trustees_trustee_status_status =
 
 type ('a, 'b) trustees_trustee_status = {
   index : int;
+  address : string;
   status : ('a, 'b) trustees_trustee_status_status;
 }
 [@@deriving desc]

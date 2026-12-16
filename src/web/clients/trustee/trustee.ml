@@ -55,7 +55,7 @@ module App (U : UI) = struct
           | Error _ -> Lwt.return [ txt @@ s_ "Could not get parameters!" ]
           | Ok (x, _) -> cont x
         in
-        let (Wrapped_trustees_status (w, _)) = trustees in
+        let (Wrapped_trustees_status (w, { trustees; _ })) = trustees in
         let module G = (val w) in
         let status_div = div [] in
         let update_status =
@@ -70,11 +70,30 @@ module App (U : UI) = struct
               | Ok (x, _) -> Lwt.return_some x
             in
             status_div##.innerHTML := Js.string "";
+            let () =
+              match status with
+              | None -> ()
+              | Some { index; address; _ } ->
+                  let identity =
+                    match List.nth_opt trustees (index - 1) with
+                    | Some { name; _ } when name <> "" ->
+                        Printf.sprintf "%s <%s>" name address
+                    | _ -> address
+                  in
+                  appendElements status_div
+                    [
+                      div
+                        ~a:[ a_id "trustee_identity" ]
+                        [
+                          txt @@ s_ "Trustee:"; txt " "; strong [ txt identity ];
+                        ];
+                    ]
+            in
             match status with
             | None ->
                 appendElements status_div [ txt @@ s_ "Unknown state!" ];
                 Lwt.return_unit
-            | Some { index; status = `Draft x } ->
+            | Some { index; status = `Draft x; _ } ->
                 let* contents =
                   Generate.generate uuid ~token ~index (module G) x
                 in
@@ -84,6 +103,7 @@ module App (U : UI) = struct
                 {
                   index;
                   status = `Ready { cert_verification_key = vk; elections };
+                  _;
                 } ->
                 (* in each election of the board, the server is trustee
                    1, followed by the trustees of the board, in order;

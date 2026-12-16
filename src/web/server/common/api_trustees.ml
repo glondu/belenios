@@ -51,25 +51,36 @@ let with_trustee s w token (metadata : trustees_metadata) f =
       match Lopt.get_value dt with
       | None -> unauthorized
       | Some dt -> (
+          let find_index_and_address token_of address_of trustees =
+            List.find_mapi
+              (fun i t ->
+                if token_of t = token then Some (i, address_of t) else None)
+              trustees
+          in
           let i =
             match dt.mode with
             | `Basic p ->
-                List.find_index
-                  (fun (t : _ draft_basic_trustee) -> t.token = token)
+                find_index_and_address
+                  (fun (t : _ draft_basic_trustee) -> t.token)
+                  (fun t -> t.address)
                   p.trustees
             | `Threshold p ->
-                List.find_index
-                  (fun (t : _ draft_threshold_trustee) -> t.token = token)
+                find_index_and_address
+                  (fun (t : _ draft_threshold_trustee) -> t.token)
+                  (fun t -> t.address)
                   p.trustees
           in
           match i with
-          | Some i -> f (token, i + 1, Some (dt, set))
+          | Some (i, address) -> f (token, i + 1, address, Some (dt, set))
           | None -> unauthorized))
   | Some ts -> (
       match
-        List.find_index (fun (t : external_trustee) -> t.token = token) ts
+        List.find_mapi
+          (fun i (t : external_trustee) ->
+            if t.token = token then Some (i, t.address) else None)
+          ts
       with
-      | Some i -> f (token, i + 1, None)
+      | Some (i, address) -> f (token, i + 1, address, None)
       | None -> unauthorized)
 
 let check_address address =
@@ -694,7 +705,7 @@ let dispatch_trustees uuid ~token ~ifmatch endpoint method_ body s
               ok)
       | _ -> method_not_allowed)
   | [ token; "trustee" ] -> (
-      let@ token, index, dt = with_trustee s G.spec token metadata in
+      let@ token, index, address, dt = with_trustee s G.spec token metadata in
       match method_ with
       | `GET -> (
           let@ () =
@@ -728,12 +739,14 @@ let dispatch_trustees uuid ~token ~ifmatch endpoint method_ body s
                 Lwt.return
                 @@ {
                      index;
+                     address;
                      status = `Ready { cert_verification_key; elections };
                    }
             | Some (dt, _) -> cont dt
           in
           let@ () =
-           fun cont -> Lwt.return @@ { index; status = `Draft (cont ()) }
+           fun cont ->
+            Lwt.return @@ { index; address; status = `Draft (cont ()) }
           in
           match dt.mode with
           | `Basic p -> (
@@ -790,7 +803,7 @@ let dispatch_trustees uuid ~token ~ifmatch endpoint method_ body s
           ok
       | _ -> method_not_allowed)
   | [ token; "pedersen-events" ] -> (
-      let@ _, index, dt = with_trustee s G.spec token metadata in
+      let@ _, index, _, dt = with_trustee s G.spec token metadata in
       match method_ with
       | `GET -> (
           match dt with
