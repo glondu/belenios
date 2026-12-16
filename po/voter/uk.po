@@ -44,7 +44,7 @@ msgstr " бюлетень(-і) було прийнято та "
 msgid " ballot(s) have been accepted."
 msgstr " бюлетень(-і) було прийнято."
 
-#: src/web/clients/election/home.ml:427
+#: src/web/clients/election/home.ml:444
 msgid " for more information."
 msgstr " для додаткової інформації."
 
@@ -64,25 +64,25 @@ msgstr " у наступному полі: "
 msgid " is rejected, because "
 msgstr " відхиляється, оскільки "
 
-#: src/web/clients/election/home.ml:387 src/web/clients/election/home.ml:356
+#: src/web/clients/election/home.ml:404 src/web/clients/election/home.ml:373
 msgid "%d blank ballot(s)"
 msgstr "%d чистий бюлетень(и)"
 
-#: src/web/clients/election/home.ml:453 src/web/clients/election/home.ml:363
+#: src/web/clients/election/home.ml:470 src/web/clients/election/home.ml:380
 msgid "%d invalid ballot(s)"
 msgstr "%d недійсних бюлетень(-ів)"
 
-#: src/web/clients/election/home.ml:208
+#: src/web/clients/election/home.ml:225
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
 "%d з наступних %d довірених осіб [відкриті ключі] потрібні для розшифровки "
 "результатів виборів:"
 
-#: src/web/clients/election/home.ml:381 src/web/clients/election/home.ml:350
+#: src/web/clients/election/home.ml:398 src/web/clients/election/home.ml:367
 msgid "%d valid (non-blank) ballot(s)"
 msgstr "%d дійсний (непорожній) бюлетень(и)"
 
-#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
+#: src/web/clients/election/home.ml:399 src/web/clients/election/home.ml:368
 msgid "%d valid ballot(s)"
 msgstr "%d дійсних бюлетенів"
 
@@ -102,13 +102,13 @@ msgstr "+ Додайте тут рівень переваг"
 msgid ", or "
 msgstr ", або "
 
-#: src/web/clients/election/home.ml:415
+#: src/web/clients/election/home.ml:432
 msgid "A Condorcet winner is a candidate that is preferred over all the other candidates."
 msgstr ""
 "Переможець за методом Кондорсе - кандидат, якому надають перевагу над усіма "
 "іншими кандидатами."
 
-#: src/web/clients/election/home.ml:460
+#: src/web/clients/election/home.ml:477
 msgid "A ballot is invalid if two candidates have been given the same preference order or if a rank is missing."
 msgstr ""
 "Бюлетень недійсний, якщо двом кандидатам було надано однаковий порядок "
@@ -122,7 +122,7 @@ msgstr "Специфікація зашифрованих бюлетенів т�
 msgid "A verification code has been sent to %s."
 msgstr "Код підтвердження надіслано на %s."
 
-#: src/web/clients/election/home.ml:303
+#: src/web/clients/election/home.ml:320
 msgid "About this election"
 msgstr "Про ці вибори"
 
@@ -134,7 +134,7 @@ msgstr "Над позицією %d"
 msgid "Accepted ballots"
 msgstr "Прийняті бюлетені"
 
-#: src/web/clients/election/home.ml:369
+#: src/web/clients/election/home.ml:386
 msgid "According to Majority Judgment, the ranking is:"
 msgstr "Згідно з рішенням більшості, рейтинг такий:"
 
@@ -155,7 +155,7 @@ msgstr "Адміністратор"
 msgid "Advanced mode"
 msgstr "Розширений режим"
 
-#: src/web/clients/election/home.ml:177
+#: src/web/clients/election/home.ml:191
 msgid "All of the following trustees (verification keys) are needed to decrypt the result:"
 msgstr ""
 "Для розшифровки результату потрібні всі наступні довірені особи (ключі "
@@ -173,7 +173,7 @@ msgstr "Або ж ви можете перейти за посиланням:"
 msgid "Answer to questions"
 msgstr "Відровісти на запитання"
 
-#: src/web/clients/election/home.ml:824
+#: src/web/clients/election/home.ml:841
 msgid "Audit data not available."
 msgstr "Дані аудиту недоступні."
 
@@ -242,7 +242,7 @@ msgstr "З повагою,"
 #. src/web/clients/booth/recap.ml:40
 #. src/web/clients/booth/answers.ml:155
 #. src/web/clients/booth/answers.ml:59
-#. src/web/clients/election/home.ml:522
+#. src/web/clients/election/home.ml:539
 msgid "Blank vote"
 msgstr "Протестний голос"
 
@@ -286,11 +286,11 @@ msgstr ""
 msgid "Could not get server configuration!"
 msgstr "Не вдалося отримати конфігурацію сервера!"
 
-#: src/web/clients/election/home.ml:226
+#: src/web/clients/election/home.ml:243
 msgid "Credentials authority"
 msgstr "Орган повноважень"
 
-#: src/web/clients/election/home.ml:231
+#: src/web/clients/election/home.ml:248
 msgid "Credentials fingerprint"
 msgstr "Відбиток облікових даних"
 
@@ -370,15 +370,15 @@ msgstr "Помилка!"
 msgid "File:"
 msgstr "Файл:"
 
-#: src/web/clients/election/home.ml:293
+#: src/web/clients/election/home.ml:310
 msgid "Final fingerprint"
 msgstr "Остаточний відбиток пальця"
 
-#: src/web/clients/election/home.ml:281
+#: src/web/clients/election/home.ml:298
 msgid "Fingerprint of the encrypted tally"
 msgstr "Відбиток зашифрованого рахунку"
 
-#: src/web/clients/election/home.ml:250
+#: src/web/clients/election/home.ml:267
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
@@ -403,7 +403,7 @@ msgstr "Якщо посилання вище не працює:"
 msgid "If you want to vote, you must "
 msgstr "Якщо ви хочете проголосувати, ви повинні "
 
-#: src/web/clients/election/home.ml:488
+#: src/web/clients/election/home.ml:505
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 "У нашій реалізації, коли кілька кандидатів мають однакову кількість голосів, "
@@ -418,20 +418,20 @@ msgstr "Ввід посвідчення"
 msgid "Invalid credential!"
 msgstr "Недійсне посвідчення!"
 
-#: src/web/clients/election/home.ml:596
+#: src/web/clients/election/home.ml:613
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
 "Він містить усі подані бюлетені в чіткому порядку, у довільному порядку."
 
-#: src/web/clients/election/home.ml:577
+#: src/web/clients/election/home.ml:594
 msgid "It is up to you to apply your favorite counting method."
 msgstr "Ви вирішуєте застосувати свій улюблений метод підрахунку."
 
-#: src/web/clients/election/home.ml:728
+#: src/web/clients/election/home.ml:745
 msgid "It will open at %s (time left: %s)."
 msgstr "Він відкриється о %s (залишився час: %s)."
 
-#: src/web/clients/election/home.ml:593
+#: src/web/clients/election/home.ml:610
 msgid "JSON result"
 msgstr "Результат JSON"
 
@@ -470,11 +470,11 @@ msgstr "Вхід"
 msgid "Log in with %s"
 msgstr "Увійдіть за допомогою %s"
 
-#: src/web/clients/election/home.ml:499
+#: src/web/clients/election/home.ml:516
 msgid "Look at the raw events for more details."
 msgstr "Дивіться необроблені події, щоб дізнатися більше."
 
-#: src/web/clients/election/home.ml:483
+#: src/web/clients/election/home.ml:500
 msgid "Many variants of STV exist, depending for example on how to break ties."
 msgstr ""
 "Існує багато варіантів STV, залежно, наприклад, від того, як розірвати "
@@ -503,7 +503,7 @@ msgstr "Не знайдено"
 msgid "Not ranked"
 msgstr "Без рейтингу"
 
-#: src/web/clients/election/home.ml:666
+#: src/web/clients/election/home.ml:683
 msgid "Number of accepted ballots: "
 msgstr "Кількість прийнятих бюлетенів: "
 
@@ -628,7 +628,7 @@ msgstr "Питання %d із %d"
 msgid "Ranked"
 msgstr "Рейтинг"
 
-#: src/web/clients/election/home.ml:470
+#: src/web/clients/election/home.ml:487
 msgid "Raw events"
 msgstr "Необроблені події"
 
@@ -636,7 +636,7 @@ msgstr "Необроблені події"
 msgid "Redirection"
 msgstr "Перенаправлення"
 
-#: src/web/clients/election/home.ml:706
+#: src/web/clients/election/home.ml:723
 msgid "Refresh status"
 msgstr ""
 
@@ -656,7 +656,7 @@ msgstr "Переглянути та зашифрувати"
 msgid "Sealing log fingerprint"
 msgstr "Відбиток журналу запечатування"
 
-#: src/web/clients/election/home.ml:818
+#: src/web/clients/election/home.ml:835
 msgid "See accepted ballots"
 msgstr "Переглянути прийняті бюлетені"
 
@@ -668,7 +668,7 @@ msgstr "Сеанс закінчився"
 msgid "Set"
 msgstr "Встановити"
 
-#: src/web/clients/election/home.ml:420
+#: src/web/clients/election/home.ml:437
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 "Існує кілька методів, щоб вирішити, якого кандидата обрати, коли немає "
@@ -682,7 +682,7 @@ msgstr "Розумний трекер для голосування"
 msgid "Specification"
 msgstr ""
 
-#: src/web/clients/election/home.ml:791
+#: src/web/clients/election/home.ml:808
 msgid "Start"
 msgstr "Почати"
 
@@ -705,7 +705,7 @@ msgstr "Надіслати шляхом копіювання/вставки"
 msgid "Submit by file"
 msgstr "Надсилайте файлами"
 
-#: src/web/clients/election/home.ml:495
+#: src/web/clients/election/home.ml:512
 msgid "Such candidates are marked as \"TieWin\" when they are elected and as \"TieLose\" if they have lost."
 msgstr ""
 "Такі кандидати позначаються як «TieWin», коли вони обрані, і як «TieLose», "
@@ -719,23 +719,23 @@ msgstr "Умови обслуговування"
 msgid "Thank you for voting!"
 msgstr "Дякуємо за голосування!"
 
-#: src/web/clients/election/home.ml:432
+#: src/web/clients/election/home.ml:449
 msgid "The Schulze winners are:"
 msgstr "Переможцями по Шульце стали:"
 
-#: src/web/clients/election/home.ml:504
+#: src/web/clients/election/home.ml:521
 msgid "The Single Transferable Vote winners are:"
 msgstr "Переможцями в категорії «Єдиний передаваний голос» є:"
 
-#: src/web/clients/election/home.ml:715
+#: src/web/clients/election/home.ml:732
 msgid "The election is being prepared. Please come back later."
 msgstr "Вибори готуються. Будь ласка, поверніться пізніше."
 
-#: src/web/clients/election/home.ml:762 src/web/clients/election/home.ml:756
+#: src/web/clients/election/home.ml:779 src/web/clients/election/home.ml:773
 msgid "The election is closed and being tallied."
 msgstr "Вибори закриті і підраховуються."
 
-#: src/web/clients/election/home.ml:747
+#: src/web/clients/election/home.ml:764
 msgid "The election will close at %s (time left: %s)."
 msgstr "Вибори завершаться о %s (залишився час: %s)."
 
@@ -747,11 +747,11 @@ msgstr "Відбитки пальців відрізняються!"
 msgid "The fingerprints match!"
 msgstr "Відбитки пальців збігаються!"
 
-#: src/web/clients/election/home.ml:588
+#: src/web/clients/election/home.ml:605
 msgid "The raw results can be viewed in the "
 msgstr "Необроблені результати можна переглянути в "
 
-#: src/web/clients/election/home.ml:480
+#: src/web/clients/election/home.ml:497
 msgid "There has been at least one tie."
 msgstr "Була принаймні одна нічия."
 
@@ -767,15 +767,15 @@ msgstr ""
 "Цих виборів не існує. Це може статися для виборів, які ще не були відкриті "
 "або були видалені."
 
-#: src/web/clients/election/home.ml:766
+#: src/web/clients/election/home.ml:783
 msgid "This election has been tallied."
 msgstr "Ці вибори були підраховані."
 
-#: src/web/clients/election/home.ml:767
+#: src/web/clients/election/home.ml:784
 msgid "This election is archived."
 msgstr "Ці вибори заархівовані."
 
-#: src/web/clients/election/home.ml:736
+#: src/web/clients/election/home.ml:753
 msgid "This election is currently closed."
 msgstr "Наразі ці вибори закриті."
 
@@ -783,7 +783,7 @@ msgstr "Наразі ці вибори закриті."
 msgid "This vote replaces any previous vote."
 msgstr "Це голосування замінює будь-яке попереднє голосування."
 
-#: src/web/clients/election/home.ml:405 src/web/clients/election/home.ml:343
+#: src/web/clients/election/home.ml:422 src/web/clients/election/home.ml:360
 msgid "Tie:"
 msgstr "Нічия:"
 
@@ -805,15 +805,15 @@ msgstr "Вибрано замало відповідей. Мінімум: %d."
 msgid "Too many answers are selected. Maximum: %d."
 msgstr "Вибрано забагато відповідей. Максимум: %d."
 
-#: src/web/clients/election/home.ml:646
+#: src/web/clients/election/home.ml:663
 msgid "Total weight of accepted ballots:"
 msgstr "Загальна вага прийнятих бюлетенів:"
 
-#: src/web/clients/election/home.ml:264
+#: src/web/clients/election/home.ml:281
 msgid "Trustees shuffled the ballots in the following order:"
 msgstr "Довірені особи перетасували бюлетені в такому порядку:"
 
-#: src/web/clients/election/home.ml:632
+#: src/web/clients/election/home.ml:649
 msgid "Unsupported question type"
 msgstr "Непідтримуваний тип запитання"
 
@@ -851,7 +851,7 @@ msgstr ""
 "Попередження: цей електронний лист містить особисті та конфіденційні "
 "матеріали, тому його не можна пересилати."
 
-#: src/web/clients/election/home.ml:424
+#: src/web/clients/election/home.ml:441
 msgid "We use here the Schulze method and we refer voters to "
 msgstr "Ми використовуємо тут метод Шульце і посилаємося на виборців "
 
@@ -893,7 +893,7 @@ msgstr "Ви можете "
 msgid "You can also "
 msgstr "Ви також можете "
 
-#: src/web/clients/election/home.ml:668
+#: src/web/clients/election/home.ml:685
 msgid "You can also download the "
 msgstr "Ви також можете завантажити "
 
@@ -1011,7 +1011,7 @@ msgstr "параметри"
 msgid "public data"
 msgstr "публічні дані"
 
-#: src/web/clients/election/home.ml:656
+#: src/web/clients/election/home.ml:673
 msgid "raw result"
 msgstr "необроблений результат"
 
@@ -1031,7 +1031,7 @@ msgstr "почати з початку"
 msgid "terms of service"
 msgstr "умови обслуговування"
 
-#: src/web/clients/election/home.ml:426
+#: src/web/clients/election/home.ml:443
 msgid "the Wikipedia page"
 msgstr "сторінку Вікіпедії"
 

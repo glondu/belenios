@@ -43,7 +43,7 @@ msgstr " Wahlzettel wurden angenommen, und "
 msgid " ballot(s) have been accepted."
 msgstr " Stimmzettel wurden angenommen."
 
-#: src/web/clients/election/home.ml:427
+#: src/web/clients/election/home.ml:444
 msgid " for more information."
 msgstr " für mehr Informationen."
 
@@ -63,25 +63,25 @@ msgstr " in das folgende Feld ein: "
 msgid " is rejected, because "
 msgstr " wurde abgelehnt, weil "
 
-#: src/web/clients/election/home.ml:387 src/web/clients/election/home.ml:356
+#: src/web/clients/election/home.ml:404 src/web/clients/election/home.ml:373
 msgid "%d blank ballot(s)"
 msgstr "%d leere(r) Stimmzettel"
 
-#: src/web/clients/election/home.ml:453 src/web/clients/election/home.ml:363
+#: src/web/clients/election/home.ml:470 src/web/clients/election/home.ml:380
 msgid "%d invalid ballot(s)"
 msgstr "%d ungültige(r) Stimmzettel"
 
-#: src/web/clients/election/home.ml:208
+#: src/web/clients/election/home.ml:225
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
 msgstr ""
 "%d der folgenden %d Treuhänder [public keys] werden benötigt, um das "
 "Wahlergebnis zu entschlüsseln:"
 
-#: src/web/clients/election/home.ml:381 src/web/clients/election/home.ml:350
+#: src/web/clients/election/home.ml:398 src/web/clients/election/home.ml:367
 msgid "%d valid (non-blank) ballot(s)"
 msgstr "%d gültige(r) (nicht leere) Stimmzettel"
 
-#: src/web/clients/election/home.ml:382 src/web/clients/election/home.ml:351
+#: src/web/clients/election/home.ml:399 src/web/clients/election/home.ml:368
 msgid "%d valid ballot(s)"
 msgstr "%d gültige(r) Stimmzettel"
 
@@ -101,13 +101,13 @@ msgstr "+ Präferenzrang hier einfügen"
 msgid ", or "
 msgstr ", oder "
 
-#: src/web/clients/election/home.ml:415
+#: src/web/clients/election/home.ml:432
 msgid "A Condorcet winner is a candidate that is preferred over all the other candidates."
 msgstr ""
 "Ein Cordorcet-Gewinner ist ein Kandidat, der jeden anderen in einer "
 "paarweisen Abstimmung besiegt."
 
-#: src/web/clients/election/home.ml:460
+#: src/web/clients/election/home.ml:477
 msgid "A ballot is invalid if two candidates have been given the same preference order or if a rank is missing."
 msgstr ""
 "Ein Stimmzettel ist ungültig, wenn zwei Kandidaten gleich bewertet werden "
@@ -123,7 +123,7 @@ msgstr ""
 msgid "A verification code has been sent to %s."
 msgstr "Ein Verifizierungscode wurde an %s gesendet."
 
-#: src/web/clients/election/home.ml:303
+#: src/web/clients/election/home.ml:320
 msgid "About this election"
 msgstr "Informationen zu dieser Wahl"
 
@@ -135,7 +135,7 @@ msgstr "Über Position %d"
 msgid "Accepted ballots"
 msgstr "Angenommene Stimmzettel"
 
-#: src/web/clients/election/home.ml:369
+#: src/web/clients/election/home.ml:386
 msgid "According to Majority Judgment, the ranking is:"
 msgstr "Nach der Mehrheitsentscheidung lautet die Rangfolge:"
 
@@ -156,7 +156,7 @@ msgstr "Administrator"
 msgid "Advanced mode"
 msgstr "Erweiterter Modus"
 
-#: src/web/clients/election/home.ml:177
+#: src/web/clients/election/home.ml:191
 msgid "All of the following trustees (verification keys) are needed to decrypt the result:"
 msgstr ""
 "Jeder der folgenden Wahlprüfer (Verifikationsschlüssel) muss das Ergebnis "
@@ -176,7 +176,7 @@ msgstr ""
 msgid "Answer to questions"
 msgstr "Fragen beantworten"
 
-#: src/web/clients/election/home.ml:824
+#: src/web/clients/election/home.ml:841
 msgid "Audit data not available."
 msgstr "Prüfdaten nicht verfügbar."
 
@@ -245,7 +245,7 @@ msgstr "Mit freundlichen Grüßen,"
 #. src/web/clients/booth/recap.ml:40
 #. src/web/clients/booth/answers.ml:155
 #. src/web/clients/booth/answers.ml:59
-#. src/web/clients/election/home.ml:522
+#. src/web/clients/election/home.ml:539
 msgid "Blank vote"
 msgstr "Enthaltung"
 
@@ -289,11 +289,11 @@ msgstr ""
 msgid "Could not get server configuration!"
 msgstr ""
 
-#: src/web/clients/election/home.ml:226
+#: src/web/clients/election/home.ml:243
 msgid "Credentials authority"
 msgstr "Zertifizierungsstelle"
 
-#: src/web/clients/election/home.ml:231
+#: src/web/clients/election/home.ml:248
 msgid "Credentials fingerprint"
 msgstr ""
 
@@ -373,15 +373,15 @@ msgstr "FEHLER!"
 msgid "File:"
 msgstr "Datei:"
 
-#: src/web/clients/election/home.ml:293
+#: src/web/clients/election/home.ml:310
 msgid "Final fingerprint"
 msgstr ""
 
-#: src/web/clients/election/home.ml:281
+#: src/web/clients/election/home.ml:298
 msgid "Fingerprint of the encrypted tally"
 msgstr ""
 
-#: src/web/clients/election/home.ml:250
+#: src/web/clients/election/home.ml:267
 msgid "Fingerprint of the encrypted tally after shuffles:"
 msgstr ""
 
@@ -406,7 +406,7 @@ msgstr "Falls der obenstehende Link nicht funktioniert:"
 msgid "If you want to vote, you must "
 msgstr "Wenn Sie wählen möchten, müssen Sie "
 
-#: src/web/clients/election/home.ml:488
+#: src/web/clients/election/home.ml:505
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
 msgstr ""
 "In unserer Implementierung folgen wir, wenn mehrere Kandidaten die gleiche "
@@ -422,21 +422,21 @@ msgstr "Wahl-Berechtigungsnachweis (\"Credentials\") eingeben"
 msgid "Invalid credential!"
 msgstr "Falscher Wahl-Berechtigungsnachweis (\"Credentials\")!"
 
-#: src/web/clients/election/home.ml:596
+#: src/web/clients/election/home.ml:613
 msgid "It contains all submitted ballots in clear, in random order."
 msgstr ""
 "Es enthält alle abgegebenen Stimmzettel in übersichtlicher, zufälliger "
 "Reihenfolge."
 
-#: src/web/clients/election/home.ml:577
+#: src/web/clients/election/home.ml:594
 msgid "It is up to you to apply your favorite counting method."
 msgstr "Es ist Ihnen überlassen, Ihre bevorzugte Zählmethode anzuwenden."
 
-#: src/web/clients/election/home.ml:728
+#: src/web/clients/election/home.ml:745
 msgid "It will open at %s (time left: %s)."
 msgstr "Es öffnet um %s (verbleibende Zeit: %s)."
 
-#: src/web/clients/election/home.ml:593
+#: src/web/clients/election/home.ml:610
 msgid "JSON result"
 msgstr "JSON-Ergebnis"
 
@@ -475,11 +475,11 @@ msgstr "Anmelden"
 msgid "Log in with %s"
 msgstr "Anmelden mit %s"
 
-#: src/web/clients/election/home.ml:499
+#: src/web/clients/election/home.ml:516
 msgid "Look at the raw events for more details."
 msgstr "Weitere Informationen finden Sie in den Rohdaten."
 
-#: src/web/clients/election/home.ml:483
+#: src/web/clients/election/home.ml:500
 msgid "Many variants of STV exist, depending for example on how to break ties."
 msgstr ""
 "Es gibt viele Varianten von STV, die zum Beispiel davon abhängen, wie die "
@@ -508,7 +508,7 @@ msgstr "Nicht gefunden"
 msgid "Not ranked"
 msgstr "Nicht eingeordnet"
 
-#: src/web/clients/election/home.ml:666
+#: src/web/clients/election/home.ml:683
 msgid "Number of accepted ballots: "
 msgstr "Anzahl angenommener Stimmzettel: "
 
@@ -635,7 +635,7 @@ msgstr "Frage %d von %d"
 msgid "Ranked"
 msgstr "Mit Rangfolge"
 
-#: src/web/clients/election/home.ml:470
+#: src/web/clients/election/home.ml:487
 msgid "Raw events"
 msgstr "Unverarbeitete Ereignisse"
 
@@ -643,7 +643,7 @@ msgstr "Unverarbeitete Ereignisse"
 msgid "Redirection"
 msgstr "Weiterleitung"
 
-#: src/web/clients/election/home.ml:706
+#: src/web/clients/election/home.ml:723
 msgid "Refresh status"
 msgstr ""
 
@@ -663,7 +663,7 @@ msgstr "Überprüfen und verschlüsseln"
 msgid "Sealing log fingerprint"
 msgstr ""
 
-#: src/web/clients/election/home.ml:818
+#: src/web/clients/election/home.ml:835
 msgid "See accepted ballots"
 msgstr "Angenommene Stimmen anzeigen"
 
@@ -675,7 +675,7 @@ msgstr ""
 msgid "Set"
 msgstr "Anwenden"
 
-#: src/web/clients/election/home.ml:420
+#: src/web/clients/election/home.ml:437
 msgid "Several techniques exist to decide which candidate to elect when there is no Condorcet winner."
 msgstr ""
 "Es gibt verschiedene Techniken, um zu entscheiden, welcher Kandidat gewählt "
@@ -689,7 +689,7 @@ msgstr ""
 msgid "Specification"
 msgstr ""
 
-#: src/web/clients/election/home.ml:791
+#: src/web/clients/election/home.ml:808
 msgid "Start"
 msgstr "Start"
 
@@ -712,7 +712,7 @@ msgstr "Per Kopieren/Einfügen absenden"
 msgid "Submit by file"
 msgstr "Per Datei absenden"
 
-#: src/web/clients/election/home.ml:495
+#: src/web/clients/election/home.ml:512
 msgid "Such candidates are marked as \"TieWin\" when they are elected and as \"TieLose\" if they have lost."
 msgstr ""
 "Solche Kandidaten werden als \"TieWin\" gekennzeichnet, wenn sie gewählt "
@@ -726,23 +726,23 @@ msgstr "Nutzungsbedingungen"
 msgid "Thank you for voting!"
 msgstr "Vielen Dank für Ihre Stimme!"
 
-#: src/web/clients/election/home.ml:432
+#: src/web/clients/election/home.ml:449
 msgid "The Schulze winners are:"
 msgstr "Die Schulze-Gewinner sind:"
 
-#: src/web/clients/election/home.ml:504
+#: src/web/clients/election/home.ml:521
 msgid "The Single Transferable Vote winners are:"
 msgstr "Die Gewinner der Übertragbaren Einzelstimmgebung sind:"
 
-#: src/web/clients/election/home.ml:715
+#: src/web/clients/election/home.ml:732
 msgid "The election is being prepared. Please come back later."
 msgstr "Die Wahl wird vorbereitet. Bitte kommen Sie später wieder."
 
-#: src/web/clients/election/home.ml:762 src/web/clients/election/home.ml:756
+#: src/web/clients/election/home.ml:779 src/web/clients/election/home.ml:773
 msgid "The election is closed and being tallied."
 msgstr "Diese Abstimmung ist beendet und wird ausgezählt."
 
-#: src/web/clients/election/home.ml:747
+#: src/web/clients/election/home.ml:764
 msgid "The election will close at %s (time left: %s)."
 msgstr "Die Wahl endet um %s (verbleibende Zeit: %s)."
 
@@ -754,11 +754,11 @@ msgstr "Die Fingerabdrücke sind unterschiedlich!"
 msgid "The fingerprints match!"
 msgstr "Die Fingerabdrücke sind identisch!"
 
-#: src/web/clients/election/home.ml:588
+#: src/web/clients/election/home.ml:605
 msgid "The raw results can be viewed in the "
 msgstr "Die unverarbeiteten Ergebnisse finden Sie in der "
 
-#: src/web/clients/election/home.ml:480
+#: src/web/clients/election/home.ml:497
 msgid "There has been at least one tie."
 msgstr "Es gab mindestens ein Unentschieden."
 
@@ -774,15 +774,15 @@ msgstr ""
 "Diese Abstimmung existiert nicht. Dies kann bei Abstimmungen der Fall sein, "
 "die noch nicht geöffnet oder gelöscht wurden."
 
-#: src/web/clients/election/home.ml:766
+#: src/web/clients/election/home.ml:783
 msgid "This election has been tallied."
 msgstr "Diese Abstimmung wurde ausgezählt."
 
-#: src/web/clients/election/home.ml:767
+#: src/web/clients/election/home.ml:784
 msgid "This election is archived."
 msgstr "Diese Abstimmung wurde archiviert."
 
-#: src/web/clients/election/home.ml:736
+#: src/web/clients/election/home.ml:753
 msgid "This election is currently closed."
 msgstr "Diese Abstimmung ist beendet."
 
@@ -790,7 +790,7 @@ msgstr "Diese Abstimmung ist beendet."
 msgid "This vote replaces any previous vote."
 msgstr "Diese Stimme ersetzt eine eventuelle vorherige Stimme."
 
-#: src/web/clients/election/home.ml:405 src/web/clients/election/home.ml:343
+#: src/web/clients/election/home.ml:422 src/web/clients/election/home.ml:360
 msgid "Tie:"
 msgstr "Unentschieden:"
 
@@ -812,16 +812,16 @@ msgstr "Es sind zu wenige Antworten ausgewählt. Minimum: %d."
 msgid "Too many answers are selected. Maximum: %d."
 msgstr "Es sind zu viele Antworten ausgewählt. Maximum: %d."
 
-#: src/web/clients/election/home.ml:646
+#: src/web/clients/election/home.ml:663
 msgid "Total weight of accepted ballots:"
 msgstr "Gesamtgewichtung der angenommenen Stimmzettel:"
 
-#: src/web/clients/election/home.ml:264
+#: src/web/clients/election/home.ml:281
 msgid "Trustees shuffled the ballots in the following order:"
 msgstr ""
 "Die Wahlprüfer haben die Stimmzettel in der folgenden Reihenfolge gemischt:"
 
-#: src/web/clients/election/home.ml:632
+#: src/web/clients/election/home.ml:649
 msgid "Unsupported question type"
 msgstr "Nicht unterstützter Fragetyp"
 
@@ -859,7 +859,7 @@ msgstr ""
 "Warnung: Diese E-Mail enthält persönliche und vertrauliche Informationen und "
 "darf nicht weitergeleitet werden."
 
-#: src/web/clients/election/home.ml:424
+#: src/web/clients/election/home.ml:441
 msgid "We use here the Schulze method and we refer voters to "
 msgstr "Wir verwenden hier die Schulze-Methode und verweisen die Wähler auf "
 
@@ -901,7 +901,7 @@ msgstr "Sie können "
 msgid "You can also "
 msgstr "Sie können auch "
 
-#: src/web/clients/election/home.ml:668
+#: src/web/clients/election/home.ml:685
 msgid "You can also download the "
 msgstr "Sie können außerdem das "
 
@@ -1018,7 +1018,7 @@ msgstr "Parameter"
 msgid "public data"
 msgstr "Oeffentliche Daten"
 
-#: src/web/clients/election/home.ml:656
+#: src/web/clients/election/home.ml:673
 msgid "raw result"
 msgstr "unbearbeitetes Ergebnis"
 
@@ -1038,7 +1038,7 @@ msgstr "von Anfang an starten"
 msgid "terms of service"
 msgstr "Nutzungsbedingungen"
 
-#: src/web/clients/election/home.ml:426
+#: src/web/clients/election/home.ml:443
 msgid "the Wikipedia page"
 msgstr "die Wikipedia-Seite"
 
