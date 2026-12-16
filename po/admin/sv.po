@@ -1,12 +1,11 @@
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:25+0000\n"
-"PO-Revision-Date: 2026-12-02 14:20+0000\n"
-"Last-Translator: Daniel Nylander "
-"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 13:52+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 "
+"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/belenios/admin/"
 "sv/>\n"
 "MIME-Version: 1.0\n"
@@ -14,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: sv\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/web/clients/admin/trustees_tab.ml:222
 msgid " (server is not counted)"
@@ -52,8 +51,8 @@ msgstr " när som helst under valet."
 msgid " as user "
 msgstr " som användare "
 
-#: src/web/server/common/pages_admin.ml:375
 #. src/web/server/common/pages_admin.ml:324
+#: src/web/server/common/pages_admin.ml:375
 msgid " because "
 msgstr " eftersom "
 
@@ -61,8 +60,8 @@ msgstr " eftersom "
 msgid " has been accepted."
 msgstr " har godkänts."
 
-#: src/web/server/common/pages_admin.ml:257
 #. src/web/server/common/pages_admin.ml:224
+#: src/web/server/common/pages_admin.ml:257
 msgid " in the following box: "
 msgstr " i följande ruta: "
 
@@ -90,8 +89,8 @@ msgstr "(ingen titel)"
 msgid "(none)"
 msgstr "(inga)"
 
-#: src/web/server/common/pages_admin.ml:377
 #. src/web/server/common/pages_admin.ml:326
+#: src/web/server/common/pages_admin.ml:377
 msgid ". Please try again with a different one."
 msgstr ". Försök igen med ett annat värde."
 
@@ -151,8 +150,8 @@ msgstr "Lägg till"
 msgid "Add a grade"
 msgstr "Lägg till ett betyg"
 
-#: src/web/clients/admin/trustees_tab.ml:158
 #. src/web/clients/admin/trustees_tab.ml:119
+#: src/web/clients/admin/trustees_tab.ml:158
 msgid "Add a trustee"
 msgstr "Lägg till en valförvaltare"
 
@@ -160,8 +159,8 @@ msgstr "Lägg till en valförvaltare"
 msgid "Address"
 msgstr "Adress"
 
-#: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
 #. src/web/clients/admin/admin.ml:62
+#: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
 msgid "Administration"
 msgstr "Administration"
 
@@ -203,7 +202,7 @@ msgstr ""
 
 #: src/web/clients/admin/questions.ml:58
 msgid "Answer %d"
-msgstr ""
+msgstr "Svar %d"
 
 #: src/web/clients/basic/admin_basic.ml:213
 msgid "Archived elections"
@@ -255,16 +254,16 @@ msgstr "Automatiska datum"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Average"
-msgstr ""
+msgstr "Genomsnitt"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Bad"
-msgstr ""
+msgstr "Dålig"
 
-#: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
 #. src/web/server/common/mails_admin.ml:83
 #. src/web/server/common/mails_admin.ml:49
+#: src/web/server/common/mails_admin.ml:168
 msgid "Best regards,"
 msgstr "Med vänlig hälsning,"
 
@@ -296,17 +295,17 @@ msgstr "Avbryt"
 
 #: src/web/clients/admin/questions.ml:64 src/web/clients/admin/questions.ml:63
 msgid "Candidate %d"
-msgstr ""
+msgstr "Kandidat %d"
 
 #: src/web/server/common/mails_admin.ml:124
 msgid "Change e-mail address"
 msgstr "Ändra e-postadress"
 
-#: src/web/server/common/site_admin.ml:379
 #. src/web/server/common/site_admin.ml:264
 #. src/web/server/common/mails_admin.ml:90
 #. src/web/server/common/pages_admin.ml:409
 #. src/web/server/common/pages_admin.ml:266
+#: src/web/server/common/site_admin.ml:379
 msgid "Change password"
 msgstr "Ändra lösenord"
 
@@ -318,8 +317,8 @@ msgstr "Kontrollera certifikatet"
 msgid "Clear logo"
 msgstr "Ta bort logotyp"
 
-#: src/web/clients/admin/elections.ml:2111
 #. src/web/clients/common/secondary_ui.ml:83
+#: src/web/clients/admin/elections.ml:2111
 msgid "Close"
 msgstr "Stäng"
 
@@ -379,14 +378,14 @@ msgstr "Skapa en ny anslagstavla"
 msgid "Create a new election"
 msgstr "Skapa ett nytt val"
 
-#: src/web/server/common/site_admin.ml:349
 #. src/web/server/common/site_admin.ml:220
 #. src/web/server/common/mails_admin.ml:56
+#: src/web/server/common/site_admin.ml:349
 msgid "Create account"
 msgstr "Skapa konto"
 
-#: src/web/server/common/pages_admin.ml:353
 #. src/web/server/common/pages_admin.ml:233
+#: src/web/server/common/pages_admin.ml:353
 msgid "Create an account"
 msgstr "Skapa ett konto"
 
@@ -479,10 +478,10 @@ msgstr "Datum"
 msgid "Dates can no longer be defined for this election."
 msgstr "Det går inte längre att ange datum för det här valet."
 
-#: src/web/server/common/mails_admin.ml:147
 #. src/web/server/common/mails_admin.ml:97
 #. src/web/server/common/mails_admin.ml:63
 #. src/web/server/common/mails_admin.ml:29
+#: src/web/server/common/mails_admin.ml:147
 msgid "Dear %s,"
 msgstr "Hej %s,"
 
@@ -540,13 +539,13 @@ msgstr "Riktning: "
 msgid "Do not allow revoting"
 msgstr "Tillåt inte omröstning igen"
 
-#: src/web/clients/admin/trustees_tab.ml:624
 #. src/web/clients/admin/trustees_tab.ml:527
+#: src/web/clients/admin/trustees_tab.ml:624
 msgid "Done?"
 msgstr "Klart?"
 
-#: src/web/clients/credauth/generate.ml:125
 #. src/web/clients/credauth/generate.ml:117
+#: src/web/clients/credauth/generate.ml:125
 msgid "Download "
 msgstr "Hämta "
 
@@ -572,8 +571,8 @@ msgstr ""
 msgid "Dummy auth (should not be used in production): "
 msgstr "Testautentisering (ska inte användas i produktionsmiljö): "
 
-#: src/web/server/common/pages_admin.ml:244
 #. src/web/server/common/pages_admin.ml:214
+#: src/web/server/common/pages_admin.ml:244
 msgid "E-mail address:"
 msgstr "E-postadress:"
 
@@ -601,10 +600,10 @@ msgstr "Valet är för närvarande öppet"
 msgid "Election main page"
 msgstr "Valets huvudsida"
 
-#: src/web/server/common/pages_admin.ml:190
 #. src/web/server/common/pages_admin.ml:45
 #. src/web/common/pages_common.ml:143
 #. src/web/common/pages_common.ml:134
+#: src/web/server/common/pages_admin.ml:190
 msgid "Election server"
 msgstr "Valserver"
 
@@ -636,9 +635,9 @@ msgstr "Val du kan administrera"
 msgid "Erase"
 msgstr "Rensa"
 
-#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 #. src/web/clients/credauth/credauth.ml:36
 #. src/web/server/common/site_admin.ml:166
+#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 msgid "Error"
 msgstr "Fel"
 
@@ -678,8 +677,8 @@ msgstr "Beräknar tidsåtgång…"
 msgid "FAIL!"
 msgstr "MISSLYCKADES!"
 
-#: src/web/clients/admin/trustees_tab.ml:615
 #. src/web/clients/admin/trustees_tab.ml:519
+#: src/web/clients/admin/trustees_tab.ml:615
 msgid "Failed to connect; please reload"
 msgstr "Det gick inte att ansluta; läs in sidan igen"
 
@@ -733,7 +732,7 @@ msgstr "Tillbaka till valet"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Good"
-msgstr ""
+msgstr "Bra"
 
 #: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
@@ -795,9 +794,9 @@ msgstr "Infoga en fråga"
 msgid "Insert an answer"
 msgstr "Infoga ett svar"
 
-#: src/web/clients/credauth/generate.ml:112
 #. src/web/clients/trustee/decrypt.ml:126
 #. src/web/clients/trustee/generate.ml:170
+#: src/web/clients/credauth/generate.ml:112
 msgid "Instructions:"
 msgstr "Instruktioner:"
 
@@ -845,8 +844,8 @@ msgstr "Språk:"
 msgid "Left to right"
 msgstr "Vänster till höger"
 
-#: src/web/clients/admin/trustees_tab.ml:526
 #. src/web/clients/admin/trustees_tab.ml:417
+#: src/web/clients/admin/trustees_tab.ml:526
 msgid "Link to send"
 msgstr "Länk att skicka"
 
@@ -856,7 +855,7 @@ msgstr "Länk till valförvaltargränssnittet"
 
 #: src/web/clients/admin/questions.ml:62
 msgid "List %d"
-msgstr ""
+msgstr "Lista %d"
 
 #: src/web/clients/admin/questions.ml:717
 msgid "List name:"
@@ -882,8 +881,8 @@ msgstr "Logga in med"
 msgid "Log in:"
 msgstr "Logga in:"
 
-#: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
 #. src/web/server/common/pages_admin.ml:110
+#: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
 msgid "Log out"
 msgstr "Logga ut"
 
@@ -957,8 +956,8 @@ msgstr "Webbläsarens standardinställning"
 msgid "New answer"
 msgstr "Nytt svar"
 
-#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
 #. src/web/clients/admin/questions.ml:703
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
 msgid "New candidate"
 msgstr "Ny kandidat"
 
@@ -1082,8 +1081,8 @@ msgstr "Välj ett användarnamn: "
 msgid "Please download "
 msgstr "Hämta "
 
-#: src/web/server/common/pages_admin.ml:255
 #. src/web/server/common/pages_admin.ml:222
+#: src/web/server/common/pages_admin.ml:255
 msgid "Please enter "
 msgstr "Ange "
 
@@ -1144,10 +1143,10 @@ msgstr "Förhandsgranskningen öppnas i en ny flik"
 msgid "Private key is missing!"
 msgstr "Den privata nyckeln saknas!"
 
-#: src/web/server/common/pages_admin.ml:505
 #. src/web/server/common/pages_admin.ml:492
 #. src/web/server/common/pages_admin.ml:466
 #. src/web/server/common/pages_admin.ml:437
+#: src/web/server/common/pages_admin.ml:505
 msgid "Proceed"
 msgstr "Fortsätt"
 
@@ -1203,7 +1202,7 @@ msgstr "Fråga nr %d har för många svarsalternativ. Det går inte att rösta!"
 
 #: src/web/clients/admin/questions.ml:57
 msgid "Question?"
-msgstr ""
+msgstr "Fråga?"
 
 #: src/web/clients/admin/elections.ml:147
 msgid "Questions"
@@ -1221,10 +1220,10 @@ msgstr "Frågor (kan inte redigeras):"
 msgid "Ready to create:"
 msgstr "Klar att skapa:"
 
-#: src/web/clients/trustee/trustee.ml:197
 #. src/web/clients/admin/trustees_tab.ml:702
 #. src/web/clients/admin/trustees_tab.ml:547
 #. src/web/clients/admin/trustees_tab.ml:441
+#: src/web/clients/trustee/trustee.ml:197
 msgid "Refresh status"
 msgstr "Uppdatera status"
 
@@ -1401,8 +1400,8 @@ msgstr "Sortera förslag"
 msgid "Specification"
 msgstr "Specifikation"
 
-#: src/web/clients/admin/trustees_tab.ml:418
 #. src/web/clients/admin/elections.ml:391
+#: src/web/clients/admin/trustees_tab.ml:418
 msgid "Status"
 msgstr "Status"
 
@@ -1410,12 +1409,12 @@ msgstr "Status"
 msgid "Step %d/7"
 msgstr "Steg %d/7"
 
-#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 #. src/web/server/common/pages_admin.ml:404
 #. src/web/server/common/pages_admin.ml:348
 #. src/web/server/common/pages_admin.ml:292
 #. src/web/server/common/pages_admin.ml:260
 #. src/web/server/common/pages_admin.ml:227
+#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 msgid "Submit"
 msgstr "Skicka in"
 
@@ -1551,8 +1550,8 @@ msgstr "Koden är felaktig. Gå tillbaka och försök igen."
 msgid "The secret key is not valid!"
 msgstr "Den hemliga nyckeln är ogiltig!"
 
-#: src/web/clients/admin/trustees_tab.ml:337
 #. src/web/clients/admin/trustees_tab.ml:83
+#: src/web/clients/admin/trustees_tab.ml:337
 msgid "The server is always one of the trustees"
 msgstr "Servern är alltid en av valförvaltarna"
 
@@ -1676,8 +1675,8 @@ msgstr "Du måste logga in för att administrera ett val."
 msgid "To confirm this creation, please use the following code:"
 msgstr "Använd följande kod för att bekräfta skapandet:"
 
-#: src/web/server/common/mails_admin.ml:104
 #. src/web/server/common/mails_admin.ml:70
+#: src/web/server/common/mails_admin.ml:104
 msgid "To confirm this, please use the following code:"
 msgstr "Använd följande kod för att bekräfta detta:"
 
@@ -1719,10 +1718,10 @@ msgstr "Konfiguration av valförvaltare – steg 1: välj valförvaltare"
 msgid "Trustee setup - Step 2: key generation"
 msgstr "Konfiguration av valförvaltare – steg 2: generera nycklar"
 
-#: src/web/clients/admin/trustees_tab.ml:525
 #. src/web/clients/admin/trustees_tab.ml:415
 #. src/web/clients/admin/trustees_tab.ml:327
 #. src/web/clients/admin/trustees_tab.ml:73
+#: src/web/clients/admin/trustees_tab.ml:525
 msgid "Trustee's e-mail"
 msgstr "Valförvaltarens e-postadress"
 
@@ -1734,8 +1733,8 @@ msgstr "Valförvaltarens e-postadress "
 msgid "Trustee's name"
 msgstr "Valförvaltarens namn"
 
-#: src/web/clients/admin/trustees_tab.ml:328
 #. src/web/clients/admin/trustees_tab.ml:74
+#: src/web/clients/admin/trustees_tab.ml:328
 msgid "Trustee's public name"
 msgstr "Valförvaltarens offentliga namn"
 
@@ -1747,8 +1746,8 @@ msgstr "Valförvaltarens offentliga namn "
 msgid "Type of answer:"
 msgstr "Typ av svar:"
 
-#: src/web/server/common/pages_admin.ml:400
 #. src/web/server/common/pages_admin.ml:344
+#: src/web/server/common/pages_admin.ml:400
 msgid "Type the password again: "
 msgstr "Skriv lösenordet igen: "
 
@@ -1796,8 +1795,8 @@ msgstr "Väljarlista"
 msgid "Voter list (not editable):"
 msgstr "Väljarlista (kan inte redigeras):"
 
-#: src/web/clients/credauth/generate.ml:197
 #. src/web/clients/admin/elections.ml:1051
+#: src/web/clients/credauth/generate.ml:197
 msgid "Voter list:"
 msgstr "Väljarlista:"
 
@@ -1809,8 +1808,8 @@ msgstr "Väljarlista (kan inte redigeras):"
 msgid "Voter's authentication"
 msgstr "Väljarautentisering"
 
-#: src/web/clients/admin/elections.ml:2035
 #. src/web/clients/admin/elections.ml:1902
+#: src/web/clients/admin/elections.ml:2035
 msgid "Voter's authentication:"
 msgstr "Väljarautentisering:"
 
@@ -1822,9 +1821,9 @@ msgstr "Röstningsposter"
 msgid "Waiting for the election administrator to set the threshold..."
 msgstr "Väntar på att valadministratören ska ange tröskelvärdet …"
 
-#: src/web/clients/trustee/generate.ml:293
 #. src/web/clients/trustee/generate.ml:229
 #. src/web/clients/trustee/generate.ml:211
+#: src/web/clients/trustee/generate.ml:293
 msgid "Waiting for the other trustees..."
 msgstr "Väntar på de andra valförvaltarna …"
 
@@ -1843,10 +1842,12 @@ msgstr "Varning:"
 #: src/web/clients/admin/elections.ml:1933
 msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
 msgstr ""
+"Varning: adressen till CAS-servern börjar inte med https://, vilket innebär "
+"att autentiseringen av väljare inte kommer att vara skyddad."
 
-#: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
 #. src/web/server/common/mails_admin.ml:44
+#: src/web/server/common/mails_admin.ml:112
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
 "Varning: Koden gäller i 15 minuter. Tidigare koder som skickats till den här "
@@ -1856,9 +1857,9 @@ msgstr ""
 msgid "Warning: this is irreversible!"
 msgstr "Varning: det här går inte att ångra!"
 
-#: src/web/clients/admin/elections.ml:1734
 #. src/web/clients/admin/elections.ml:1669
 #. src/web/clients/admin/elections.ml:1603
+#: src/web/clients/admin/elections.ml:1734
 msgid "Warning: this will freeze the voter list!"
 msgstr "Varning: det här låser väljarlistan!"
 
@@ -1973,8 +1974,8 @@ msgstr ""
 msgid "Your ballot for "
 msgstr "Din röst i "
 
-#: src/web/server/common/pages_admin.ml:475
 #. src/web/server/common/pages_admin.ml:442
+#: src/web/server/common/pages_admin.ml:475
 msgid "Your e-mail address"
 msgstr "Din e-postadress"
 
@@ -1997,15 +1998,15 @@ msgstr ""
 msgid "Your partial decryption has been received and checked!"
 msgstr "Din partiella dekryptering har tagits emot och kontrollerats!"
 
-#: src/web/clients/trustee/generate.ml:304
 #. src/web/clients/trustee/generate.ml:292
 #. src/web/clients/trustee/generate.ml:259
+#: src/web/clients/trustee/generate.ml:304
 msgid "Your private key is valid!"
 msgstr "Din privata nyckel är giltig!"
 
-#: src/web/clients/trustee/generate.ml:301
 #. src/web/clients/trustee/generate.ml:288
 #. src/web/clients/trustee/generate.ml:256
+#: src/web/clients/trustee/generate.ml:301
 msgid "Your public key has already been registered!"
 msgstr "Din publika nyckel har redan registrerats!"
 
@@ -2057,8 +2058,8 @@ msgstr "dubblett av väljare: %s"
 msgid "empty list"
 msgstr "tom lista"
 
-#: src/web/server/common/pages_admin.ml:374
 #. src/web/server/common/pages_admin.ml:323
+#: src/web/server/common/pages_admin.ml:374
 msgid "failed"
 msgstr "misslyckades"
 
@@ -2106,8 +2107,8 @@ msgstr "steg %d/7"
 msgid "step 0?"
 msgstr "steg 0?"
 
-#: src/web/clients/common/secondary_ui.ml:74
 #. src/web/server/common/pages_admin.ml:51
+#: src/web/clients/common/secondary_ui.ml:74
 msgid "terms of service"
 msgstr "användarvillkor"
 
@@ -2131,8 +2132,8 @@ msgstr "lösenordet börjar eller slutar med ett blanksteg"
 msgid "the private parts of the credentials"
 msgstr "röstningsuppgifternas privata delar"
 
-#: src/web/server/common/pages_admin.ml:364
 #. src/web/server/common/pages_admin.ml:315
+#: src/web/server/common/pages_admin.ml:364
 msgid "the two passwords are not the same"
 msgstr "lösenorden är inte likadana"
 
@@ -2199,4 +2200,3 @@ msgstr "din e-postadress:"
 #: src/web/server/common/pages_admin.ml:530
 msgid "your name:"
 msgstr "ditt namn:"
-
