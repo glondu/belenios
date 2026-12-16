@@ -1,11 +1,11 @@
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: belenios 3.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-09-04 12:48+0000\n"
-"PO-Revision-Date: 2026-07-14 05:01+0000\n"
-"Last-Translator: 4a-47-48 <schafallein@gmail.com>\n"
+"PO-Revision-Date: 2026-12-16 13:51+0000\n"
+"Last-Translator: Ettore Atalan <atalanttore@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: German <https://hosted.weblate.org/projects/belenios/admin/"
 "de/>\n"
 "Language: de\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/web/clients/admin/trustees_tab.ml:222
 msgid " (server is not counted)"
@@ -51,8 +51,8 @@ msgstr " zu jedem Zeitpunkt während der Wahl."
 msgid " as user "
 msgstr " als Benutzer "
 
-#: src/web/server/common/pages_admin.ml:375
 #. src/web/server/common/pages_admin.ml:324
+#: src/web/server/common/pages_admin.ml:375
 msgid " because "
 msgstr " weil "
 
@@ -60,8 +60,8 @@ msgstr " weil "
 msgid " has been accepted."
 msgstr " wurde akzeptiert."
 
-#: src/web/server/common/pages_admin.ml:257
 #. src/web/server/common/pages_admin.ml:224
+#: src/web/server/common/pages_admin.ml:257
 msgid " in the following box: "
 msgstr " in das folgende Feld ein: "
 
@@ -89,8 +89,8 @@ msgstr "(ohne Titel)"
 msgid "(none)"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:377
 #. src/web/server/common/pages_admin.ml:326
+#: src/web/server/common/pages_admin.ml:377
 msgid ". Please try again with a different one."
 msgstr ". Bitte versuchen sie es mit einem anderen."
 
@@ -150,8 +150,8 @@ msgstr "Hinzufügen"
 msgid "Add a grade"
 msgstr "Füge eine Note hinzu"
 
-#: src/web/clients/admin/trustees_tab.ml:158
 #. src/web/clients/admin/trustees_tab.ml:119
+#: src/web/clients/admin/trustees_tab.ml:158
 msgid "Add a trustee"
 msgstr "Einen Treuhänder hinzufügen"
 
@@ -159,8 +159,8 @@ msgstr "Einen Treuhänder hinzufügen"
 msgid "Address"
 msgstr ""
 
-#: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
 #. src/web/clients/admin/admin.ml:62
+#: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
 msgid "Administration"
 msgstr "Administration"
 
@@ -260,10 +260,10 @@ msgstr ""
 msgid "Bad"
 msgstr ""
 
-#: src/web/server/common/mails_admin.ml:168
 #. src/web/server/common/mails_admin.ml:117
 #. src/web/server/common/mails_admin.ml:83
 #. src/web/server/common/mails_admin.ml:49
+#: src/web/server/common/mails_admin.ml:168
 msgid "Best regards,"
 msgstr "Mit freundlichen Grüßen,"
 
@@ -301,11 +301,11 @@ msgstr ""
 msgid "Change e-mail address"
 msgstr "E-Mail-Adresse ändern"
 
-#: src/web/server/common/site_admin.ml:379
 #. src/web/server/common/site_admin.ml:264
 #. src/web/server/common/mails_admin.ml:90
 #. src/web/server/common/pages_admin.ml:409
 #. src/web/server/common/pages_admin.ml:266
+#: src/web/server/common/site_admin.ml:379
 msgid "Change password"
 msgstr "Passwort ändern"
 
@@ -317,8 +317,8 @@ msgstr ""
 msgid "Clear logo"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2111
 #. src/web/clients/common/secondary_ui.ml:83
+#: src/web/clients/admin/elections.ml:2111
 msgid "Close"
 msgstr "Schliessen"
 
@@ -378,14 +378,14 @@ msgstr ""
 msgid "Create a new election"
 msgstr "Eine neue Wahl erstellen"
 
-#: src/web/server/common/site_admin.ml:349
 #. src/web/server/common/site_admin.ml:220
 #. src/web/server/common/mails_admin.ml:56
+#: src/web/server/common/site_admin.ml:349
 msgid "Create account"
 msgstr "Konto erstellen"
 
-#: src/web/server/common/pages_admin.ml:353
 #. src/web/server/common/pages_admin.ml:233
+#: src/web/server/common/pages_admin.ml:353
 msgid "Create an account"
 msgstr "Konto erstellen"
 
@@ -477,10 +477,10 @@ msgstr ""
 msgid "Dates can no longer be defined for this election."
 msgstr ""
 
-#: src/web/server/common/mails_admin.ml:147
 #. src/web/server/common/mails_admin.ml:97
 #. src/web/server/common/mails_admin.ml:63
 #. src/web/server/common/mails_admin.ml:29
+#: src/web/server/common/mails_admin.ml:147
 msgid "Dear %s,"
 msgstr "Hallo %s,"
 
@@ -536,13 +536,13 @@ msgstr ""
 msgid "Do not allow revoting"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:624
 #. src/web/clients/admin/trustees_tab.ml:527
+#: src/web/clients/admin/trustees_tab.ml:624
 msgid "Done?"
 msgstr ""
 
-#: src/web/clients/credauth/generate.ml:125
 #. src/web/clients/credauth/generate.ml:117
+#: src/web/clients/credauth/generate.ml:125
 msgid "Download "
 msgstr ""
 
@@ -566,8 +566,8 @@ msgstr ""
 msgid "Dummy auth (should not be used in production): "
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:244
 #. src/web/server/common/pages_admin.ml:214
+#: src/web/server/common/pages_admin.ml:244
 msgid "E-mail address:"
 msgstr "E-Mail-Adresse:"
 
@@ -595,10 +595,10 @@ msgstr ""
 msgid "Election main page"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:190
 #. src/web/server/common/pages_admin.ml:45
 #. src/web/common/pages_common.ml:143
 #. src/web/common/pages_common.ml:134
+#: src/web/server/common/pages_admin.ml:190
 msgid "Election server"
 msgstr "Wahlserver"
 
@@ -630,9 +630,9 @@ msgstr ""
 msgid "Erase"
 msgstr ""
 
-#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 #. src/web/clients/credauth/credauth.ml:36
 #. src/web/server/common/site_admin.ml:166
+#: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 msgid "Error"
 msgstr "Fehler"
 
@@ -672,8 +672,8 @@ msgstr ""
 msgid "FAIL!"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:615
 #. src/web/clients/admin/trustees_tab.ml:519
+#: src/web/clients/admin/trustees_tab.ml:615
 msgid "Failed to connect; please reload"
 msgstr ""
 
@@ -727,7 +727,7 @@ msgstr ""
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Good"
-msgstr ""
+msgstr "Gut"
 
 #: src/web/clients/admin/elections.ml:1283
 msgid "Grace period: "
@@ -789,9 +789,9 @@ msgstr ""
 msgid "Insert an answer"
 msgstr ""
 
-#: src/web/clients/credauth/generate.ml:112
 #. src/web/clients/trustee/decrypt.ml:126
 #. src/web/clients/trustee/generate.ml:170
+#: src/web/clients/credauth/generate.ml:112
 msgid "Instructions:"
 msgstr ""
 
@@ -839,8 +839,8 @@ msgstr ""
 msgid "Left to right"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:526
 #. src/web/clients/admin/trustees_tab.ml:417
+#: src/web/clients/admin/trustees_tab.ml:526
 msgid "Link to send"
 msgstr ""
 
@@ -876,8 +876,8 @@ msgstr ""
 msgid "Log in:"
 msgstr ""
 
-#: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
 #. src/web/server/common/pages_admin.ml:110
+#: src/web/clients/admin/admin.ml:349 src/web/clients/admin/account.ml:207
 msgid "Log out"
 msgstr ""
 
@@ -949,8 +949,8 @@ msgstr ""
 msgid "New answer"
 msgstr ""
 
-#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
 #. src/web/clients/admin/questions.ml:703
+#: src/web/clients/admin/questions.ml:802 src/web/clients/admin/questions.ml:779
 msgid "New candidate"
 msgstr ""
 
@@ -1062,8 +1062,8 @@ msgstr ""
 msgid "Please download "
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:255
 #. src/web/server/common/pages_admin.ml:222
+#: src/web/server/common/pages_admin.ml:255
 msgid "Please enter "
 msgstr "Bitte geben Sie "
 
@@ -1123,10 +1123,10 @@ msgstr ""
 msgid "Private key is missing!"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:505
 #. src/web/server/common/pages_admin.ml:492
 #. src/web/server/common/pages_admin.ml:466
 #. src/web/server/common/pages_admin.ml:437
+#: src/web/server/common/pages_admin.ml:505
 msgid "Proceed"
 msgstr "Fortfahren"
 
@@ -1198,10 +1198,10 @@ msgstr ""
 msgid "Ready to create:"
 msgstr ""
 
-#: src/web/clients/trustee/trustee.ml:197
 #. src/web/clients/admin/trustees_tab.ml:702
 #. src/web/clients/admin/trustees_tab.ml:547
 #. src/web/clients/admin/trustees_tab.ml:441
+#: src/web/clients/trustee/trustee.ml:197
 msgid "Refresh status"
 msgstr ""
 
@@ -1365,8 +1365,8 @@ msgstr ""
 msgid "Specification"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:418
 #. src/web/clients/admin/elections.ml:391
+#: src/web/clients/admin/trustees_tab.ml:418
 msgid "Status"
 msgstr ""
 
@@ -1374,12 +1374,12 @@ msgstr ""
 msgid "Step %d/7"
 msgstr ""
 
-#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 #. src/web/server/common/pages_admin.ml:404
 #. src/web/server/common/pages_admin.ml:348
 #. src/web/server/common/pages_admin.ml:292
 #. src/web/server/common/pages_admin.ml:260
 #. src/web/server/common/pages_admin.ml:227
+#: src/web/clients/trustee/shuffle.ml:159 src/web/clients/trustee/decrypt.ml:77
 msgid "Submit"
 msgstr "Absenden"
 
@@ -1511,8 +1511,8 @@ msgstr ""
 msgid "The secret key is not valid!"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:337
 #. src/web/clients/admin/trustees_tab.ml:83
+#: src/web/clients/admin/trustees_tab.ml:337
 msgid "The server is always one of the trustees"
 msgstr ""
 
@@ -1632,8 +1632,8 @@ msgstr ""
 msgid "To confirm this creation, please use the following code:"
 msgstr ""
 
-#: src/web/server/common/mails_admin.ml:104
 #. src/web/server/common/mails_admin.ml:70
+#: src/web/server/common/mails_admin.ml:104
 msgid "To confirm this, please use the following code:"
 msgstr ""
 
@@ -1673,10 +1673,10 @@ msgstr ""
 msgid "Trustee setup - Step 2: key generation"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:525
 #. src/web/clients/admin/trustees_tab.ml:415
 #. src/web/clients/admin/trustees_tab.ml:327
 #. src/web/clients/admin/trustees_tab.ml:73
+#: src/web/clients/admin/trustees_tab.ml:525
 msgid "Trustee's e-mail"
 msgstr ""
 
@@ -1688,8 +1688,8 @@ msgstr ""
 msgid "Trustee's name"
 msgstr ""
 
-#: src/web/clients/admin/trustees_tab.ml:328
 #. src/web/clients/admin/trustees_tab.ml:74
+#: src/web/clients/admin/trustees_tab.ml:328
 msgid "Trustee's public name"
 msgstr ""
 
@@ -1701,8 +1701,8 @@ msgstr ""
 msgid "Type of answer:"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:400
 #. src/web/server/common/pages_admin.ml:344
+#: src/web/server/common/pages_admin.ml:400
 msgid "Type the password again: "
 msgstr ""
 
@@ -1750,8 +1750,8 @@ msgstr ""
 msgid "Voter list (not editable):"
 msgstr ""
 
-#: src/web/clients/credauth/generate.ml:197
 #. src/web/clients/admin/elections.ml:1051
+#: src/web/clients/credauth/generate.ml:197
 msgid "Voter list:"
 msgstr ""
 
@@ -1763,8 +1763,8 @@ msgstr ""
 msgid "Voter's authentication"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:2035
 #. src/web/clients/admin/elections.ml:1902
+#: src/web/clients/admin/elections.ml:2035
 msgid "Voter's authentication:"
 msgstr ""
 
@@ -1776,9 +1776,9 @@ msgstr ""
 msgid "Waiting for the election administrator to set the threshold..."
 msgstr ""
 
-#: src/web/clients/trustee/generate.ml:293
 #. src/web/clients/trustee/generate.ml:229
 #. src/web/clients/trustee/generate.ml:211
+#: src/web/clients/trustee/generate.ml:293
 msgid "Waiting for the other trustees..."
 msgstr ""
 
@@ -1798,9 +1798,9 @@ msgstr "Warnung:"
 msgid "Warning: the address of the CAS server does not start with https://, so the authentication of voters will not be protected."
 msgstr ""
 
-#: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
 #. src/web/server/common/mails_admin.ml:44
+#: src/web/server/common/mails_admin.ml:112
 msgid "Warning: this code is valid for 15 minutes, and previous codes sent to this address are no longer valid."
 msgstr ""
 "Achtung: Dieser Code ist 15 Minuten lang gültig. Vorherige Codes, die an "
@@ -1810,9 +1810,9 @@ msgstr ""
 msgid "Warning: this is irreversible!"
 msgstr ""
 
-#: src/web/clients/admin/elections.ml:1734
 #. src/web/clients/admin/elections.ml:1669
 #. src/web/clients/admin/elections.ml:1603
+#: src/web/clients/admin/elections.ml:1734
 msgid "Warning: this will freeze the voter list!"
 msgstr ""
 
@@ -1908,8 +1908,8 @@ msgstr ""
 msgid "Your ballot for "
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:475
 #. src/web/server/common/pages_admin.ml:442
+#: src/web/server/common/pages_admin.ml:475
 msgid "Your e-mail address"
 msgstr ""
 
@@ -1929,15 +1929,15 @@ msgstr ""
 msgid "Your partial decryption has been received and checked!"
 msgstr ""
 
-#: src/web/clients/trustee/generate.ml:304
 #. src/web/clients/trustee/generate.ml:292
 #. src/web/clients/trustee/generate.ml:259
+#: src/web/clients/trustee/generate.ml:304
 msgid "Your private key is valid!"
 msgstr ""
 
-#: src/web/clients/trustee/generate.ml:301
 #. src/web/clients/trustee/generate.ml:288
 #. src/web/clients/trustee/generate.ml:256
+#: src/web/clients/trustee/generate.ml:301
 msgid "Your public key has already been registered!"
 msgstr ""
 
@@ -1989,8 +1989,8 @@ msgstr ""
 msgid "empty list"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:374
 #. src/web/server/common/pages_admin.ml:323
+#: src/web/server/common/pages_admin.ml:374
 msgid "failed"
 msgstr ""
 
@@ -2038,8 +2038,8 @@ msgstr ""
 msgid "step 0?"
 msgstr ""
 
-#: src/web/clients/common/secondary_ui.ml:74
 #. src/web/server/common/pages_admin.ml:51
+#: src/web/clients/common/secondary_ui.ml:74
 msgid "terms of service"
 msgstr "Nutzungsbedingungen"
 
@@ -2063,8 +2063,8 @@ msgstr ""
 msgid "the private parts of the credentials"
 msgstr ""
 
-#: src/web/server/common/pages_admin.ml:364
 #. src/web/server/common/pages_admin.ml:315
+#: src/web/server/common/pages_admin.ml:364
 msgid "the two passwords are not the same"
 msgstr ""
 
@@ -2131,4 +2131,3 @@ msgstr ""
 #: src/web/server/common/pages_admin.ml:530
 msgid "your name:"
 msgstr ""
-
