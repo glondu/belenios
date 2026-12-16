@@ -210,7 +210,14 @@ let tabs x =
         else
           let* status = Cache.get_until_success Cache.e_status in
           match status.state with
-          | `Open | `Closed | `Tallied -> Lwt.return `DDone
+          | `Open | `Closed -> (
+              let* missing =
+                Trustees_tab.missing_acknowledgements (get_current_uuid ())
+              in
+              match missing with
+              | [] -> Lwt.return `DDone
+              | _ -> Lwt.return (if curr_tab = x then `Doing else `Todo))
+          | `Tallied -> Lwt.return `DDone
           | _ ->
               Lwt.return
                 (if curr_tab = x then `Doing
@@ -1275,6 +1282,31 @@ let dates_content () =
     | Error _ -> Lwt.return_false
     | Ok x -> Lwt.return x.grace_period
   in
+  let* missing_acknowledgements =
+    if is_openable && not (is_draft ()) then
+      Trustees_tab.missing_acknowledgements (get_current_uuid ())
+    else Lwt.return []
+  in
+  let acknowledgement_warning =
+    match missing_acknowledgements with
+    | [] -> []
+    | missing ->
+        [
+          div
+            ~a:[ a_id "acknowledgement_warning" ]
+            [
+              em
+                [
+                  Printf.ksprintf txt
+                    (f_
+                       "Warning: the following trustees have not acknowledged \
+                        the election: %s. If an opening date is set, the \
+                        election will be opened anyway.")
+                    (String.concat ", " missing);
+                ];
+            ];
+        ]
+  in
   let open_close_divs =
     if is_openable then
       let grace =
@@ -1294,7 +1326,7 @@ let dates_content () =
           (fun x -> x.close)
           (fun x y -> { x with close = y });
       ]
-      @ grace
+      @ grace @ acknowledgement_warning
     else []
   in
   let* is_publishable =
@@ -2113,6 +2145,24 @@ let open_close_content () =
   in
   let but =
     button action (fun () ->
+        let@ () =
+         fun cont ->
+          match request with
+          | `Close -> cont ()
+          | `Open -> (
+              let* missing = Trustees_tab.missing_acknowledgements uuid in
+              match missing with
+              | [] -> cont ()
+              | _ ->
+                  let question =
+                    Printf.sprintf
+                      (f_
+                         "The following trustees have not acknowledged the \
+                          election: %s. Do you want to open it anyway?")
+                      (String.concat ", " missing)
+                  in
+                  if confirm question then cont () else Lwt.return_unit)
+        in
         let* x = Api.(post ?ifmatch (election_status uuid) !user request) in
         match x.code with
         | 200 ->
@@ -2122,7 +2172,12 @@ let open_close_content () =
             alert ("Failed with error code " ^ string_of_int x.code);
             Lwt.return_unit)
   in
-  Lwt.return [ h2 [ txt curr ]; div [ but ] ]
+  let state_attrs =
+    [
+      a_id "election_state"; a_class [ (if is_open then "open" else "closed") ];
+    ]
+  in
+  Lwt.return [ h2 ~a:state_attrs [ txt curr ]; div [ but ] ]
 
 let pretty_timestamp x =
   let x = new%js Js.date_fromTimeValue (Js.float (Int64.to_float x *. 1000.)) in

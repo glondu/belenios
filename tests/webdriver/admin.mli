@@ -84,5 +84,9 @@ module Make (_ : CONFIG) : sig
   (** [acknowledge_election uuid (private_key, link)] acknowledges the election
       as the trustee with this private key and link. *)
 
+  val open_election : string -> missing:int -> unit Lwt.t
+  (** [open_election uuid ~missing] checks that [missing] trustees have not
+      acknowledged the election, and opens it. *)
+
   val tally_election : (unit -> unit Lwt.t) -> election_params -> unit Lwt.t
 end

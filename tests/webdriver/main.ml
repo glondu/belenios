@@ -225,6 +225,7 @@ let scenario admin logo questions nvoters trustees registrar auth =
     check ()
   in
   let* () = acknowledge first_trustees in
+  let* () = Admin.open_election e.id ~missing:(List.length other_trustees) in
   let* () =
     Lwt_list.iteri_s
       (fun i voter ->

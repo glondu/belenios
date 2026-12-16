@@ -301,7 +301,7 @@ let add_acknowledgement s ack =
       [ Data ack; Event (`Acknowledgement, Some (Hash.hash_string ack)) ]
   in
   match x with
-  | true -> Lwt.return_unit
+  | true -> Storage.E.del s Audit_cache
   | false -> Lwt.fail @@ Failure "race condition in add_acknowledgement"
 
 let add_partial_decryption s pd =
@@ -537,6 +537,11 @@ let compute_audit_cache s =
       let module W = (val election) in
       let* voters = Storage.get_all_voters s in
       let voters_hash = Voter.hash voters in
+      let* acknowledgements =
+        let* x = Public_archive.get_acknowledgements s (module W.G) in
+        Lwt.return
+        @@ List.map (fun (h, (x : _ acknowledgement)) -> (x.message.owner, h)) x
+      in
       let* shuffles =
         let* x = Public_archive.get_shuffles s (module W.G) in
         let&* x = x in
@@ -573,8 +578,8 @@ let compute_audit_cache s =
         in
         Election.compute_checksums
           (module W)
-          trustees public_credentials ~shuffles ~encrypted_tally
-          ~latest_encrypted_tally ~final
+          trustees public_credentials ~acknowledgements ~shuffles
+          ~encrypted_tally ~latest_encrypted_tally ~final
         |> Lwt.return
       in
       let* sealing_log =

@@ -107,8 +107,8 @@ let supported_crypto_versions = [ Version V2 ]
 (** Computing checksums *)
 
 let compute_checksums (type a b) (election : (a, b) u) trustees
-    public_credentials ~shuffles ~encrypted_tally ~latest_encrypted_tally ~final
-    =
+    public_credentials ~acknowledgements ~shuffles ~encrypted_tally
+    ~latest_encrypted_tally ~final =
   let module W = (val election) in
   let ec_public_credentials =
     Hash.hash_string (!+(public_credentials_d W.G.t_d) public_credentials)
@@ -135,40 +135,45 @@ let compute_checksums (type a b) (election : (a, b) u) trustees
       | Some min, Some max -> Some { total; min; max }
       | _ -> failwith "inconsistent weights in credentials"
   in
-  let tc_of_basic (k : _ basic_parameters) =
+  (* trustees are numbered from 1, in the order of [trustees] *)
+  let acknowledgement i = List.assoc_opt i acknowledgements in
+  let tc_of_basic i (k : _ basic_parameters) =
     let checksum =
       Hash.hash_string @@ W.G.to_string k.cert.message.verification
     in
     let name = k.verification_key.message.message.name in
-    { checksum; name }
+    { checksum; name; acknowledgement = acknowledgement i }
   in
-  let tc_of_pedersen (p : _ threshold_parameters) : trustee_threshold_set =
+  let tc_of_pedersen i (p : _ threshold_parameters) : trustee_threshold_set =
     let trustees =
       List.combine (Array.to_list p.verification_keys) (Array.to_list p.certs)
-      |> List.map
+      |> List.mapi
            (fun
-             ((key : _ threshold_verification_key), (cert : _ pedersen_cert)) ->
+             j
+             ((key : _ threshold_verification_key), (cert : _ pedersen_cert))
+           ->
              ({
                 checksum =
                   Hash.hash_string @@ W.G.to_string cert.message.verification;
                 name = key.message.message.name;
+                acknowledgement = acknowledgement (i + j);
               }
                : trustee_checksum))
     in
     { trustees; threshold = p.context.threshold }
   in
-  let trustees_basic =
-    trustees
-    |> List.map (function `Single k -> [ tc_of_basic k ] | `Pedersen _ -> [])
-    |> List.flatten
+  let trustees_basic, trustees_threshold, _ =
+    List.fold_left
+      (fun (basic, threshold, i) -> function
+        | `Single k -> (tc_of_basic i k :: basic, threshold, i + 1)
+        | `Pedersen p ->
+            ( basic,
+              tc_of_pedersen i p :: threshold,
+              i + Array.length p.verification_keys ))
+      ([], [], 1) trustees
   in
-  let trustees_threshold =
-    trustees
-    |> List.map (function
-      | `Single _ -> []
-      | `Pedersen p -> [ tc_of_pedersen p ])
-    |> List.flatten
-  in
+  let trustees_basic = List.rev trustees_basic
+  and trustees_threshold = List.rev trustees_threshold in
   let find_trustee_name_by_id =
     let names =
       trustees
@@ -188,7 +193,12 @@ let compute_checksums (type a b) (election : (a, b) u) trustees
   let process_shuffles shuffles =
     List.map
       (fun (owner, checksum) ->
-        ({ checksum; name = find_trustee_name_by_id owner } : trustee_checksum))
+        ({
+           checksum;
+           name = find_trustee_name_by_id owner;
+           acknowledgement = None;
+         }
+          : trustee_checksum))
       shuffles
   in
   let ec_shuffles =

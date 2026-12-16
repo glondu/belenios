@@ -461,7 +461,7 @@ let post_acknowledgement s (election : Election.t) ~trustee_id ~acknowledgement
    fun cont ->
     if
       List.exists
-        (fun (x : _ acknowledgement) -> x.message.owner = trustee_id)
+        (fun (_, (x : _ acknowledgement)) -> x.message.owner = trustee_id)
         acks
     then Lwt.return @@ Stdlib.Error `AlreadyDone
     else cont ()
@@ -496,7 +496,8 @@ let handle_trustee ~token method_ body s (metadata : metadata)
           let status =
             if
               List.exists
-                (fun (x : _ acknowledgement) -> x.message.owner = trustee_id)
+                (fun (_, (x : _ acknowledgement)) ->
+                  x.message.owner = trustee_id)
                 acks
             then `Acknowledged
             else `Acknowledge

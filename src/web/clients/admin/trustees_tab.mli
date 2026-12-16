@@ -24,4 +24,13 @@ open Belenios
 open Belenios_web_api
 
 val get_shuffles : uuid -> shuffles option Lwt.t
+
+val get_acknowledgements : uuid -> (string * bool) list Lwt.t
+(** [get_acknowledgements uuid] returns the names of the trustees of the
+    (validated) election, and whether they have acknowledged it. *)
+
+val missing_acknowledgements : uuid -> string list Lwt.t
+(** [missing_acknowledgements uuid] returns the names of the trustees who have
+    not acknowledged the (validated) election. *)
+
 val trustees_content : unit -> Html_types.div_content_fun Html.elt list Lwt.t

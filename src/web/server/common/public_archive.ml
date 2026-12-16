@@ -142,8 +142,8 @@ let get_acknowledgements s (type a b) (w : (a, b) group) =
   | None -> Lwt.return []
   | Some x ->
       fold_on_event_payloads s `Acknowledgement x
-        (fun _ x accu ->
-          Lwt.return (!*[%desc_of_group: _ acknowledgement] x :: accu))
+        (fun h x accu ->
+          Lwt.return ((h, !*[%desc_of_group: _ acknowledgement] x) :: accu))
         []
 
 let get_public_creds s (type a b) (w : (a, b) group) =

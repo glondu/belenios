@@ -450,6 +450,13 @@ let make file =
       Lwt.return @@ !+[%desc_of_group: _ shuffle] shuffle
 
     let checksums () =
+      let* acknowledgements =
+        let* x = Lazy.force acknowledgements in
+        Option.value ~default:[] x
+        |> List.map (fun (h, x) ->
+            ((!*[%desc_of_group: _ acknowledgement] x).message.owner, h))
+        |> Lwt.return
+      in
       let* shuffles =
         let* x = Lazy.force raw_shuffles in
         match x with
@@ -483,7 +490,7 @@ let make file =
       let* final = Getters.get_final () in
       Belenios.Election.compute_checksums
         (module W)
-        trustees public_credentials ~shuffles ~encrypted_tally
+        trustees public_credentials ~acknowledgements ~shuffles ~encrypted_tally
         ~latest_encrypted_tally ~final
       |> !+election_checksums_d |> Lwt.return
 

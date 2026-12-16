@@ -56,7 +56,11 @@ type template = {
 
 type 'result election_result = { result : 'result } [@@deriving desc]
 
-type trustee_checksum = { checksum : hash; name : string option }
+type trustee_checksum = {
+  checksum : hash;
+  name : string option;
+  acknowledgement : hash option;
+}
 [@@deriving desc]
 
 type trustee_threshold_set = {

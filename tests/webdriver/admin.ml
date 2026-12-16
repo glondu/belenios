@@ -465,11 +465,18 @@ module Make (Config : CONFIG) = struct
     let* () = session#click_on ~selector:"#tab_authentication" in
     match config.auth with Email -> session#click_on ~selector:"#auth0"
 
-  let open_election session =
-    Printf.printf "  Opening election...\n%!";
+  let validate_election session =
+    Printf.printf "  Validating election...\n%!";
     let* () = session#click_on ~selector:"#tab_openclose" in
-    let* () = session#click_on ~selector:"button" in
     session#click_on ~selector:"button"
+
+  (* wait until there are [n] elements matching [selector] *)
+  let wait_for_count (session : Webdriver.helpers) selector n =
+    let script = "return document.querySelectorAll(arguments[0]).length;" in
+    Webdriver.poll ~what:(Printf.sprintf "%d elements matching %s" n selector)
+      (fun () ->
+        let* x = session#execute ~script ~args:[ `String selector ] in
+        Lwt.return (if x = Some (`Int n) then Some () else None))
 
   let logout session =
     Printf.printf "  Logging out...\n%!";
@@ -721,7 +728,7 @@ module Make (Config : CONFIG) = struct
     let* () =
       let@ session = with_admin ~id () in
       let* () = set_authentication session in
-      let* () = open_election session in
+      let* () = validate_election session in
       let* () = logout session in
       Lwt.return_unit
     in
@@ -748,6 +755,19 @@ module Make (Config : CONFIG) = struct
         ~selector:(Printf.sprintf "#acknowledged_%s" uuid)
     in
     Lwt.return_unit
+
+  let open_election id ~missing =
+    Printf.printf "  Opening election...\n%!";
+    let@ session = with_admin ~id () in
+    let* () = session#click_on ~selector:"#tab_trustees" in
+    let* () = wait_for_count session "tr.not_acknowledged" missing in
+    let* () = session#click_on ~selector:"#tab_openclose" in
+    let* () = session#click_on ~selector:"button" in
+    (* opening asks for a confirmation if some trustees have not
+       acknowledged the election *)
+    let* () = if missing > 0 then session#accept else Lwt.return_unit in
+    let* _ = session#wait_for_elements ~selector:"#election_state.open" in
+    logout session
 
   let do_partial_decryption uuid (private_key, link) =
     Printf.printf "  Computing partial decryption...\n%!";
@@ -946,6 +966,12 @@ module Make (Config : CONFIG) = struct
                 ~prefix:(Printf.sprintf "%s/election#" belenios)
             then
               let* _ = session#wait_for_elements ~selector:".result_question" in
+              (* the server and all trustees have acknowledged the
+                 election *)
+              let* () =
+                wait_for_count session ".home-audit__acknowledged"
+                  (List.length e.private_keys + 1)
+              in
               let* () = check_schulze_results session in
               check_text_results session
             else loop ws

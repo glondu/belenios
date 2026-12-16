@@ -57,6 +57,69 @@ let get_trustees () =
       Lwt.return_none
   | Ok (tt, _) -> Lwt.return_some (uuid, ifmatch, tt)
 
+let get_acknowledgements uuid =
+  let open (val !Belenios_js.I18n.gettext) in
+  let* x = Api.(get (election_audit_cache uuid) `Nobody) in
+  match x with
+  | Error _ -> Lwt.return []
+  | Ok (x, _) ->
+      let trustees =
+        x.checksums.trustees_basic
+        @ List.concat_map
+            (fun (x : trustee_threshold_set) -> x.trustees)
+            x.checksums.trustees_threshold
+      in
+      trustees
+      |> List.map (fun (x : trustee_checksum) ->
+          ( Option.value ~default:(s_ "(server)") x.name,
+            Option.is_some x.acknowledgement ))
+      |> Lwt.return
+
+let missing_acknowledgements uuid =
+  let* x = get_acknowledgements uuid in
+  x
+  |> List.filter_map (fun (name, acknowledged) ->
+      if acknowledged then None else Some name)
+  |> Lwt.return
+
+(* in an open or closed election, show which trustees have acknowledged
+   it *)
+let main_zone_acknowledgements () =
+  let open (val !Belenios_js.I18n.gettext) in
+  let uuid = get_current_uuid () in
+  let* trustees = get_acknowledgements uuid in
+  let header_row =
+    tr [ th [ txt @@ s_ "Trustee's public name" ]; th [ txt @@ s_ "Status" ] ]
+  in
+  let rows =
+    trustees
+    |> List.map (fun (name, acknowledged) ->
+        let status =
+          if acknowledged then s_ "Has acknowledged the election"
+          else s_ "Has not acknowledged the election"
+        in
+        tr
+          ~a:
+            [
+              a_class
+                [
+                  (if acknowledged then "acknowledged" else "not_acknowledged");
+                ];
+            ]
+          [ td [ txt name ]; td [ txt status ] ])
+  in
+  Lwt.return
+    [
+      div
+        [
+          txt
+          @@ s_
+               "Each trustee should acknowledge the election from their link, \
+                with their private key, before it is opened.";
+        ];
+      tablex [ tbody (header_row :: rows) ];
+    ]
+
 let recompute_main_zone_1 uuid ifmatch
     (Wrapped_trustees_status (_, { mode; trustees = all_trustee; _ })) =
   let open (val !Belenios_js.I18n.gettext) in
@@ -775,6 +838,7 @@ let recompute_main_zone () =
             let* () = get_trustees_pd () in
             main_zone_tallying ()
           else main_zone_shuffling ()
+      | `Open | `Closed -> main_zone_acknowledgements ()
       | _ -> Lwt.return []
   in
   match content with

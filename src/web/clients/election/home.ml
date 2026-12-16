@@ -153,7 +153,18 @@ let make_audit_div (election : Election.t) cache =
     code
       [ txt "("; span ~a:[ a_class [ cls ] ] [ txt (Hash.to_b64 h) ]; txt ")" ]
   in
-  let format_tc ~cls id xs =
+  (* if the trustee has acknowledged the election, a link to their
+     acknowledgement *)
+  let acknowledgement (x : trustee_checksum) =
+    match x.acknowledgement with
+    | Some h ->
+        let href =
+          !/Belenios_web_api.Endpoints.((election_object uuid h).path)
+        in
+        [ txt " "; a ~a:[ a_class [ "home-audit__acknowledged" ] ] ~href "✔" ]
+    | None -> []
+  in
+  let format_tc ?(with_acknowledgement = false) ~cls id xs =
     ul
       ~a:[ a_id id ]
       (List.map
@@ -161,7 +172,9 @@ let make_audit_div (election : Election.t) cache =
            let name =
              match x.name with None -> em [ txt "(server)" ] | Some x -> txt x
            in
-           li [ name; txt " "; fingerprint cls x.checksum ])
+           li
+             ([ name; txt " "; fingerprint cls x.checksum ]
+             @ if with_acknowledgement then acknowledgement x else []))
          xs)
   in
   let audit_trustees_mandatory =
@@ -180,7 +193,8 @@ let make_audit_div (election : Election.t) cache =
                 ];
               td
                 [
-                  format_tc ~cls:"home-audit__trustee-fingerprint" "trustees" l;
+                  format_tc ~with_acknowledgement:true
+                    ~cls:"home-audit__trustee-fingerprint" "trustees" l;
                 ];
             ];
         ]
@@ -192,10 +206,12 @@ let make_audit_div (election : Election.t) cache =
         (List.map
            (fun (x : trustee_checksum) ->
              li
-               [
-                 Printf.ksprintf txt "%s " @@ Option.value ~default:"N/A" x.name;
-                 fingerprint "home-audit__trustee-fingerprint" x.checksum;
-               ])
+               ([
+                  Printf.ksprintf txt "%s "
+                  @@ Option.value ~default:"N/A" x.name;
+                  fingerprint "home-audit__trustee-fingerprint" x.checksum;
+                ]
+               @ acknowledgement x))
            xs)
     in
     List.map

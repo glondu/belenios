@@ -31,7 +31,8 @@ val get_partial_decryptions :
   Storage.E.t -> ('a, 'b) group -> ('a, 'b) partial_decryption list Lwt.t
 
 val get_acknowledgements :
-  Storage.E.t -> ('a, 'b) group -> ('a, 'b) acknowledgement list Lwt.t
+  Storage.E.t -> ('a, 'b) group -> (hash * ('a, 'b) acknowledgement) list Lwt.t
+(** The acknowledgements of an election, with their hashes. *)
 
 val get_public_creds :
   Storage.E.t -> ('a, 'b) group -> 'a public_credentials Lwt.t
