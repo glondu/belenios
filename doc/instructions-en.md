@@ -98,6 +98,12 @@ forms (where PREFIX is as defined above, UUID is the UUID of the
 board, and TOKEN is a random-looking character string):
 
 - `PREFIX/trustee#UUID/TOKEN`
+- `PREFIX/trustee`: this page asks for the private key file, which
+  leads to the page of the trustee (this is useful when the link has
+  been lost, once the key has been generated).
+
+The page shows the name and the address of the trustee: the trustee
+must check that they are theirs.
 
 Moreover, it is expected that the trustee saves:
 
@@ -112,10 +118,18 @@ Moreover, it is expected that the trustee saves:
 The trustee must *never* enter their decryption key on a page whose
 URL does not have the form indicated above.
 
-As soon as the election is ready, it is expected that the trustee checks:
+As soon as the election is ready, it is expected that the trustee:
 
-- that their `public key` is present on the election page, next to their
-  name.
+- checks that their `public key` is present on the election page, next
+  to their name;
+- checks that the election (its name, its questions, etc.) is one they
+  agreed to take part in, and acknowledges it on their page, with the
+  `Acknowledge` button next to the election. This signs the election
+  with their private key: it tells everyone that they take part in the
+  election, and that they still have their decryption key. A mark
+  (`✔`) then appears next to their name on the election page. The
+  acknowledgement is possible until the end of the voting phase, but
+  should preferably be done before the election is opened.
 
 After the closing of the election, the trustee participates to the
 computation of the tally. In the case of an election with alternative
@@ -461,12 +475,13 @@ The important points for the administrator are the following:
   credentials`) in order to be able to send again the credential to a
   voter who has lost it. For better security, though, it is preferred to
   commission a third party to play the role of credential authority.
-- if external election authorities are used (highly recommended for
-  vote privacy), make sure that they have correctly stored their
-  private key, otherwise it will not be possible to tally the
-  election. For this, click on `Check private key ownership`, send
-  the obtained link to the authorities, and make sure the test was
-  sucessful, with the display of the name of the authority.
+- if external trustees are used (highly recommended for vote
+  privacy), make sure that they still have their private key,
+  otherwise it will not be possible to tally the election. For this,
+  ask them to acknowledge the election before it is opened: the
+  `Decryption trustees` tab shows who has done so, and opening the
+  election warns if some acknowledgements are missing. An automatic
+  opening date opens the election anyway.
 
 For getting the best security level, the administrator must have:
 

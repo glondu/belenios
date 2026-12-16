@@ -105,6 +105,12 @@ l'UUID du bureau, et JETON est une chaîne de caractères d'apparence
 aléatoire) :
 
 - `PREFIXE/trustee#UUID/JETON`
+- `PREFIXE/trustee` : cette page demande le fichier de la clé
+  privée, qui mène à la page de l'autorité (c'est utile si le lien a
+  été perdu, une fois la clé générée).
+
+La page affiche le nom et l'adresse de l'autorité : l'autorité doit
+vérifier que ce sont les siens.
 
 De plus, il est attendu que l'autorité de déchiffrement sauvegarde :
 
@@ -120,11 +126,20 @@ L'autorité de déchiffrement ne doit *jamais* entrer sa clé de
 déchiffrement sur une page dont l'URL n'a pas la forme indiquée
 ci-dessus.
 
-Dès que l'élection est prête,  il est attendu que l'autorité de
-déchiffrement vérifie :
+Dès que l'élection est prête, il est attendu que l'autorité de
+déchiffrement :
 
-- que sa `clé publique` apparait bien sur la page d'accueil de
-l'élection, à côté de son nom.
+- vérifie que sa `clé publique` apparait bien sur la page d'accueil de
+  l'élection, à côté de son nom ;
+- vérifie que l'élection (son nom, ses questions, etc.) est bien une
+  élection à laquelle elle a accepté de participer, et atteste sa
+  participation sur sa page, avec le bouton situé à côté de
+  l'élection. Cela signe l'élection avec sa clé privée : cela
+  indique à tous qu'elle participe à l'élection, et qu'elle a toujours
+  sa clé de déchiffrement. Une marque (`✔`) apparait alors à côté de
+  son nom sur la page d'accueil de l'élection. L'attestation est
+  possible jusqu'à la fin de la phase de vote, mais doit de préférence
+  être faite avant l'ouverture de l'élection.
 
 
 Après la fermeture de l'élection, l'autorité de déchiffrement
@@ -490,13 +505,13 @@ perdu. D'un point de vue sécurité, il est cependant préférable de
 déléguer la génération des codes de vote à une tierce personne.
 - s'il y a des autorités externes de déchiffrement (fortement
   recommandé pour le secret du vote), l'administrateur de l'élection
-  doit s'assurer qu'elles ont correctement enregistré leur clé de
-  déchiffrement, sinon l'élection ne pourra pas être dépouillée. Pour
-  cela, il est possible de cliquer sur `Vérifier la possession de la
-  clé privée` dans la page récapitulative de l'élection. Il faut
-  ensuite envoyer le lien obtenu à chaque autorité et s'assurer
-  qu'elles confirment que le test a fonctionné correctement (avec
-  affichage de leur nom).
+  doit s'assurer qu'elles ont toujours leur clé de déchiffrement,
+  sinon l'élection ne pourra pas être dépouillée. Pour cela, il faut
+  leur demander d'attester leur participation à l'élection avant son
+  ouverture : l'onglet `Autorités de déchiffrement` indique qui l'a
+  fait, et l'ouverture de l'élection donne un avertissement s'il
+  manque des attestations. Une date d'ouverture automatique ouvre
+  l'élection malgré tout.
 
 Pour un niveau de sécurité maximal, l'administrateur de l'élection
 doit disposer :
