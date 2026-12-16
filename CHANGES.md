@@ -26,6 +26,9 @@
      `credentials_certificate`, `partial_decryptions`, `shuffle`
      types (in particular, they are `signed_msg` now)
    + Restructure types used in threshold mode
+   + Add acknowledgements of elections by trustees, signed with their
+     PKI key and recorded as `Acknowledgement` events, between `Setup`
+     and `EndBallots`
    + Restructure questions (remove special-casing of homomorphic
      questions)
    + Restructure public credentials
@@ -33,6 +36,11 @@
    + Check group membership of all group elements when parsing them
    + Accept only canonical encodings of numbers, scalars and group
      elements
+ * Command-line tool:
+   + Add `election acknowledge`; `election verify` checks
+     acknowledgements
+   + Name trustees' files after their published fingerprint in both
+     modes; private keys use the `.privkey` extension in both modes
  * Web server:
    + New pool structure; bump its version to 2
    + Store administrator passwords in the spool instead of handling a
@@ -50,6 +58,16 @@
    + Administrator interface:
      - Do not lose clicks and focus when leaving a modified field in
        the question editor
+     - Show which trustees have acknowledged an election, and warn
+       when opening it if some acknowledgements are missing
+     - Check the address of CAS servers when it is changed
+     - Translate the default contents of new questions
+     - Keep trustees when switching between basic and threshold
+       modes, and refuse to change trustees once key generation has
+       started
+   + Election interface:
+     - Show which trustees have acknowledged the election
+     - Keep fingerprints on a single line
    + Voting booth:
      - Rewrite it in OCaml, instead of JavaScript with React; its
        translations are now in the `voter` gettext domain
@@ -72,6 +90,11 @@
        automating the steps after private key generation
      - Send trustee link by server (administrator no longer has
        access to it)
+     - Let trustees acknowledge elections from their page; the server
+       acknowledges them at validation
+     - Show the name and address of the trustee on their page
+     - Let trustees reach their page from their private key file
+     - Fix the waiting animation during shuffles
    + Voter management:
      - Expose only JSON-formatted voters in the web API
      - Ignore addresses when computing voters hash
@@ -80,6 +103,8 @@
    + Documentation:
      - Document ownership of drafts and electoral boards in the API
      - Document e-mail authentication
+     - Update the trustees' instructions for 4.0 (electoral boards,
+       acknowledgements)
    + Tests:
      - Fix scaling test and add a scaling scenario to CI
      - Fix flakiness in webdriver scenarios by making them wait in a
@@ -87,6 +112,8 @@
      - Add webdriver scenarios for Condorcet-Schulze, STV, majority
        judgment and lists questions
      - Add a test of `belenios_jslib.js` in Node.js
+     - Check the fingerprints of trustees' public keys in webdriver
+       scenarios
    + Translations:
      - Add Estonian, Hebrew, Lao, Swedish
 
