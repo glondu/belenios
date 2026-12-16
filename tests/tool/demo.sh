@@ -80,6 +80,22 @@ if [ "$EXPECTED_PUBLIC_CREDENTIAL_FINGERPRINT" != "$ACTUAL_PUBLIC_CREDENTIAL_FIN
 fi
 rm -f generate-credentials.out
 
+header "Acknowledge the election"
+
+# the last trustee acknowledges the election after the votes
+NB_TRUSTEES=$(ls *.privkey | wc -l)
+acknowledge () {
+    trustee_id=1
+    for u in *.privkey; do
+        if [ "$1" = "$((trustee_id == NB_TRUSTEES))" ]; then
+            belenios-tool election acknowledge --privkey $u --trustee-id $trustee_id | belenios-tool archive add-event --type=Acknowledgement
+        fi
+        : $((trustee_id++))
+    done
+    belenios-tool election verify
+}
+acknowledge 0
+
 header "Simulate votes"
 
 cat > votes.txt <<EOF
@@ -99,6 +115,10 @@ cat votes.txt | while read login vote; do
     echo "Voter $login voted with $HASH" >&2
     echo >&2
 done
+
+header "Acknowledge the election (last trustee)"
+
+acknowledge 1
 
 header "Perform verification (skip-ballot-check)"
 

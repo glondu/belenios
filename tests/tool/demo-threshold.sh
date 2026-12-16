@@ -86,6 +86,17 @@ if [ "$EXPECTED_PUBLIC_CREDENTIAL_FINGERPRINT" != "$ACTUAL_PUBLIC_CREDENTIAL_FIN
 fi
 rm -f generate-credentials.out
 
+header "Acknowledge the election"
+
+# the mandatory (server) key is trustee 1, the threshold trustees follow
+for u in *.pubkey; do
+    belenios-tool election acknowledge --privkey ${u%.pubkey}.privkey --trustee-id 1 | belenios-tool archive add-event --type=Acknowledgement
+done
+for i in $(seq $trustees); do
+    belenios-tool election acknowledge --privkey $(cat $i.trustee).privkey --trustee-id $(( $i + 1 )) | belenios-tool archive add-event --type=Acknowledgement
+done
+belenios-tool election verify
+
 header "Simulate votes"
 
 cat > votes.txt <<EOF

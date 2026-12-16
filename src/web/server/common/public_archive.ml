@@ -56,6 +56,10 @@ let fold_on_event_payload_hashes s typ last_event f accu =
               let* accu = f payload accu in
               loop parent accu
           | _ -> assert false
+        else if Events.is_interleaved typ e.typ then
+          match e.parent with
+          | Some parent -> loop parent accu
+          | None -> assert false
         else Lwt.return accu
   in
   loop last_event accu

@@ -23,6 +23,7 @@ open Common_types
 
 type event_type =
   [ `Setup
+  | `Acknowledgement
   | `Ballot
   | `EndBallots
   | `EncryptedTally
@@ -52,6 +53,7 @@ type last_event = { height : int; hash : hash; pos : int64 } [@@deriving desc]
 
 type roots = {
   setup_data : hash option;
+  last_acknowledgement_event : hash option;
   last_ballot_event : hash option;
   encrypted_tally : hash option;
   last_shuffle_event : hash option;
@@ -63,6 +65,7 @@ type roots = {
 let empty_roots =
   {
     setup_data = None;
+    last_acknowledgement_event = None;
     encrypted_tally = None;
     result = None;
     last_ballot_event = None;
@@ -72,6 +75,7 @@ let empty_roots =
 
 let update_roots h event accu =
   match event.typ with
+  | `Acknowledgement -> { accu with last_acknowledgement_event = Some h }
   | `Ballot -> { accu with last_ballot_event = Some h }
   | `PartialDecryption -> { accu with last_pd_event = Some h }
   | `Shuffle -> { accu with last_shuffle_event = Some h }
@@ -80,10 +84,17 @@ let update_roots h event accu =
   | `Result -> { accu with result = event.payload }
   | _ -> accu
 
+let is_interleaved typ other =
+  match (typ, other) with
+  | `Ballot, `Acknowledgement | `Acknowledgement, `Ballot -> true
+  | _ -> false
+
 let is_valid_transition prev next =
   match (prev, next) with
   | None, `Setup -> true
-  | Some (`Setup | `Ballot), (`Ballot | `EndBallots) -> true
+  | ( Some (`Setup | `Acknowledgement | `Ballot),
+      (`Acknowledgement | `Ballot | `EndBallots) ) ->
+      true
   | Some `EndBallots, `EncryptedTally -> true
   | Some (`EncryptedTally | `Shuffle), `Shuffle -> true
   | Some `Shuffle, `EndShuffles -> true

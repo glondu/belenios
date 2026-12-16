@@ -148,6 +148,8 @@ let delete_live_election s uuid roots =
               let credential = ballot.message.credential in
               if CredSet.mem credential seen then loop seen accu p
               else loop (CredSet.add credential seen) (accu + 1) p
+          | typ, _, Some p when Events.is_interleaved `Ballot typ ->
+              loop seen accu p
           | _ -> Lwt.return accu
         in
         loop CredSet.empty 0 e

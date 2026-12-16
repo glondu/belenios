@@ -63,6 +63,18 @@ type ('a, 'b) raw_ballot = {
 type ('a, 'b) ballot = ('a, 'b, ('a, 'b) raw_ballot) signed_msg
 [@@deriving desc]
 
+(** {2 Acknowledgements} *)
+
+type raw_acknowledgement = {
+  owner : int;
+  election_uuid : uuid;
+  election_hash : hash;
+}
+[@@deriving desc]
+
+type ('a, 'b) acknowledgement = ('a, 'b, raw_acknowledgement) signed_msg
+[@@deriving desc]
+
 (** {2 Trustees} *)
 
 type ('a, 'b) raw_trustee_public_key = { public_key : 'a; name : string option }

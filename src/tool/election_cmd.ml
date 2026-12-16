@@ -70,6 +70,14 @@ let main uuid url dir action =
         | _ -> failwith "invalid credential"
       in
       X.vote (Some privcred) choice |> printl1
+  | `Acknowledge (i, privkey) ->
+      let* privkey =
+        let* x = load_from_file Fun.id privkey in
+        match x with
+        | Some [ privkey ] -> Lwt.return privkey
+        | _ -> failwith "invalid private key"
+      in
+      X.acknowledge i privkey |> printl1
   | `Decrypt (i, privkey) ->
       let* privkey =
         let* x = load_from_file Fun.id privkey in
@@ -200,6 +208,30 @@ let decrypt_man =
     `P "This command is run by each trustee to perform a partial decryption.";
   ]
   @ common_man
+
+let acknowledge_cmd =
+  let doc = "acknowledge taking part in an election" in
+  let man =
+    [
+      `S "DESCRIPTION";
+      `P
+        "This command is run by each trustee, preferably before the election \
+         is opened, to acknowledge taking part in it. It signs the identifier \
+         and the fingerprint of the election with the private key of the \
+         trustee, and prints the acknowledgement on standard output, to be \
+         added to the election as an $(i,Acknowledgement) event.";
+    ]
+    @ common_man
+  in
+  let main =
+    Term.const (fun uuid u d i p ->
+        let i = get_mandatory_opt "--trustee-id" i in
+        let p = get_mandatory_opt "--privkey" p in
+        main uuid u d (`Acknowledge (i, p)))
+  in
+  Cmd.v
+    (Cmd.info "acknowledge" ~doc ~man)
+    Term.(ret (main $ uuid_t $ url_t $ optdir_t $ trustee_id_t $ privkey_t))
 
 let decrypt_cmd =
   let doc = "perform partial decryption" in
@@ -366,6 +398,7 @@ let cmds =
     vote_cmd;
     verify_ballot_cmd;
     verify_cmd;
+    acknowledge_cmd;
     decrypt_cmd;
     tdecrypt_cmd;
     compute_result_cmd;

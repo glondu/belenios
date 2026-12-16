@@ -28,6 +28,7 @@ end
 
 module type S = sig
   val vote : string option -> int Shape.t array -> string Lwt.t
+  val acknowledge : int -> string -> string Lwt.t
   val decrypt : int -> string -> string Lwt.t
   val tdecrypt : int -> string -> string -> string Lwt.t
   val compute_result : unit -> string Lwt.t
@@ -215,6 +216,25 @@ let make file =
       | _, _, Some name -> Printf.sprintf "trustee %d (%s)" i name
       | _, _, None -> Printf.sprintf "trustee %d" i
 
+    let acknowledge owner seed =
+      let sk = P.derive_sk seed in
+      let* trustees = trustees in
+      let () =
+        match trustees with
+        | None -> failwith "missing trustees"
+        | Some trustees ->
+            let keys = trustee_keys trustees in
+            let n = Array.length keys in
+            if owner < 1 || owner > n then failwith "invalid trustee identifier"
+            else
+              let vk, _, _ = keys.(owner - 1) in
+              if not G.(vk =~ g **~ sk) then
+                failwith "this private key does not match this trustee"
+      in
+      E.create_acknowledgement ~owner ~sk
+      |> !+[%desc_of_group: _ acknowledgement]
+      |> Lwt.return
+
     let verify ?(skip_ballot_check = false) () =
       let* () = fsck () in
       let* trustees = trustees in
@@ -340,6 +360,34 @@ let make file =
               "the election has no non-homomorphic questions and shuffles were \
                found"
         | _ -> Lwt.return_unit
+      in
+      let* () =
+        (* Check acknowledgements: at most one per trustee *)
+        let* acks = Lazy.force acknowledgements in
+        match (acks, trustees) with
+        | None, _ -> Lwt.return_unit
+        | _, None -> failwith "missing trustees"
+        | Some acks, Some trustees ->
+            let keys = trustee_keys trustees in
+            let n = Array.length keys in
+            let seen = Array.make n false in
+            acks
+            |> List.iter (fun (_, x) ->
+                let ack = !*[%desc_of_group: _ acknowledgement] x in
+                let i = ack.message.owner in
+                if i < 1 || i > n then
+                  Printf.ksprintf failwith
+                    "acknowledgement from unknown trustee %d" i
+                else if seen.(i - 1) then
+                  Printf.ksprintf failwith
+                    "duplicate acknowledgement from trustee %d" i
+                else
+                  let vk, _, _ = keys.(i - 1) in
+                  if not (E.check_acknowledgement ~vk ack) then
+                    Printf.ksprintf failwith
+                      "invalid acknowledgement from trustee %d" i
+                  else seen.(i - 1) <- true);
+            Lwt.return_unit
       in
       let* () =
         (* Check each partial decryption, even if there is no result

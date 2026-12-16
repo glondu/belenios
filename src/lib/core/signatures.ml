@@ -126,6 +126,18 @@ module type ELECTION_OPS = sig
 
   val check_rawballot : string -> (rawballot_check, cast_error) Stdlib.result
 
+  (** {2 Acknowledgements} *)
+
+  type nonrec acknowledgement = (element, scalar) acknowledgement
+  (** A trustee's acknowledgement that they take part in the election, signed
+      with their key. *)
+
+  val create_acknowledgement : owner:int -> sk:private_key -> acknowledgement
+
+  val check_acknowledgement : vk:public_key -> acknowledgement -> bool
+  (** [check_acknowledgement ~vk a] checks that [a] is about this election and
+      is signed by the trustee whose verification key is [vk]. *)
+
   (** {2 Tally} *)
 
   val process_ballots : weighted_ballot list -> element encrypted_tally

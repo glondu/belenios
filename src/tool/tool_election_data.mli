@@ -39,6 +39,7 @@ module type GETTERS = sig
 
   val get_shuffles : unit -> (hash * string) list option Lwt.t
   val get_pds : unit -> (hash * string) list option Lwt.t
+  val get_acknowledgements : unit -> (hash * string) list option Lwt.t
   val get_result : unit -> string option Lwt.t
   val get_final : unit -> hash option Lwt.t
 end
@@ -82,6 +83,7 @@ module type ELECTION_DATA = sig
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
   val pds : (hash * string) list option Lwt.t Lazy.t
+  val acknowledgements : (hash * string) list option Lwt.t Lazy.t
   val result : r election_result option Lwt.t Lazy.t
   val fsck : unit -> unit Lwt.t
   val election_hash : hash Lwt.t

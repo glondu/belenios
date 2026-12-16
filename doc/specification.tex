@@ -204,6 +204,10 @@ hash chain. It contains in particular:
 \item $\mathcal{S}$ creates the \hyperref[elections]{$\election$} $E$
 \item $\mathcal{C}$ checks that the list of public credentials in $L$
   is exactly the one that appears on the public data of the election.
+\item preferably before the election is opened, each trustee
+  $\mathcal{T}_i$ checks $E$ and sends $\mathcal{S}$ an
+  \hyperref[acknowledgements]{acknowledgement} that they take part in
+  it, which $\mathcal{S}$ adds to the public data
 \end{enumerate}
 Step~\ref{item-forget} is optional. It offers a better protection
 against ballot stuffing in case $\mathcal{C}$ unintentionally leaks
@@ -533,7 +537,8 @@ their contents, encoded in hexadecimal.
   \right\}\\
   \texttt{event\_type}=
   \begin{array}{l}
-    \texttt{"Setup"}\\
+    \texttt{"Setup"}
+    \mid\texttt{"Acknowledgement"}\\
     \mid\texttt{"Ballot"}
     \mid\texttt{"EndBallots"}\\
     \mid\texttt{"EncryptedTally"}\\
@@ -567,6 +572,10 @@ described in the following table:
   \texttt{public\_credentials}&&\ref{credentials}\\
   \texttt{setup\_data}&&\ref{elections}\\
   &\texttt{Setup}& \\
+  \hline
+  \texttt{acknowledgement}&&\ref{acknowledgements}\\
+  &\texttt{Acknowledgement}&\\
+  \vdots&\vdots&\\
   \hline
   \texttt{ballot}&&\ref{ballots}\\
   &\texttt{Ballot}&\\
@@ -1728,6 +1737,34 @@ composed of $A_0$, $c$, $t_1$ and $t_2$ can be verified as follows:
   $A_2=\beta^{t_1}\times y^{t_2}\times A_0^c$;
 \item check that $\Hash_{\textsf{nonzero}}(S,A_0,A_1,A_2)=c$.
 \end{enumerate}
+
+\subsection{Acknowledgements}
+\label{acknowledgements}
+
+\begin{gather*}
+  \texttt{raw\_acknowledgement}=\left\{
+    \begin{array}{rcl}
+      \textsf{owner}&:&\I\\
+      \textsf{election\_uuid}&:&\uuid\\
+      \textsf{election\_hash}&:&\jstring
+    \end{array}
+  \right\}\\
+  \texttt{acknowledgement}=\texttt{raw\_acknowledgement}\ \texttt{signed\_msg}
+\end{gather*}
+By an \texttt{acknowledgement}, a trustee acknowledges that they take
+part in the election whose \uuid{} is $\textsf{election\_uuid}$ and
+whose hash (or \emph{fingerprint}) is $\varphi$ (see
+section~\ref{varphi}), given in $\textsf{election\_hash}$. It is a
+\texttt{raw\_acknowledgement} signed with the PKI key of the trustee,
+with the domain separation tag \texttt{\dstprefix-acknowledgement}.
+Its $\textsf{owner}$ field is the index (starting from 1) of the
+trustee in the \hyperref[trustees]{trustees} structure.
+
+Acknowledgements are used as payloads of \texttt{Acknowledgement}
+events. These events may appear anywhere
+between the \texttt{Setup} event and the \texttt{EndBallots} event,
+mixed with \texttt{Ballot} events, and there is at most one of them
+for each trustee.
 
 \subsection{Ballots}
 \label{ballots}

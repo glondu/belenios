@@ -6,6 +6,7 @@ end
 
 module type S = sig
   val vote : string option -> int Shape.t array -> string Lwt.t
+  val acknowledge : int -> string -> string Lwt.t
   val decrypt : int -> string -> string Lwt.t
   val tdecrypt : int -> string -> string -> string Lwt.t
   val compute_result : unit -> string Lwt.t

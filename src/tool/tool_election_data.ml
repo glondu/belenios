@@ -36,6 +36,7 @@ module type GETTERS = sig
 
   val get_shuffles : unit -> (hash * string) list option Lwt.t
   val get_pds : unit -> (hash * string) list option Lwt.t
+  val get_acknowledgements : unit -> (hash * string) list option Lwt.t
   val get_result : unit -> string option Lwt.t
   val get_final : unit -> hash option Lwt.t
 end
@@ -135,6 +136,21 @@ module MakeGetters (X : PARAMS) : GETTERS = struct
     in
     Lwt.return_some x
 
+  let get_acknowledgements () =
+    let* roots = roots in
+    let* index = index in
+    let& x = roots.last_acknowledgement_event in
+    let* x =
+      Tool_events.fold_on_event_payload_hashes index `Acknowledgement x
+        (fun x accu ->
+          let* xx = get_data x in
+          match xx with
+          | None -> failwith "could not get acknowledgement"
+          | Some y -> Lwt.return @@ ((x, y) :: accu))
+        []
+    in
+    Lwt.return_some x
+
   let get_pds () =
     let* roots = roots in
     let* index = index in
@@ -199,6 +215,7 @@ module type ELECTION_DATA = sig
     (t encrypted_tally * hash sized_encrypted_tally) Lwt.t Lazy.t
 
   val pds : (hash * string) list option Lwt.t Lazy.t
+  val acknowledgements : (hash * string) list option Lwt.t Lazy.t
   val result : r election_result option Lwt.t Lazy.t
   val fsck : unit -> unit Lwt.t
   val election_hash : hash Lwt.t
@@ -408,6 +425,7 @@ module Make (Getters : GETTERS) (Election : ELECTION) :
            | _ -> Lwt.return (raw_encrypted_tally, ntally)))
 
   let pds = lazy (get_pds ())
+  let acknowledgements = lazy (get_acknowledgements ())
 
   let result =
     lazy

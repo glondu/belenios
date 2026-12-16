@@ -180,6 +180,12 @@ let fold_on_event_payload_hashes index typ last_event f accu =
           | _ ->
               Printf.ksprintf failwith "ill-formed %s event at height %d"
                 (!+event_type_d e.typ) e.height
+        else if Events.is_interleaved typ e.typ then
+          match e.parent with
+          | Some parent -> loop parent accu
+          | None ->
+              Printf.ksprintf failwith "ill-formed %s event at height %d"
+                (!+event_type_d e.typ) e.height
         else Lwt.return accu
   in
   loop last_event accu

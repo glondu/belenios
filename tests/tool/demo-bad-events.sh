@@ -93,8 +93,42 @@ header "Setup homomorphic election"
 setup_election $BELENIOS/tests/tool/templates/questions.json
 H_VOTE="[[1,0],[1,0,0]]"
 
+snapshot
+
+acknowledge () {
+    belenios-tool election acknowledge --privkey ../*.privkey --trustee-id 1
+}
+
+# Add an acknowledgement of trustee 1, modified by jq filter $1
+add_modified_ack () {
+    acknowledge | jq --compact-output "$1" | belenios-tool archive add-event --type=Acknowledgement
+}
+
+expect_rejected "an invalid acknowledgement" '
+    add_modified_ack ".signature.response = \"1\""
+' "invalid acknowledgement from trustee 1"
+
+expect_rejected "an acknowledgement of another election" '
+    add_modified_ack ".message.election_uuid = \"$(belenios-tool setup generate-token)\""
+' "invalid acknowledgement from trustee 1"
+
+expect_rejected "an acknowledgement from an unknown trustee" '
+    add_modified_ack ".message.owner = 2"
+' "acknowledgement from unknown trustee 2"
+
+expect_rejected "two acknowledgements from the same trustee" '
+    acknowledge | belenios-tool archive add-event --type=Acknowledgement
+    acknowledge | belenios-tool archive add-event --type=Acknowledgement
+' "duplicate acknowledgement from trustee 1"
+
+expect_rejected "an acknowledgement after EndBallots" '
+    belenios-tool archive add-event --type=EndBallots < /dev/null
+    acknowledge | belenios-tool archive add-event --type=Acknowledgement
+' "$UNEXPECTED_EVENT"
+
 header "Simulate votes"
 
+belenios-tool election acknowledge --privkey *.privkey --trustee-id 1 | belenios-tool archive add-event --type=Acknowledgement
 vote voter1 "$H_VOTE"
 vote voter2 "$H_VOTE"
 belenios-tool election verify

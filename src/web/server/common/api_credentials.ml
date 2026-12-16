@@ -230,7 +230,9 @@ let get_missing_voters ~belenios_url ~seed uuid (type a b) (w : (a, b) group)
                 | Some b ->
                     let ballot = !*[%desc_of_group: _ ballot] b in
                     let c = ballot.message.credential in
-                    Lwt.return_some (c, event.parent)))
+                    Lwt.return_some (Some c, event.parent)))
+        | typ when Events.is_interleaved `Ballot typ ->
+            Lwt.return_some (None, event.parent)
         | _ -> Lwt.return_none)
   in
   let rec loop accu = function
@@ -239,7 +241,8 @@ let get_missing_voters ~belenios_url ~seed uuid (type a b) (w : (a, b) group)
         let* x = get_ballot_event h in
         match x with
         | None -> Lwt.return accu
-        | Some (c, p) -> loop (GMap.remove c accu) p)
+        | Some (Some c, p) -> loop (GMap.remove c accu) p
+        | Some (None, p) -> loop accu p)
   in
   let* credentials_records = loop credentials_records roots.last_ballot_event in
   GMap.fold (fun _ x accu -> x :: accu) credentials_records [] |> Lwt.return

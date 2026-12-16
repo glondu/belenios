@@ -96,6 +96,7 @@ let () =
       in
       match e.typ with
       | `Setup | `EndBallots | `EndShuffles -> ()
+      | `Acknowledgement -> payload "acknowledgement" (acknowledgement_d g zq)
       | `Ballot -> payload "ballot" (ballot_d g zq)
       | `EncryptedTally ->
           Option.iter

@@ -23,6 +23,7 @@ open Common_types
 
 type event_type =
   [ `Setup
+  | `Acknowledgement
   | `Ballot
   | `EndBallots
   | `EncryptedTally
@@ -52,6 +53,7 @@ type last_event = { height : int; hash : hash; pos : int64 } [@@deriving desc]
 
 type roots = {
   setup_data : hash option;
+  last_acknowledgement_event : hash option;
   last_ballot_event : hash option;
   encrypted_tally : hash option;
   last_shuffle_event : hash option;
@@ -62,6 +64,11 @@ type roots = {
 
 val empty_roots : roots
 val update_roots : hash -> event -> roots -> roots
+
+val is_interleaved : event_type -> event_type -> bool
+(** [is_interleaved typ other] tells whether events of type [other] may appear
+    between events of type [typ]: walking back through events of type [typ] must
+    then skip them. *)
 
 val is_valid_transition : event_type option -> event_type -> bool
 (** [is_valid_transition prev next] tells whether an event of type [next] may

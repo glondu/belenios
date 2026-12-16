@@ -132,6 +132,20 @@ module MakeElection (W : ELECTION_DATA) = struct
 
   let create_answer y zkp q m = Q.create_answer q ~public_key:y ~prefix:zkp m
 
+  type nonrec acknowledgement = (element, scalar) acknowledgement
+
+  let xch_acknowledgement =
+    { dst = dst_prefix ^ "-acknowledgement"; desc = raw_acknowledgement_d }
+
+  let create_acknowledgement ~owner ~sk =
+    P.sign xch_acknowledgement sk
+      { owner; election_uuid = W.uuid; election_hash = W.fingerprint }
+
+  let check_acknowledgement ~vk (a : acknowledgement) =
+    a.message.election_uuid = W.uuid
+    && Hash.compare a.message.election_hash W.fingerprint = 0
+    && P.verify xch_acknowledgement vk a
+
   let xch_ballot =
     { dst = dst_prefix ^ "-ballot"; desc = [%desc_of_group: _ raw_ballot] }
 

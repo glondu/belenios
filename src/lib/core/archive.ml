@@ -276,7 +276,8 @@ struct
           else if event.parent = parent && event.height = height then
             let* () =
               match event.typ with
-              | `Ballot | `Shuffle | `PartialDecryption | `Result ->
+              | `Acknowledgement | `Ballot | `Shuffle | `PartialDecryption
+              | `Result ->
                   let* payload = get_payload event in
                   let* _ = W.write_record archive ~timestamp Data payload in
                   let* _ =
