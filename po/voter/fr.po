@@ -282,7 +282,7 @@ msgstr "Confirmer"
 
 #: src/web/clients/booth/page.ml:85
 msgid "Confirmation"
-msgstr ""
+msgstr "Confirmation"
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -539,7 +539,7 @@ msgstr "Veuillez entrer "
 
 #: src/web/clients/booth/questions.ml:68
 msgid "Please enter non-negative integers."
-msgstr ""
+msgstr "Veuillez entrer des entiers positifs ou nuls."
 
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"

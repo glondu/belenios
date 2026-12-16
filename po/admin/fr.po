@@ -83,7 +83,7 @@ msgstr " votre contribution au déchiffrement."
 
 #: src/web/clients/trustee/trustee.ml:166
 msgid "(acknowledged)"
-msgstr ""
+msgstr "(participation attestée)"
 
 #: src/web/clients/admin/admin.ml:168
 msgid "(no title)"
@@ -95,7 +95,7 @@ msgstr "(rien)"
 
 #: src/web/clients/admin/trustees_tab.ml:74
 msgid "(server)"
-msgstr ""
+msgstr "(serveur)"
 
 #: src/web/server/common/pages_admin.ml:377
 #. src/web/server/common/pages_admin.ml:326
@@ -152,11 +152,11 @@ msgstr "Compte introuvable"
 
 #: src/web/clients/trustee/trustee.ml:176
 msgid "Acknowledge"
-msgstr ""
+msgstr "Attester ma participation"
 
 #: src/web/clients/trustee/trustee.ml:202
 msgid "Acknowledgement failed!"
-msgstr ""
+msgstr "L'attestation a échoué !"
 
 #: src/web/clients/admin/elections.ml:889
 msgid "Add"
@@ -173,7 +173,7 @@ msgstr "Ajouter une autorité de déchiffrement"
 
 #: src/web/clients/admin/elections.ml:807
 msgid "Address"
-msgstr ""
+msgstr "Adresse"
 
 #: src/web/clients/admin/admin.ml:73 src/web/clients/admin/admin.ml:72
 #. src/web/clients/admin/admin.ml:62
@@ -561,7 +561,7 @@ msgstr "Ne pas autoriser le revote"
 
 #: src/web/clients/trustee/trustee.ml:180
 msgid "Do you acknowledge that you take part, as a trustee, in the election \"%s\"?"
-msgstr ""
+msgstr "Attestez-vous participer, en tant qu'autorité de déchiffrement, à l'élection « %s » ?"
 
 #: src/web/clients/admin/trustees_tab.ml:675
 #. src/web/clients/admin/trustees_tab.ml:578
@@ -606,7 +606,7 @@ msgstr "Courriel : "
 
 #: src/web/clients/admin/trustees_tab.ml:116
 msgid "Each trustee should acknowledge the election from their link, with their private key, before it is opened."
-msgstr ""
+msgstr "Chaque autorité de déchiffrement doit attester sa participation à l'élection depuis son lien, avec sa clé privée, avant son ouverture."
 
 #: src/web/clients/admin/account.ml:218
 msgid "Edit profile"
@@ -773,11 +773,11 @@ msgstr "Noter des propositions"
 
 #: src/web/clients/admin/trustees_tab.ml:98
 msgid "Has acknowledged the election"
-msgstr ""
+msgstr "A attesté sa participation"
 
 #: src/web/clients/admin/trustees_tab.ml:99
 msgid "Has not acknowledged the election"
-msgstr ""
+msgstr "N'a pas attesté sa participation"
 
 #: src/web/common/mails_admin.ml:44
 msgid "Here are the instructions:"
@@ -1567,7 +1567,7 @@ msgstr "L'empreinte de votre mélange est :"
 
 #: src/web/clients/admin/elections.ml:2159
 msgid "The following trustees have not acknowledged the election: %s. Do you want to open it anyway?"
-msgstr ""
+msgstr "Les autorités de déchiffrement suivantes n'ont pas attesté leur participation à l'élection : %s. Voulez-vous l'ouvrir malgré tout ?"
 
 #: src/web/clients/credauth/generate.ml:182
 msgid "The link to the election will be:"
@@ -1686,7 +1686,7 @@ msgstr "Cette élection sera automatiquement supprimée après %s."
 
 #: src/web/clients/trustee/trustee.ml:292
 msgid "This file does not contain everything needed to access your trustee page. Please use the link that you received."
-msgstr ""
+msgstr "Ce fichier ne contient pas tout ce qu'il faut pour accéder à votre page d'autorité de déchiffrement. Veuillez utiliser le lien que vous avez reçu."
 
 #: src/web/clients/admin/elections.ml:1487
 msgid "This is a space-separated list of languages that will be used in e-mails sent by the server."
@@ -1725,7 +1725,7 @@ msgstr "Titre :"
 
 #: src/web/clients/trustee/trustee.ml:301
 msgid "To access your trustee page, use the link that you received, or load your private key."
-msgstr ""
+msgstr "Pour accéder à votre page d'autorité de déchiffrement, utilisez le lien que vous avez reçu, ou chargez votre clé privée."
 
 #: src/web/server/common/pages_admin.ml:185
 msgid "To administer an election, you need to log in."
@@ -1807,7 +1807,7 @@ msgstr "Nom public de l'autorité "
 
 #: src/web/clients/trustee/trustee.ml:88
 msgid "Trustee:"
-msgstr ""
+msgstr "Autorité de déchiffrement :"
 
 #: src/web/clients/admin/questions.ml:909
 msgid "Type of answer:"
@@ -1820,7 +1820,7 @@ msgstr "Entrez de nouveau le mot de passe : "
 
 #: src/web/clients/trustee/trustee.ml:94
 msgid "Unknown state!"
-msgstr ""
+msgstr "État inconnu !"
 
 #: src/web/clients/admin/admin.ml:460
 msgid "Unknown uuid"
@@ -1908,7 +1908,7 @@ msgstr "Attention : l'adresse du serveur CAS ne commence pas par https://, donc
 
 #: src/web/clients/admin/elections.ml:1301
 msgid "Warning: the following trustees have not acknowledged the election: %s. If an opening date is set, the election will be opened anyway."
-msgstr ""
+msgstr "Attention : les autorités de déchiffrement suivantes n'ont pas attesté leur participation à l'élection : %s. Si une date d'ouverture est définie, l'élection sera ouverte malgré tout."
 
 #: src/web/server/common/mails_admin.ml:112
 #. src/web/server/common/mails_admin.ml:78
@@ -2109,7 +2109,7 @@ msgstr "en tant qu'administrateur."
 
 #: src/web/clients/admin/elections.ml:770
 msgid "bad voter: %s"
-msgstr ""
+msgstr "électeur invalide : %s"
 
 #: src/web/common/pages_common.ml:230
 msgid "ballot box"
