@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: belenios 3.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-11-17 09:34+0000\n"
-"PO-Revision-Date: 2026-12-25 04:07+0000\n"
+"PO-Revision-Date: 2026-12-26 06:51+0000\n"
 "Last-Translator: Vincent L <vbgl@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Occitan <https://hosted.weblate.org/projects/belenios/voter/"
 "oc/>\n"
@@ -60,15 +60,15 @@ msgstr " dins la bostia que seguís : "
 
 #: src/web/common/pages_common.ml:253
 msgid " is rejected, because "
-msgstr ""
+msgstr " es fòragetat per la rason que seguís : "
 
 #: src/web/clients/election/home.ml:404 src/web/clients/election/home.ml:373
 msgid "%d blank ballot(s)"
-msgstr ""
+msgstr "%d bulletins blancs"
 
 #: src/web/clients/election/home.ml:470 src/web/clients/election/home.ml:380
 msgid "%d invalid ballot(s)"
-msgstr ""
+msgstr "%d bulletins invalides"
 
 #: src/web/clients/election/home.ml:225
 msgid "%d of the following %d trustees [public keys] are needed to decrypt the election result:"
@@ -76,11 +76,11 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:398 src/web/clients/election/home.ml:367
 msgid "%d valid (non-blank) ballot(s)"
-msgstr ""
+msgstr "%d bulletins valides (e pas blancs)"
 
 #: src/web/clients/election/home.ml:399 src/web/clients/election/home.ml:368
 msgid "%d valid ballot(s)"
-msgstr ""
+msgstr "%d bulletins valides"
 
 #: src/web/clients/election/advanced.ml:136
 msgid "(available in the "
@@ -161,7 +161,7 @@ msgstr ""
 
 #: src/web/clients/booth/page.ml:82
 msgid "Answer to questions"
-msgstr ""
+msgstr "Respondre a las questions"
 
 #: src/web/clients/election/home.ml:841
 msgid "Audit data not available."
@@ -212,7 +212,7 @@ msgstr ""
 
 #: src/web/server/common/pages_common.ml:526
 msgid "Bad security code!"
-msgstr ""
+msgstr "Còdi de seguretat marrit !"
 
 #: src/web/clients/booth/main.ml:317 src/web/clients/booth/main.ml:286
 msgid "Belenios booth"
@@ -232,7 +232,7 @@ msgstr ""
 #. src/web/clients/election/home.ml:539
 #: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
 msgid "Blank vote"
-msgstr ""
+msgstr "Vòte blanc"
 
 #: src/web/clients/election/advanced.ml:145
 msgid "Booths available on this server:"
@@ -248,11 +248,11 @@ msgstr ""
 
 #: src/web/clients/common/secondary_ui.ml:83
 msgid "Close"
-msgstr ""
+msgstr "Tampar"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:92
 msgid "Compare"
-msgstr ""
+msgstr "Comparar"
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:74
 msgid "Compute fingerprint"
@@ -268,7 +268,7 @@ msgstr "Confirmar"
 
 #: src/web/clients/booth/page.ml:85
 msgid "Confirmation"
-msgstr ""
+msgstr "Confirmacion"
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -293,7 +293,7 @@ msgstr ""
 
 #: src/web/clients/booth/review.ml:91
 msgid "Download"
-msgstr ""
+msgstr "Descargar"
 
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
@@ -303,7 +303,7 @@ msgstr ""
 
 #: src/web/clients/booth/page.ml:136
 msgid "Election UUID: %s"
-msgstr ""
+msgstr "UUID de l’eleccion : %s"
 
 #: src/web/clients/election/home.ml:94
 msgid "Election fingerprint"
@@ -332,15 +332,15 @@ msgstr ""
 
 #: src/web/clients/election/advanced.ml:57
 msgid "Encrypted ballot in JSON format"
-msgstr ""
+msgstr "Bulletin chifrat, jol format JSON"
 
 #: src/web/clients/booth/review.ml:135
 msgid "Encrypted ballot:"
-msgstr ""
+msgstr "Bulletin chifrat :"
 
 #: src/web/clients/election/main.ml:70
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: src/web/clients/election/ballots.ml:97
 msgid "Error while loading ballots!"
@@ -352,11 +352,11 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
-msgstr ""
+msgstr "FRACÀS !"
 
 #: src/web/clients/election/advanced.ml:112
 msgid "File:"
-msgstr ""
+msgstr "Fichièr :"
 
 #: src/web/clients/election/home.ml:310
 msgid "Final fingerprint"
@@ -372,16 +372,16 @@ msgstr ""
 
 #: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
-msgstr ""
+msgstr "Fòrabandit"
 
 #: src/web/common/pages_common.ml:69
 msgid "Get the source code"
-msgstr ""
+msgstr "Obténer lo còdi font"
 
 #. src/web/common/pages_common.ml:274
 #: src/web/clients/election/ballots.ml:50 src/web/server/common/pages_voter.ml:74
 msgid "Go back to election"
-msgstr ""
+msgstr "Tornar cap a l’eleccion"
 
 #: src/web/server/common/mails_voter.ml:130
 msgid "If the above link does not work:"
@@ -389,7 +389,7 @@ msgstr ""
 
 #: src/web/server/common/pages_voter.ml:55
 msgid "If you want to vote, you must "
-msgstr ""
+msgstr "Per votar, vos cal "
 
 #: src/web/clients/election/home.ml:505
 msgid "In our implementation, when several candidates have the same number of votes when they are ready to be elected or eliminated, we follow the order in which candidates were listed in the election."
@@ -487,7 +487,7 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:683
 msgid "Number of accepted ballots: "
-msgstr ""
+msgstr "Nombre de bulletins acceptats : "
 
 #: src/web/clients/booth/questions.ml:38
 msgid "Number of answers to select: %d."
@@ -499,15 +499,15 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:112
 msgid "Number of voters"
-msgstr ""
+msgstr "Nombre d’electors"
 
 #: src/web/server/common/mails_voter.ml:147
 msgid "Number of votes:"
-msgstr ""
+msgstr "Nombre de vòtes :"
 
 #: src/web/server/common/mails_voter.ml:154
 msgid "Only the last vote counts."
-msgstr ""
+msgstr "Sonque lo darrièr vòte comptarà."
 
 #: src/web/server/common/pages_common.ml:392
 msgid "Password:"
@@ -589,7 +589,7 @@ msgstr "Precedent"
 #. src/web/server/common/pages_common.ml:225
 #: src/web/clients/election/advanced.ml:222
 msgid "Proceed"
-msgstr ""
+msgstr "Contunhar"
 
 #: src/web/clients/election/advanced.ml:182
 msgid "Processing ballot"
@@ -601,7 +601,7 @@ msgstr ""
 
 #: src/web/clients/booth/questions.ml:164
 msgid "Question %d of %d"
-msgstr ""
+msgstr "Question %s sus %s"
 
 #. src/web/clients/booth/answers.ml:590
 #: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
@@ -630,7 +630,7 @@ msgstr ""
 
 #: src/web/clients/booth/page.ml:83
 msgid "Review and encrypt"
-msgstr ""
+msgstr "Verificar e chifrar"
 
 #: src/web/clients/election/home.ml:129
 msgid "Sealing log fingerprint"
@@ -638,7 +638,7 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:835
 msgid "See accepted ballots"
-msgstr ""
+msgstr "Veire los bulletins acceptats"
 
 #: src/web/clients/common/cast.ml:87
 msgid "Session expired"
@@ -658,7 +658,7 @@ msgstr "Còdi de seguida"
 
 #: src/web/common/pages_common.ml:71
 msgid "Specification"
-msgstr ""
+msgstr "Especificacion"
 
 #: src/web/clients/election/home.ml:808
 msgid "Start"
@@ -666,7 +666,7 @@ msgstr "Començar"
 
 #: src/web/clients/booth/page.ml:121
 msgid "Step %d"
-msgstr ""
+msgstr "Etapa %d"
 
 #. src/web/clients/election/advanced.ml:62
 #. src/web/server/common/pages_common.ml:554
@@ -713,7 +713,7 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:764
 msgid "The election will close at %s (time left: %s)."
-msgstr ""
+msgstr "L’eleccion s’acabarà a %s (demora %s)."
 
 #: src/web/clients/tool/tool_js_fingerprint.ml:47
 msgid "The fingerprints differ!"
@@ -745,15 +745,15 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:784
 msgid "This election is archived."
-msgstr ""
+msgstr "Aquesta eleccion es archivada."
 
 #: src/web/clients/election/home.ml:753
 msgid "This election is currently closed."
-msgstr ""
+msgstr "Aquesta eleccion es tampada per ara."
 
 #: src/web/server/common/mails_voter.ml:229 src/web/common/pages_common.ml:209
 msgid "This vote replaces any previous vote."
-msgstr ""
+msgstr "Aqueste vòte remplaça tot vòte anterior."
 
 #: src/web/clients/election/home.ml:422 src/web/clients/election/home.ml:360
 msgid "Tie:"
@@ -777,7 +777,7 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:663
 msgid "Total weight of accepted ballots:"
-msgstr ""
+msgstr "Pes total dels bulletins acceptats :"
 
 #: src/web/clients/election/home.ml:281
 msgid "Trustees shuffled the ballots in the following order:"
@@ -789,7 +789,7 @@ msgstr ""
 
 #: src/web/server/common/mails_voter.ml:271
 msgid "Use the following code:"
-msgstr ""
+msgstr "Utilizatz lo còdi que vaquí :"
 
 #. src/web/server/common/pages_common.ml:287
 #. src/web/server/common/mails_voter.ml:137
@@ -803,7 +803,7 @@ msgstr ""
 
 #: src/web/clients/election/home.ml:140
 msgid "Voters' total weight"
-msgstr ""
+msgstr "Pes total dels electors"
 
 #: src/web/server/common/pages_voter.ml:66
 msgid "Warning:"
@@ -831,7 +831,7 @@ msgstr "Anatz transmetre un bulletin ; lo sèu còdi de seguida es %s."
 
 #: src/web/server/common/mails_voter.ml:153
 msgid "You are allowed to vote several times."
-msgstr ""
+msgstr "Podetz votar mantunes còps."
 
 #: src/web/server/common/pages_common.ml:480
 msgid "You are authenticating as a voter."
@@ -843,7 +843,7 @@ msgstr ""
 
 #: src/web/server/common/mails_voter.ml:109
 msgid "You are listed as a voter for the election"
-msgstr ""
+msgstr "Sètz un elector per l’eleccion"
 
 #: src/web/server/common/site_common.ml:113
 msgid "You are not allowed to access this page!"
@@ -851,15 +851,15 @@ msgstr ""
 
 #: src/web/server/common/pages_common.ml:439
 msgid "You can "
-msgstr ""
+msgstr "Podètz "
 
 #: src/web/server/common/pages_common.ml:343
 msgid "You can also "
-msgstr ""
+msgstr "Podètz tanben "
 
 #: src/web/clients/election/home.ml:685
 msgid "You can also download the "
-msgstr ""
+msgstr "Podètz tanben descargar lo "
 
 #: src/web/common/pages_common.ml:242
 msgid "You can check its presence in the "
@@ -892,11 +892,11 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
-msgstr ""
+msgstr "Lo vòstre bulletin per "
 
 #: src/web/clients/booth/review.ml:55
 msgid "Your ballot has been encrypted, but not cast yet!"
-msgstr ""
+msgstr "Lo vòstre bulletin foguèt chifrat mas es pas encara transmés !"
 
 #: src/web/clients/booth/review.ml:142
 msgid "Your ballot is not yet in the ballot box, and has the following content:"
@@ -928,19 +928,19 @@ msgstr "Lo vòstre còdi de seguida es :"
 
 #: src/web/server/common/mails_voter.ml:207
 msgid "Your vote for election"
-msgstr ""
+msgstr "Lo vòstre vòte per l’eleccion"
 
 #: src/web/server/common/mails_voter.ml:201
 msgid "Your vote for election %s"
-msgstr ""
+msgstr "Lo vòstre vòte per l’eleccion %s"
 
 #: src/web/server/common/pages_voter.ml:68
 msgid "Your vote was not recorded!"
-msgstr ""
+msgstr "Lo vòstre vòte foguèt pas enregistrat !"
 
 #: src/web/server/common/mails_voter.ml:219 src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
-msgstr ""
+msgstr "Lo vòstre pes es %s."
 
 #: src/web/common/pages_common.ml:230
 msgid "ballot box"
@@ -960,7 +960,7 @@ msgstr ""
 
 #: src/web/server/common/mails_voter.ml:214
 msgid "has been recorded."
-msgstr ""
+msgstr "foguèt enregistrat."
 
 #: src/web/clients/election/common.ml:54
 msgid "parameters"
@@ -996,7 +996,7 @@ msgstr ""
 
 #: src/web/common/confirmation.ml:25
 msgid "the election is closed"
-msgstr ""
+msgstr "l’eleccion es tampada"
 
 #: src/web/common/confirmation.ml:39
 msgid "the server responded unexpectedly"
