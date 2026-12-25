@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: belenios 3.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-11-17 09:34+0000\n"
-"PO-Revision-Date: 2026-12-25 04:07+0000\n"
+"PO-Revision-Date: 2026-12-26 06:51+0000\n"
 "Last-Translator: Vincent L <vbgl@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Occitan <https://hosted.weblate.org/projects/belenios/admin/"
 "oc/>\n"
@@ -66,7 +66,7 @@ msgstr " dins la bostia que seguís : "
 
 #: src/web/common/pages_common.ml:253
 msgid " is rejected, because "
-msgstr ""
+msgstr " es fòragetat per la rason que seguís : "
 
 #: src/web/clients/admin/elections.ml:1698
 msgid " or send them manually this link:"
@@ -321,7 +321,7 @@ msgstr ""
 #. src/web/clients/common/secondary_ui.ml:83
 #: src/web/clients/admin/elections.ml:2143
 msgid "Close"
-msgstr ""
+msgstr "Tampar"
 
 #: src/web/clients/admin/elections.ml:1325
 msgid "Close: "
@@ -643,7 +643,7 @@ msgstr ""
 #. src/web/server/common/site_admin.ml:166
 #: src/web/clients/credop/credop.ml:89 src/web/clients/credauth/generate.ml:161
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: src/web/clients/trustee/trustee.ml:307
 msgid "Error in URL!"
@@ -679,7 +679,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:257
 msgid "FAIL!"
-msgstr ""
+msgstr "FRACÀS !"
 
 #. src/web/clients/admin/trustees_tab.ml:570
 #: src/web/clients/admin/trustees_tab.ml:666
@@ -728,11 +728,11 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:69
 msgid "Get the source code"
-msgstr ""
+msgstr "Obténer lo còdi font"
 
 #: src/web/common/pages_common.ml:274
 msgid "Go back to election"
-msgstr ""
+msgstr "Tornar cap a l’eleccion"
 
 #: src/web/clients/admin/questions.ml:52
 msgid "Good"
@@ -1145,7 +1145,7 @@ msgstr ""
 #. src/web/server/common/pages_admin.ml:437
 #: src/web/server/common/pages_admin.ml:505
 msgid "Proceed"
-msgstr ""
+msgstr "Contunhar"
 
 #: src/web/clients/admin/trustees_tab.ml:280
 msgid "Proceed to key generation"
@@ -1380,7 +1380,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:71
 msgid "Specification"
-msgstr ""
+msgstr "Especificacion"
 
 #. src/web/clients/admin/trustees_tab.ml:92
 #. src/web/clients/admin/elections.ml:398
@@ -1636,7 +1636,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:209
 msgid "This vote replaces any previous vote."
-msgstr ""
+msgstr "Aqueste vòte remplaça tot vòte anterior."
 
 #: src/web/clients/admin/trustees_tab.ml:243
 msgid "Threshold mode"
@@ -1939,7 +1939,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:263
 msgid "Your ballot for "
-msgstr ""
+msgstr "Lo vòstre bulletin per "
 
 #. src/web/server/common/pages_admin.ml:442
 #: src/web/server/common/pages_admin.ml:475
@@ -1984,7 +1984,7 @@ msgstr ""
 
 #: src/web/common/pages_common.ml:219
 msgid "Your weight is %s."
-msgstr ""
+msgstr "Lo vòstre pes es %s."
 
 #: src/web/clients/admin/trustees_tab.ml:416
 msgid "action required"
