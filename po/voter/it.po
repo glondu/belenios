@@ -1,11 +1,11 @@
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: belenios 3.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-09-04 12:48+0000\n"
-"PO-Revision-Date: 2026-07-06 13:31+0000\n"
-"Last-Translator: albanobattistella <albano_battistella@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-28 22:05+0000\n"
+"Last-Translator: albanobattistella "
+"<albanobattistella@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/belenios/voter/"
 "it/>\n"
 "Language: it\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/web/server/common/pages_common.ml:349
 msgid " (if you forgot it, for example)."
@@ -143,8 +143,8 @@ msgstr "Secondo il Giudizio Maggioritario, la classifica è:"
 msgid "Administer elections"
 msgstr "Per amministrare elezioni"
 
-#: src/web/clients/election/common.ml:62
 #. src/web/server/common/pages_common.ml:102
+#: src/web/clients/election/common.ml:62
 msgid "Administer this election"
 msgstr "Amministrare questa elezione"
 
@@ -184,9 +184,9 @@ msgstr "Dati di audit non disponibili."
 msgid "Audit data: "
 msgstr "Dati di audit: "
 
-#: src/web/server/common/pages_common.ml:511
 #. src/web/server/common/pages_common.ml:413
 #. src/web/server/common/pages_common.ml:321
+#: src/web/server/common/pages_common.ml:511
 msgid "Authenticate"
 msgstr "Autenticarsi"
 
@@ -198,8 +198,8 @@ msgstr "Autenticarsi con %s"
 msgid "Authentication"
 msgstr "Autenticazione"
 
-#: src/web/server/common/pages_common.ml:569
 #. src/web/server/common/pages_common.ml:427
+#: src/web/server/common/pages_common.ml:569
 msgid "Authentication failed"
 msgstr "Autenticazione non riuscita"
 
@@ -242,11 +242,11 @@ msgstr "Posizione inferiore %d"
 msgid "Best regards,"
 msgstr "Cordiali saluti,"
 
-#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
 #. src/web/clients/booth/recap.ml:40
 #. src/web/clients/booth/answers.ml:155
 #. src/web/clients/booth/answers.ml:59
 #. src/web/clients/election/home.ml:539
+#: src/web/clients/booth/recap.ml:134 src/web/clients/booth/recap.ml:105
 msgid "Blank vote"
 msgstr "Scheda bianca"
 
@@ -284,7 +284,7 @@ msgstr "Conferma"
 
 #: src/web/clients/booth/page.ml:85
 msgid "Confirmation"
-msgstr ""
+msgstr "Conferma"
 
 #: src/web/clients/common/cast.ml:59
 msgid "Could not get server configuration!"
@@ -298,8 +298,8 @@ msgstr "Autorità delle Credenziali"
 msgid "Credentials fingerprint"
 msgstr "Credenziali impronte digitali"
 
-#: src/web/server/common/mails_voter.ml:264
 #. src/web/server/common/mails_voter.ml:204
+#: src/web/server/common/mails_voter.ml:264
 msgid "Dear %s,"
 msgstr "Car* %s,"
 
@@ -309,11 +309,11 @@ msgstr "Eliminare il livello di preferenza"
 
 #: src/web/clients/booth/review.ml:91
 msgid "Download"
-msgstr ""
+msgstr "Download"
 
-#: src/web/server/common/pages_common.ml:540
 #. src/web/server/common/pages_common.ml:356
 #. src/web/server/common/pages_common.ml:288
+#: src/web/server/common/pages_common.ml:540
 msgid "E-mail address:"
 msgstr "Indirizzo di posta elettronica:"
 
@@ -341,8 +341,8 @@ msgstr "Identificatore elettorale"
 msgid "Election public URL"
 msgstr "URL pubblico delle elezioni"
 
-#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
 #. src/web/common/pages_common.ml:134
+#: src/web/clients/booth/page.ml:45 src/web/common/pages_common.ml:143
 msgid "Election server"
 msgstr "Server delle elezioni"
 
@@ -384,7 +384,7 @@ msgstr "Impronta digitale del conteggio criptato"
 
 #: src/web/clients/election/home.ml:267
 msgid "Fingerprint of the encrypted tally after shuffles:"
-msgstr ""
+msgstr "Impronta digitale del conteggio crittografato dopo il mescolamento:"
 
 #: src/web/server/common/site_common.ml:114
 msgid "Forbidden"
@@ -394,8 +394,8 @@ msgstr "Accesso non consentito"
 msgid "Get the source code"
 msgstr "Scaricare il codice sorgente"
 
-#: src/web/clients/election/ballots.ml:50 src/web/server/common/pages_voter.ml:74
 #. src/web/common/pages_common.ml:274
+#: src/web/clients/election/ballots.ml:50 src/web/server/common/pages_voter.ml:74
 msgid "Go back to election"
 msgstr "Torna alle elezioni"
 
@@ -462,10 +462,10 @@ msgstr "Caricare da parametri"
 msgid "Loading..."
 msgstr "Caricamento in corso..."
 
-#: src/web/server/common/pages_common.ml:510
 #. src/web/server/common/pages_common.ml:412
 #. src/web/server/common/pages_common.ml:320
 #. src/web/server/common/pages_common.ml:280
+#: src/web/server/common/pages_common.ml:510
 msgid "Log in"
 msgstr "Accedi"
 
@@ -491,8 +491,8 @@ msgstr "E' possibile che i cookie siano bloccati."
 msgid "Move to"
 msgstr "Spostare in"
 
-#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
 #. src/web/clients/booth/main.ml:212
+#: src/web/clients/booth/review.ml:161 src/web/clients/booth/questions.ml:124
 msgid "Next"
 msgstr "Successivo"
 
@@ -500,9 +500,9 @@ msgstr "Successivo"
 msgid "Not found"
 msgstr "Non trovato"
 
-#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
 #. src/web/clients/booth/answers.ml:575
 #. src/web/clients/booth/answers.ml:481
+#: src/web/clients/booth/recap.ml:143 src/web/clients/booth/answers.ml:622
 msgid "Not ranked"
 msgstr "Non classificato"
 
@@ -540,7 +540,7 @@ msgstr "Si prega di digitare "
 
 #: src/web/clients/booth/questions.ml:68
 msgid "Please enter non-negative integers."
-msgstr ""
+msgstr "Inserisci numeri interi non negativi."
 
 #: src/web/server/common/pages_common.ml:466
 msgid "Please enter the verification code received by e-mail:"
@@ -610,9 +610,9 @@ msgstr "Preferenza %d"
 msgid "Previous"
 msgstr "Precedente"
 
-#: src/web/clients/election/advanced.ml:222
 #. src/web/server/common/pages_common.ml:233
 #. src/web/server/common/pages_common.ml:225
+#: src/web/clients/election/advanced.ml:222
 msgid "Proceed"
 msgstr "Procedere"
 
@@ -628,8 +628,8 @@ msgstr "Pagina pubblica dell'elezione:"
 msgid "Question %d of %d"
 msgstr "Domanda %d di %d"
 
-#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
 #. src/web/clients/booth/answers.ml:590
+#: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
 msgid "Ranked"
 msgstr "Classificato"
 
@@ -695,10 +695,10 @@ msgstr "Avviare"
 msgid "Step %d"
 msgstr "Passo %d"
 
-#: src/web/clients/election/advanced.ml:101
 #. src/web/clients/election/advanced.ml:62
 #. src/web/server/common/pages_common.ml:554
 #. src/web/server/common/pages_common.ml:470
+#: src/web/clients/election/advanced.ml:101
 msgid "Submit"
 msgstr "Inviare"
 
@@ -826,9 +826,9 @@ msgstr "Tipologia di domanda non supportata"
 msgid "Use the following code:"
 msgstr "Utilizzi il seguente codice per confermare il voto:"
 
-#: src/web/server/common/pages_common.ml:355
 #. src/web/server/common/pages_common.ml:287
 #. src/web/server/common/mails_voter.ml:137
+#: src/web/server/common/pages_common.ml:355
 msgid "Username:"
 msgstr "Nome utente:"
 
@@ -927,8 +927,8 @@ msgstr "Al momento non è possibile effettuare l'autenticazione."
 msgid "You cannot check blank vote and another answer."
 msgstr "Non è possibile selezionare contemporaneamente scheda bianca e un'altra risposta."
 
-#: src/web/server/common/pages_common.ml:571
 #. src/web/server/common/pages_common.ml:564
+#: src/web/server/common/pages_common.ml:571
 msgid "You cannot log in now. Please try later."
 msgstr ""
 "In questo momento non è possibile accedere. Si prega di provare di nuovo più "
@@ -1095,4 +1095,3 @@ msgstr "il suo codice di voto non è valido"
 #: src/web/common/confirmation.ml:38
 msgid "your username is wrong"
 msgstr "il suo nome utente è errato"
-
