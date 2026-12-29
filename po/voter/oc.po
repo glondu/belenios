@@ -601,7 +601,7 @@ msgstr ""
 
 #: src/web/clients/booth/questions.ml:164
 msgid "Question %d of %d"
-msgstr "Question %s sus %s"
+msgstr "Question %d sus %d"
 
 #. src/web/clients/booth/answers.ml:590
 #: src/web/clients/booth/recap.ml:168 src/web/clients/booth/answers.ml:620
